@@ -1,0 +1,65 @@
+Test file set: dwg-versioni-rifiutate
+Built (UTC): 2026-11-29 21:50:33
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2000, 2004, 2007, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 4 of 4 DXF
+DXF 2000: AC1015
+DXF 2004: AC1018
+DXF 2007: AC1021
+DXF 2018: AC1032
+DWG 2000: AC1015
+DWG 2004: AC1018
+DWG 2007: AC1021
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 162
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x19, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2000 vs 2018: 160 shared
+  only in 2000: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x34, OBJECTS XRECORD x42, TABLES APPID x2
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2004 vs 2018: 160 shared
+  only in 2004: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x31, OBJECTS XRECORD x38, TABLES APPID x2
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2007 vs 2018: 160 shared
+  only in 2007: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33, TABLES APPID x1
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-versioni-rifiutate-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ARC              2 ->     2
+    CIRCLE           2 ->     2
+    LINE             3 ->     3
+    LWPOLYLINE       2 ->     2
+    MTEXT            1 ->     1
+    TEXT             1 ->     1
+  
+  LWPOLYLINE detail: 2 polylines, 8 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  3a29c0616815e496726154533f3b699d111dd93e12e9dbb91de7c9dfc5f43f7e  dwg-versioni-rifiutate.scr
+  1251a29d3514a8cdbf7a4b2c272119b1064e7d70f9b027a13ddf7e71cfbe8025  dwg-versioni-rifiutate-2000.dxf
+  a7ccf3734434eb84b2de5919fab2bf33334fb71191979d15464a82fafd28acf3  dwg-versioni-rifiutate-2000.dwg
+  d45fccb0f056912d5c81efb9f3666cb723b6f9930f2b99b9375b39dd8ad21dd9  dwg-versioni-rifiutate-2004.dxf
+  a25f93ba256c4bb5584b1aed19c048600dda01bbdda4073a8b27dd75e03fa17b  dwg-versioni-rifiutate-2004.dwg
+  0845e589493c273c170331f99becfb4996461eac973bf16c38352df53c0d6441  dwg-versioni-rifiutate-2007.dxf
+  134ad344110c4ce142e64eebb85dce3f6f364301f59754198f2eb995fbb9fb1f  dwg-versioni-rifiutate-2007.dwg
+  a38882dda9c4d279fbd43b88c0a038ee99bf60d430b83b810591ce6322598073  dwg-versioni-rifiutate-2018.dxf
+  ed26b7e4638f94df4e4d349537ce16378cd9e5743bb19aa0988a134d86913d46  dwg-versioni-rifiutate-2018.dwg
+
+RESULT: PASS
