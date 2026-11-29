@@ -1,0 +1,65 @@
+Test file set: dwg-non-gestiti
+Built (UTC): 2026-11-29 19:59:02
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 201
+Objects in DXF 2018: ACDB_TEXTOBJECTCONTEXTDATA_CLASS x2, ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x29, DICTIONARYVAR x7, FIELD x4, FIELDLIST x1, GROUP x1, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, SORTENTSTABLE x1, TABLECONTENT x1, TABLEGEOMETRY x1, TABLESTYLE x1, VISUALSTYLE x24, WIPEOUTVARIABLES x1, XRECORD x21
+Handles DXF 2010 vs 2018: 195 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x32, OBJECTS TABLECONTENT x1, OBJECTS TABLEGEOMETRY x1, OBJECTS XRECORD x35
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x1, OBJECTS TABLECONTENT x1, OBJECTS TABLEGEOMETRY x1, OBJECTS XRECORD x2
+Handles DXF 2013 vs 2018: 195 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x6, OBJECTS TABLECONTENT x1, OBJECTS TABLEGEOMETRY x1, OBJECTS XRECORD x9
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x1, OBJECTS TABLECONTENT x1, OBJECTS TABLEGEOMETRY x1, OBJECTS XRECORD x2
+
+Round trip of dwg-non-gestiti-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    3DFACE           1 ->     1
+    ACAD_TABLE       1 ->     1
+    CIRCLE           3 ->     3
+    LEADER           1 ->     1
+    LINE             1 ->     1
+    MLINE            1 ->     1
+    MTEXT            2 ->     2
+    MULTILEADER      1 ->     1
+    POINT            1 ->     1
+    RAY              1 ->     1
+    TEXT             2 ->     2
+    WIPEOUT          1 ->     1
+    XLINE            2 ->     2
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  eca6c0c7b337fe88826bbeebd1268da6470b4e2c0fbd7f2fe27ec7659b70a2a4  dwg-non-gestiti.scr
+  21d0a6608e3baae222f8aac32a5bc710f6bb7f8cd1bf34ca2e49f255d0e824c1  dwg-non-gestiti-2010.dxf
+  9fcfdf0f19776d72b967742416a0f4a17be67d85a629c598f752f412effeb8a1  dwg-non-gestiti-2010.dwg
+  d1fdf4a3feb5369a0bcb7837cf7d0201013d10e6ce55cda33642fecc2057154c  dwg-non-gestiti-2013.dxf
+  014d54901689c84c6fff6dd71cf0793141be5f980d34dc7288ea702ee895746d  dwg-non-gestiti-2013.dwg
+  f7a929c54fb9b34552fcd16179544ad788fc20f038d17a54b365887b6fab254a  dwg-non-gestiti-2018.dxf
+  34ba7b73624f0c9630c4afadc1c33c5a909ca829d71d4f0f29d87cf84a145363  dwg-non-gestiti-2018.dwg
+
+RESULT: PASS

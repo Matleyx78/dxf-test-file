@@ -1,0 +1,216 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-non-gestiti
+;Entities and objects Tecnigrafo does not handle yet: POINT, XLINE (two
+;points and angle), RAY, 3DFACE with an invisible edge, MLINE, LEADER with
+;its MTEXT, MULTILEADER, TABLE filled with TABLEDIT, WIPEOUT brought to
+;the front with DRAWORDER (SORTENTSTABLE), GROUP, FIELD in MTEXT and TEXT,
+;XDATA of an own application, annotative TEXT with a second scale.
+;Every object has its own values (bit comparison between DWG and DXF).
+;PDMODE, PDSIZE and USERR1 (value shown by a field) are saved in the
+;drawing and are content of this file: they stay set. CLAYER, CMLSCALE,
+;CMLJUST, TEXTSTYLE, TEXTSIZE and CANNOSCALE go back to the template values.
+;XDATA has no command: it is attached from AutoLISP (regapp, entmod), the
+;way applications do it.
+CMDECHO
+1
+(setq tg-ml (list (getvar "CMLSCALE") (getvar "CMLJUST")))
+(defun tg-try (pt txt) (command "_.TABLEDIT" "_non" pt) (if (= 1 (logand 1 (getvar "CMDACTIVE"))) (progn (command txt) T) (progn (princ "\nTABLEDIT MISSED") nil)))
+_-LAYER
+_N
+NG-OGGETTI
+_C
+161
+NG-OGGETTI
+
+(setvar "CLAYER" "NG-OGGETTI")
+;--- point display and the value shown by the AcVar field
+(setvar "PDMODE" 35)
+(setvar "PDSIZE" 1.85)
+(setvar "USERR1" 7.31)
+;P1: POINT with Z
+_POINT
+_non
+12.3,10.4,2.7
+;X1: XLINE through two points
+_XLINE
+_non
+30.1,10.2
+_non
+45.7,21.3
+
+;X2: XLINE at 27.5 degrees
+_XLINE
+_A
+27.5
+_non
+40.3,50.2
+
+;R1: RAY
+_RAY
+_non
+60.4,10.6
+_non
+80.2,18.3
+
+;F1: 3DFACE with Z values; _I before the third point: the edge from the third to the fourth point is invisible
+_3DFACE
+_non
+100.2,10.3,1.5
+_non
+130.4,11.2,2.5
+_I
+_non
+128.6,35.7,6.5
+_non
+101.4,33.9,4.5
+
+;M1: MLINE, style STANDARD, scale 3.5, justification Zero
+_MLINE
+_S
+3.5
+_J
+_Z
+_non
+140.2,10.4
+_non
+180.6,12.7
+_non
+176.3,38.4
+
+;L1: LEADER with two lines of text (an MTEXT linked to it)
+_LEADER
+_non
+12.4,60.3
+_non
+25.7,72.6
+_non
+41.2,72.6
+
+Leader text line one
+Leader text line two
+
+;ML1: MULTILEADER with text
+_MLEADER
+_non
+60.3,60.2
+_non
+78.4,74.6
+Multileader text ML1
+;W1: WIPEOUT over the circle C1, brought to the front (SORTENTSTABLE)
+_CIRCLE
+_non
+115.2,70.4
+6.3
+_WIPEOUT
+_non
+100.3,60.4
+_non
+130.6,61.2
+_non
+127.4,82.3
+_non
+102.1,80.6
+
+(setq tg-w (entlast))
+_DRAWORDER
+!tg-w
+
+_F
+;G1: GROUP of a line and a circle
+_LINE
+_non
+140.2,60.3
+_non
+170.4,75.6
+
+(setq tg-g1 (entlast))
+_CIRCLE
+_non
+160.3,62.4
+4.2
+(setq tg-g2 (entlast))
+_-GROUP
+_C
+NG-GRUPPO
+group of a line and a circle
+!tg-g1
+!tg-g2
+
+;XD: XDATA of application TG-PROVA on the line of the group and on a circle
+(regapp "TG-PROVA")
+(entmod (append (entget tg-g1) (list (list -3 (list "TG-PROVA" (cons 1000 "xdata on the line") (cons 1040 3.75) (cons 1070 42) (cons 1071 70511) (cons 1010 (list 1.5 2.5 3.5)))))))
+_CIRCLE
+_non
+190.6,64.8
+5.65
+(entmod (append (entget (entlast)) (list (list -3 (list "TG-PROVA" (cons 1000 "xdata on the circle") (cons 1002 "{") (cons 1040 -0.625) (cons 1070 -17) (cons 1002 "}") (cons 1041 12.25) (cons 1042 0.375))))))
+;FD1, FD2: fields (AcVar of USERR1 in MTEXT, AcDiesel in TEXT)
+_-MTEXT
+_non
+12.1,112.6
+_W
+63.7
+%<\AcVar USERR1 \f "%lu2%pr3">%
+
+_TEXT
+_non
+90.4,112.8
+3.1
+17
+%<\AcDiesel $(+,2.17,4.06)>%
+;AN1: annotative TEXT (style NG-ANNOT, paper height 2.2), scales 1:1 and 1:2
+_-STYLE
+NG-ANNOT
+arial.ttf
+_A
+_Y
+_N
+2.2
+1.06
+0
+_N
+_N
+_TEXT
+_non
+140.4,112.3
+8.5
+Annotative text AN1
+(setq tg-a (entlast))
+CANNOSCALE
+1:2
+_AIOBJECTSCALEADD
+!tg-a
+
+CANNOSCALE
+1:1
+TEXTSTYLE
+Standard
+;T1: TABLE at 23.9,197.3, 3 columns of 41.7, title row 19, header and two rows of 15
+_-TABLE
+3
+2
+_W
+41.7
+_H
+2
+_non
+23.9,197.3
+(setvar "CLAYER" "0")
+_ZOOM
+_E
+;cells are picked 1.3 below their top border
+(tg-try (list 62.3 196.0) "Table T1 title")
+(tg-try (list 44.75 177.0) "Head A-17")
+(tg-try (list 86.45 177.0) "Head B-23")
+(tg-try (list 128.15 177.0) "Head C-31")
+(tg-try (list 44.75 162.0) "4.7")
+(tg-try (list 86.45 162.0) "Cell B1 text")
+(tg-try (list 128.15 162.0) "6.1")
+(tg-try (list 44.75 147.0) "7.9")
+(tg-try (list 86.45 147.0) "Cell B2 text")
+(tg-try (list 128.15 147.0) "9.7")
+;--- back to the template values
+(setvar "CMLSCALE" (car tg-ml))
+(setvar "CMLJUST" (cadr tg-ml))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
