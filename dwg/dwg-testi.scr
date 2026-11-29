@@ -1,0 +1,333 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-testi
+;TEXT with every justification, MTEXT with inline formats, paragraphs,
+;justification, rotation, line spacing and static columns; text styles (TTF,
+;SHX with big font, fixed height, width factor, oblique, backwards, upside
+;down, vertical); special codes (%%c %%d %%p %%u %%o) and non-ASCII
+;characters written as \U+XXXX (the recipe stays ASCII, the files get the
+;real characters).
+;Every object has its own values (bit comparison between DWG and DXF).
+;Only drawing variables are changed (CLAYER, TEXTSTYLE, TEXTSIZE,
+;MTEXTCOLUMN); they go back to the template values at the end.
+CMDECHO
+1
+(setq tg-mcol (getvar "MTEXTCOLUMN"))
+;--- layers
+_-LAYER
+_N
+TT-TESTO,TT-MTESTO,TT-SIMBOLI
+_C
+34
+TT-TESTO
+_C
+_T
+62,118,209
+TT-MTESTO
+_C
+206
+TT-SIMBOLI
+
+;--- text styles (each -STYLE makes its style current)
+;TS-ARIAL: TTF, height 0, width factor 0.87, oblique 12.5
+_-STYLE
+TS-ARIAL
+arial.ttf
+0
+0.87
+12.5
+_N
+_N
+;TS-TIMES: TTF, fixed height 4.35, width factor 1.13
+_-STYLE
+TS-TIMES
+times.ttf
+4.35
+1.13
+0
+_N
+_N
+;TS-SHX: SHX with big font, width factor 0.91
+_-STYLE
+TS-SHX
+romans.shx,gbcbig.shx
+0
+0.91
+0
+_N
+_N
+_N
+;TS-VERTICALE: same fonts, vertical, width factor 0.96
+_-STYLE
+TS-VERTICALE
+romans.shx,gbcbig.shx
+0
+0.96
+0
+_N
+_N
+_Y
+;TS-ROVESCIO: SHX, backwards and upside down, width 1.07, oblique -7.5
+_-STYLE
+TS-ROVESCIO
+isocp.shx
+0
+1.07
+-7.5
+_Y
+_Y
+;TS-CONSOLAS: TTF for the MTEXT objects, width factor 1.04
+_-STYLE
+TS-CONSOLAS
+consola.ttf
+0
+1.04
+0
+_N
+_N
+;--- TEXT, layer TT-TESTO
+(setvar "CLAYER" "TT-TESTO")
+;T1: Left (start point), special codes
+_TEXT
+_S
+TS-ARIAL
+_non
+14.6,9.3
+3.15
+4.5
+T1 left %%c12.7 %%d47 %%p0.05 100%%%
+;T2: Center
+_TEXT
+_J
+_C
+_non
+62.4,11.8
+2.75
+7.25
+T2 center
+;T3: Right
+_TEXT
+_J
+_R
+_non
+118.7,13.2
+2.35
+352.5
+T3 right
+;T4: Align (two points: height and rotation from the points)
+_TEXT
+_J
+_A
+_non
+13.1,23.4
+_non
+57.3,29.6
+T4 aligned
+;T5: Middle
+_TEXT
+_J
+_M
+_non
+86.2,26.7
+3.45
+15.75
+T5 middle
+;T6: Fit (two points and height)
+_TEXT
+_J
+_F
+_non
+97.4,22.1
+_non
+138.9,24.8
+4.05
+T6 fit %%uunderline%%u %%ooverline%%o
+;T7..T15: the nine justifications, TS-ARIAL, own height and rotation each
+_TEXT
+_J
+_TL
+_non
+14.2,48.6
+1.85
+2.5
+T7 TL
+_TEXT
+_J
+_TC
+_non
+44.7,47.9
+1.95
+5.5
+T8 TC
+_TEXT
+_J
+_TR
+_non
+77.3,49.1
+2.05
+8.5
+T9 TR
+_TEXT
+_J
+_ML
+_non
+13.6,40.2
+2.15
+11.5
+T10 ML
+_TEXT
+_J
+_MC
+_non
+45.1,39.4
+2.25
+14.5
+T11 MC
+_TEXT
+_J
+_MR
+_non
+78.2,40.7
+2.45
+17.5
+T12 MR
+_TEXT
+_J
+_BL
+_non
+14.9,32.8
+2.55
+20.5
+T13 BL
+_TEXT
+_J
+_BC
+_non
+44.3,31.6
+2.65
+23.5
+T14 BC
+_TEXT
+_J
+_BR
+_non
+76.8,33.3
+2.85
+26.5
+T15 BR
+;T16: fixed-height style (no height asked), Middle center
+_TEXT
+_S
+TS-TIMES
+_J
+_MC
+_non
+121.3,41.7
+33
+T16 fixed height
+;T17: backwards and upside-down style
+_TEXT
+_S
+TS-ROVESCIO
+_non
+146.8,52.3
+3.75
+1.75
+T17 backwards upside down
+;--- non-ASCII characters, layer TT-SIMBOLI
+(setvar "CLAYER" "TT-SIMBOLI")
+;T18: Latin-1 and symbols, TS-ARIAL
+_TEXT
+_S
+TS-ARIAL
+_non
+14.8,61.4
+2.95
+1.25
+T18 \U+00E0\U+00E8\U+00E9\U+00EC\U+00F2\U+00F9 \U+00C0\U+00C8\U+00C9 \U+00E7\U+00DF\U+00F1 \U+20AC\U+00A3 \U+00B0\U+00B1\U+00B5\U+03A9 \U+2300
+;T19: Chinese characters with the big font of TS-SHX
+_TEXT
+_S
+TS-SHX
+_non
+14.3,69.8
+3.05
+2.25
+T19 \U+4E2D\U+6587 big font
+;T20: vertical style
+_TEXT
+_S
+TS-VERTICALE
+_non
+171.6,72.4
+3.55
+270
+T20 vertical
+;--- MTEXT, layer TT-MTESTO, style TS-CONSOLAS
+(setvar "CLAYER" "TT-MTESTO")
+;M1: inline formats, width 96.3, height 2.47
+_-MTEXT
+_non
+14.1,121.7
+_S
+TS-CONSOLAS
+_H
+2.47
+_W
+96.3
+M1 {\fArial|b1|i0|c0|p34;bold} {\fArial|b0|i1|c0|p34;italic} {\Lunderline\l} {\Ooverline\o} {\Kstrike\k} {\C1;red} {\c4227327;true color} {\H1.6x;taller} {\H3.15;absolute} {\W0.75;narrow} {\Q14;oblique} {\T1.35;tracking} \S7/16; \S3#8; \S5^9; end
+
+;M2: three paragraphs, height 2.83, justification MC, rotation 17.5, line spacing at least 1.35x
+_-MTEXT
+_non
+171.8,118.6
+_H
+2.83
+_J
+_MC
+_R
+17.5
+_L
+_A
+1.35x
+_W
+51.7
+M2 first paragraph with enough words to wrap inside the column
+M2 second paragraph
+M2 third paragraph
+
+;M3: height 2.61, static columns (3 columns, gutter 4.7, height 23.9), line spacing exactly 4.3
+_-MTEXT
+_non
+14.4,104.3
+_H
+2.61
+_L
+_E
+4.3
+_C
+_S
+112.6
+3
+4.7
+23.9
+M3 static columns: a text long enough to fill the first column and go on in the second one, then in the third one, with every word in its place and no word left out of the frame of the three columns.
+
+;M4: non-ASCII characters and a font switch for the Chinese ones, height 2.19, justification BR
+_-MTEXT
+_non
+248.3,96.2
+_J
+_BR
+_H
+2.19
+_W
+67.9
+M4 \U+00E0\U+00E8\U+00E9\U+00F2\U+00F9 \U+00C0\U+00C9 \U+20AC \U+00B0\U+00B1\U+2300\U+03A9 {\fSimSun|b0|i0|c134|p2;\U+4E2D\U+6587}
+
+;--- back to the template values
+(setvar "CLAYER" "0")
+TEXTSTYLE
+Standard
+(setvar "TEXTSIZE" 2.5)
+(setvar "MTEXTCOLUMN" tg-mcol)
+_ZOOM
+_E
