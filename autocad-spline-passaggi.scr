@@ -1,0 +1,130 @@
+;Tecnigrafo 0.8.2 (issue #921) - autocad-spline-passaggi
+;SPLINE from fit points, old command line version of AutoCAD 2021 (accoreconsole).
+;S1 default tangents; S2 start and end tangent; S3 start tangent only; S4 end
+;tangent only; S5 fit tolerance 0.85; S6 closed with Close, default tangent;
+;S7 closed with Close and a tangent; S8 closed, fit tolerance 1.3 and a tangent.
+;Knot parameterization: the default one only (the old SPLINE has no Knots
+;option); Square root and Uniform are made by hand in AutoCAD.
+;A tangent given as a point: AutoCAD stores the direction from that point to
+;the first fit point. Every spline has its own points and values.
+CMDECHO
+1
+;--- S1: default tangents, fit tolerance 0
+_SPLINE
+_non
+11.3,12.7
+_non
+24.9,31.6
+_non
+41.2,18.4
+_non
+57.8,36.1
+_non
+73.5,14.9
+
+
+
+;--- S2: start and end tangent
+_SPLINE
+_non
+11.6,52.3
+_non
+26.4,71.8
+_non
+43.7,58.2
+_non
+60.1,76.9
+
+_non
+17.2,74.5
+_non
+71.9,61.3
+;--- S3: start tangent only
+_SPLINE
+_non
+12.1,92.4
+_non
+27.8,108.6
+_non
+44.3,97.1
+_non
+61.6,113.2
+
+_non
+21.7,89.6
+
+;--- S4: end tangent only
+_SPLINE
+_non
+12.8,132.5
+_non
+28.2,149.9
+_non
+45.6,137.3
+_non
+62.4,153.7
+
+
+_non
+74.1,148.2
+;--- S5: fit tolerance 0.85, set after the second point
+_SPLINE
+_non
+101.4,12.2
+_non
+117.9,29.8
+_F
+0.85
+_non
+134.6,15.7
+_non
+151.3,33.4
+_non
+167.2,13.1
+
+
+
+;--- S6: closed with Close, default tangent
+_SPLINE
+_non
+103.7,55.4
+_non
+121.5,74.8
+_non
+142.9,69.3
+_non
+151.8,49.7
+_C
+
+;--- S7: closed with Close, tangent given
+_SPLINE
+_non
+104.2,95.1
+_non
+122.6,116.7
+_non
+144.1,109.8
+_non
+153.4,90.6
+_C
+_non
+131.7,84.2
+;--- S8: closed with Close, fit tolerance 1.3, tangent given
+_SPLINE
+_non
+105.9,133.6
+_non
+119.3,154.2
+_F
+1.3
+_non
+138.7,158.9
+_non
+156.2,146.5
+_non
+149.8,129.3
+_C
+_non
+112.4,127.8
+_ZOOM
+_E
