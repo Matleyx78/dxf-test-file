@@ -1,0 +1,83 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _SPLINE
+Specify first point or [Object]: _non
+3.1,2.4
+Specify next point: _non
+11.7,13.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+19.8,4.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+28.3,15.2
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: (setq tg-a (entlast))
+<Entity name: 1d2b5ce5940>
+Command: _PLINE
+Specify start point: _non
+2.6,21.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+9.4,30.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+17.2,23.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+24.9,31.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+31.5,22.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: (setq tg-b (entlast))
+<Entity name: 1d2b5ce5ad0>
+Command: _-BLOCK
+Enter block name or [?]: SPLINE_BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,0
+Select objects: !tg-a
+<Entity name: 1d2b5ce5940>
+1 found
+Select objects: !tg-b
+<Entity name: 1d2b5ce5ad0>
+1 found, 2 total
+Select objects:
+Command: _-INSERT
+Enter block name or [?]: SPLINE_BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+60,10
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _-INSERT
+Enter block name or [?] <SPLINE_BLK>: SPLINE_BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+60,50
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _EXPLODE
+Select object: _L
+Command: _-INSERT
+Enter block name or [?] <SPLINE_BLK>: SPLINE_BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+60,100
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 30
+Command: _EXPLODE
+Select object: _L
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
