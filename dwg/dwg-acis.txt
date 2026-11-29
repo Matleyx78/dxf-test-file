@@ -1,0 +1,54 @@
+Test file set: dwg-acis
+Built (UTC): 2026-11-29 20:26:40
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 169
+Objects in DXF 2018: ACAD_EVALUATION_GRAPH x8, ACDBASSOCPERSSUBENTMANAGER x1, ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPERSSUBENTMANAGER x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, ACSH_BOX_CLASS x1, ACSH_CONE_CLASS x1, ACSH_CYLINDER_CLASS x1, ACSH_EXTRUSION_CLASS x1, ACSH_HISTORY_CLASS x8, ACSH_REVOLVE_CLASS x1, ACSH_SPHERE_CLASS x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 167 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x34, TABLES APPID x1
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 167 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x9
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-acis-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    3DSOLID          8 ->     8
+    REGION           3 ->     3
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  8cfd64794d7b85d2f4c27c62c1032fa910cb6ef9a6600dd6ba857623498056ce  dwg-acis.scr
+  3f91571cbb3e9656bd4e049156913e790b7268c02fb8f780199baec877fb5be5  dwg-acis-2010.dxf
+  440879e7b22bd8bff7794e23c9b9459017dd157523d8b340be7bb7c2b8a8531b  dwg-acis-2010.dwg
+  9c212e5fc3dda356f09642c04635e2368da988135334ed864dc73f07b5050c4a  dwg-acis-2013.dxf
+  94914121b4488135f5b434797bb440079d3e9fb3e540b3a028a55e5de7b850e7  dwg-acis-2013.dwg
+  7b2580a5ec578807dba8b71ffb59df6950460d91581ca513d717ad220a24f7a0  dwg-acis-2018.dxf
+  fe027409185e8a01f9fced87c927d7088fbfcfc0c1ebaae2f7e56a2da2810e3a  dwg-acis-2018.dwg
+
+RESULT: PASS

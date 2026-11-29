@@ -1,0 +1,185 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-acis
+;ACIS objects: REGION (from a circle, from a closed polyline, a region with a
+;hole made with SUBTRACT) and 3DSOLID (box, cylinder, sphere, cone, a
+;polyline extruded with a taper angle, a revolved polyline, a box minus a
+;cylinder, a union of two boxes).
+;Every object has its own values (bit comparison between DWG and DXF).
+;The ACIS data are a closed format: in the DWG they are kept as they are.
+;Only CLAYER is changed; it goes back to 0. DELOBJ is not changed: REGION,
+;EXTRUDE and REVOLVE delete or keep their source objects as the template
+;says.
+CMDECHO
+1
+_-LAYER
+_N
+AC-REGIONI,AC-SOLIDI
+_C
+57
+AC-REGIONI
+_C
+_T
+92,121,188
+AC-SOLIDI
+
+;=== regions, layer AC-REGIONI
+(setvar "CLAYER" "AC-REGIONI")
+;RG1: region from a circle, radius 9.35
+_CIRCLE
+_non
+14.6,12.3
+9.35
+_REGION
+_L
+
+;RG2: region from a closed polyline with an arc
+_PLINE
+_non
+31.2,4.6
+_W
+0
+0
+_non
+58.7,4.6
+_non
+58.7,21.3
+_A
+_non
+36.4,23.8
+_L
+_C
+_REGION
+_L
+
+;RG3: rectangle region minus a circle region (a region with a hole)
+_RECTANG
+_non
+71.3,3.9
+_non
+104.6,24.2
+_REGION
+_L
+
+(setq tg-r3 (entlast))
+_CIRCLE
+_non
+87.9,14.05
+5.85
+_REGION
+_L
+
+(setq tg-r3h (entlast))
+_SUBTRACT
+!tg-r3
+
+!tg-r3h
+
+;=== solids, layer AC-SOLIDI
+(setvar "CLAYER" "AC-SOLIDI")
+;SD1: box 23.7 x 15.4 x 11.3
+_BOX
+_non
+12.4,41.6
+_non
+36.1,57.0
+11.3
+;SD2: cylinder radius 7.15, height 18.65
+_CYLINDER
+_non
+52.7,49.3
+7.15
+18.65
+;SD3: sphere radius 8.45
+_SPHERE
+_non
+73.9,49.6
+8.45
+;SD4: cone base radius 6.85, height 14.35
+_CONE
+_non
+94.2,49.4
+6.85
+14.35
+;SD5: closed polyline extruded 9.75 with a taper angle of 6.5
+_PLINE
+_non
+107.3,42.1
+_W
+0
+0
+_non
+126.8,42.1
+_non
+129.4,55.7
+_non
+109.6,58.2
+_C
+_EXTRUDE
+_L
+
+_T
+6.5
+9.75
+;SD6: closed polyline revolved 263 degrees about a vertical axis
+_PLINE
+_non
+146.2,41.8
+_W
+0
+0
+_non
+151.7,41.8
+_non
+151.7,56.9
+_non
+148.3,56.9
+_C
+_REVOLVE
+_L
+
+_non
+141.5,41.8
+_non
+141.5,60.0
+263
+;SD7: box minus a cylinder
+_BOX
+_non
+12.6,71.3
+_non
+41.8,90.4
+8.25
+(setq tg-b7 (entlast))
+_CYLINDER
+_non
+27.2,80.85
+4.35
+12.6
+(setq tg-c7 (entlast))
+_SUBTRACT
+!tg-b7
+
+!tg-c7
+
+;SD8: union of two boxes
+_BOX
+_non
+56.3,71.6
+_non
+78.9,83.2
+6.45
+(setq tg-b8 (entlast))
+_BOX
+_non
+69.4,77.1
+_non
+86.7,94.8
+9.15
+(setq tg-b8b (entlast))
+_UNION
+!tg-b8
+!tg-b8b
+
+;--- back to the template values
+(setvar "CLAYER" "0")
+_ZOOM
+_E
