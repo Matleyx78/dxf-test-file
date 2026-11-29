@@ -1,0 +1,55 @@
+Test file set: dwg-simbolo
+Built (UTC): 2026-11-29 21:35:13
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 167
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 165 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 165 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-simbolo-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ATTRIB           3 ->     3
+    INSERT           3 ->     3
+    SEQEND           3 ->     3
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  2e239511efd17df7919e1d82b8855ad05624ac4cce130b069b908746ea0d68a1  dwg-simbolo.scr
+  08b2da4b675b02f414e9416f7d9635e1f435e2057bb10b8d6f855adbfbe02496  dwg-simbolo-2010.dxf
+  245ae47f99a9593c296b336533668efa9520c07187b29db7cc077da34b6c7419  dwg-simbolo-2010.dwg
+  1bb14aef06dc112e5c67ba88cbe8408f80ca11bf69d6c2f335e93be3c9e43be8  dwg-simbolo-2013.dxf
+  84173d8a5693b9f86b43bbe9e20c6821aa73ab93e4ce4f2aaa11605bb9d01f66  dwg-simbolo-2013.dwg
+  c3f6b49a9c0091632080c7684598ae9215e85ea5ad66e6a06bc0b84bd26be39e  dwg-simbolo-2018.dxf
+  71d447b3be959d48377dcf857ce3c8e05ac4b9845545e931f452fbc4752ff1b7  dwg-simbolo-2018.dwg
+
+RESULT: PASS

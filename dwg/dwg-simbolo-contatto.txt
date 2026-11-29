@@ -1,0 +1,55 @@
+Test file set: dwg-simbolo-contatto
+Built (UTC): 2026-11-29 21:32:01
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 145
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 143 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 143 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-simbolo-contatto-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ATTDEF           1 ->     1
+    INSERT           2 ->     2
+    LINE             3 ->     3
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  67724bb464d782fd26ded1d9814ddca1899e52065407fadacc8a59ba1f9d391d  dwg-simbolo-contatto.scr
+  8c892766274ed629d9de08636efa1f0ceec3c80b89936fa8ff870cccc7f73aa2  dwg-simbolo-contatto-2010.dxf
+  545d535d441504ea28b590724daaca71db02c1e18a8c0d4b892fcff634645e5d  dwg-simbolo-contatto-2010.dwg
+  cea02c369123fae43d74d3c1734b3fd9dfca21ef220ca0263efa1e4c2ca80339  dwg-simbolo-contatto-2013.dxf
+  61dfc88ad4c139dd6c3d32c5e5312836b29f6cbb1bc981fcac65a8ba4e70d612  dwg-simbolo-contatto-2013.dwg
+  1be575b1548b9ec736631d233830164a1ce78928b828a01e4bc979c8b9e4becc  dwg-simbolo-contatto-2018.dxf
+  f0c5992d82068614f16d3db711abd6552932204ec96fceaf520fe41d501ef5c6  dwg-simbolo-contatto-2018.dwg
+
+RESULT: PASS

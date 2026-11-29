@@ -1,0 +1,57 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-simbolo
+;A symbol inserted as a file: dwg-simbolo-contatto-2018.dwg (published next
+;to this drawing, made by the recipe dwg-simbolo-contatto.scr) is inserted
+;with -INSERT, once as "SC-CONTATTO=file" (block named SC-CONTATTO) and once
+;by the bare file name (block named after the file), then SC-CONTATTO is
+;inserted again by name. The host drawing already has a layer SIMBOLI with
+;ACI 1: the inserted definitions keep the host layer (ACI 1), and bring the
+;linetype DASHED2 and the nested block SC-MORSETTO. The base point of the
+;inserted blocks is the INSBASE of the symbol drawing (3.75,2.15).
+;Every object has its own values (bit comparison between DWG and DXF).
+;At build time the symbol DWG must be next to the template (AutoCAD finds it
+;by name in the folder of the drawing). ATTREQ (1) is not changed: the
+;console asks the attribute value.
+;Only CLAYER is changed; it goes back to 0.
+CMDECHO
+1
+_-LAYER
+_N
+SIMBOLI,SB-INSERIMENTI
+_C
+1
+SIMBOLI
+_C
+143
+SB-INSERIMENTI
+
+(setvar "CLAYER" "SB-INSERIMENTI")
+;I1: the file as block SC-CONTATTO, scale 1, rotation 0, tag K7-21
+_-INSERT
+SC-CONTATTO=dwg-simbolo-contatto-2018.dwg
+_non
+21.4,13.7
+1
+
+0
+K7-21
+;I2: the file by its name (block dwg-simbolo-contatto-2018), scale 0.8, rotation 12.5, default tag
+_-INSERT
+dwg-simbolo-contatto-2018.dwg
+_non
+52.6,14.3
+0.8
+
+12.5
+
+;I3: SC-CONTATTO again, by name, X 1.35 Y 1.15, rotation 31.5, tag K9-04
+_-INSERT
+SC-CONTATTO
+_non
+86.3,15.8
+1.35
+1.15
+31.5
+K9-04
+(setvar "CLAYER" "0")
+_ZOOM
+_E
