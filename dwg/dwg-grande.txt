@@ -1,0 +1,53 @@
+Test file set: dwg-grande
+Built (UTC): 2026-11-29 20:36:45
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 100132
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 100130 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 100130 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-grande-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    LINE         100000 -> 100000
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  019a82b8f031f40dc30961a4aff002a0f4920f9097156de22ee8f82f82f9b503  dwg-grande.scr
+  8e077ffe3e60200a8d2b070dad5026cca59584ef8a0b7ec4a8368f8ee27095ae  dwg-grande-2010.dxf
+  7fbaee576b1c15bd2edbe17f247bd23dc031f4c2b70b7a442e675986b672f658  dwg-grande-2010.dwg
+  ee6e66cc26a92c6a45cd65d5f1238b90c36cd1a0ba3ac7cf3573a33a480b4c01  dwg-grande-2013.dxf
+  864769c5b6d93b80ed98878399ff8ff7237ff43652450b7cb97a194a22b0d126  dwg-grande-2013.dwg
+  2b7d9f6480dce83727971cee03d58955a1f4599a4859b43204226f753f1650cb  dwg-grande-2018.dxf
+  98f05d342c504f82715db025c3163ab0d8c3f3eec0dc7426a0ca8d4b5feb50bc  dwg-grande-2018.dwg
+
+RESULT: PASS
