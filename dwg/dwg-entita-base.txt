@@ -1,0 +1,57 @@
+Test file set: dwg-entita-base
+Built (UTC): 2026-11-29 10:54:42
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 150
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 148 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 148 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-entita-base-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ARC              2 ->     2
+    CIRCLE           2 ->     2
+    LINE             3 ->     3
+    LWPOLYLINE       2 ->     2
+    MTEXT            1 ->     1
+    TEXT             1 ->     1
+  
+  LWPOLYLINE detail: 2 polylines, 8 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  3a29c0616815e496726154533f3b699d111dd93e12e9dbb91de7c9dfc5f43f7e  dwg-entita-base.scr
+  79f995760fb4242b4235890006e7a279aa187c4e4ba420998b9b63e3ab694f66  dwg-entita-base-2010.dxf
+  5d57f91c5f83f76ac73f3815d920e8562d5e77377aa483824376885157c3795e  dwg-entita-base-2010.dwg
+  0b3ed8c8a702be05e464162852fb6ac542c750c5eba567c0b9d39a7d72023935  dwg-entita-base-2013.dxf
+  5c0e825be858361b114c0ad69eb9eabd5d788aa36928c36e94a63643666dbfc6  dwg-entita-base-2013.dwg
+  9536b9d6b33c79bc4fa95aed12b0ecd9a1da01ebc14c58bbb61bb4d3e6412788  dwg-entita-base-2018.dxf
+  b3518e9140923d4023b14135ee376ba6fe63bac43b76c782ffa7809147c898bd  dwg-entita-base-2018.dwg
+
+RESULT: PASS
