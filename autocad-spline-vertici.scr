@@ -1,0 +1,165 @@
+;Tecnigrafo 0.8.2 (issue #921) - autocad-spline-vertici
+;SPLINE by control vertices, made from the command line of AutoCAD 2021
+;(accoreconsole): PLINE with the control vertices, PEDIT Spline, SPLINE Object.
+;Degree from SPLINETYPE (5 quadratic, 6 cubic), higher degrees with SPLINEDIT
+;Refine Elevate order. V2 degree 2; V3 degree 3; V5 degree 5 (order 6); V10
+;degree 10 (order 11); VC from a closed polyline (closed and periodic); VE open,
+;first and last control vertex in the same point. Degree 1 cannot be made from
+;a script (Elevate order only raises the order): it is made by hand.
+;SPLINETYPE is a drawing variable: it goes back to the template value 6.
+CMDECHO
+1
+;--- V2: degree 2
+(setvar "SPLINETYPE" 5)
+_PLINE
+_non
+11.4,13.2
+_non
+23.7,31.9
+_non
+38.2,16.4
+_non
+52.9,34.7
+_non
+67.3,11.8
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;--- V3: degree 3
+(setvar "SPLINETYPE" 6)
+_PLINE
+_non
+11.9,53.6
+_non
+24.3,72.4
+_non
+39.1,57.2
+_non
+53.6,75.8
+_non
+68.2,52.9
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;--- V5: degree 3, then Elevate order 6 (degree 5)
+_PLINE
+_non
+12.6,93.1
+_non
+26.1,111.7
+_non
+40.8,96.4
+_non
+55.2,114.9
+_non
+69.7,92.2
+_non
+82.4,109.6
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_E
+6
+_X
+_X
+;--- V10: degree 3, then Elevate order 11 (degree 10)
+_PLINE
+_non
+13.2,133.4
+_non
+27.4,152.6
+_non
+41.6,136.1
+_non
+56.3,155.2
+_non
+70.9,131.7
+_non
+84.1,150.3
+_non
+96.8,138.9
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_E
+11
+_X
+_X
+;--- VC: from a closed polyline, degree 3 (closed and periodic)
+_PLINE
+_non
+111.2,12.6
+_non
+134.8,14.1
+_non
+141.7,33.5
+_non
+122.3,41.8
+_non
+107.6,29.4
+_C
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;--- VE: open, first and last vertex in the same point, degree 3
+_PLINE
+_non
+113.4,57.1
+_non
+136.9,55.8
+_non
+144.2,74.6
+_non
+125.7,83.3
+_non
+109.8,71.2
+_non
+113.4,57.1
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;--- back to the template value
+(setvar "SPLINETYPE" 6)
+_ZOOM
+_E
