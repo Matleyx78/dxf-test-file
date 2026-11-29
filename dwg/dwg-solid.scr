@@ -1,0 +1,179 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-solid
+;SOLID entities (2D fills): a quadrilateral, a bow tie (points along the
+;outline), a triangle, a solid continued from the previous one, one on a
+;colored layer, one with true color, one with THICKNESS and ELEVATION, one
+;drawn in an inclined UCS, one mirrored. Grid, snap and UCS icon settings
+;of the model viewport (*ACTIVE VPORT) with their own values, and a named
+;UCS.
+;Every object has its own values (bit comparison between DWG and DXF).
+;Grid, snap and UCS icon variables are saved in the drawing and are the
+;content of this file: they stay set. CLAYER, CECOLOR, THICKNESS,
+;ELEVATION and the current UCS go back to the template values.
+CMDECHO
+1
+_-LAYER
+_N
+SD-SOLIDI
+_C
+_T
+171,64,129
+SD-SOLIDI
+
+;S1: irregular quadrilateral (third point opposite to the second)
+_SOLID
+_non
+12.4,10.6
+_non
+61.7,12.3
+_non
+16.8,41.9
+_non
+57.2,37.4
+
+;S2: bow tie (points along the outline)
+_SOLID
+_non
+81.3,10.2
+_non
+123.6,11.8
+_non
+121.9,42.7
+_non
+83.1,40.4
+
+;S3: triangle (Enter at the fourth point)
+_SOLID
+_non
+142.6,10.9
+_non
+184.3,10.9
+_non
+163.1,43.6
+
+
+;S4, S5: a solid continued with two more points
+_SOLID
+_non
+203.4,10.5
+_non
+231.7,10.5
+_non
+205.9,26.3
+_non
+229.2,27.8
+_non
+207.6,44.1
+_non
+226.3,45.7
+
+;S6: on layer SD-SOLIDI, color ByLayer
+(setvar "CLAYER" "SD-SOLIDI")
+_SOLID
+_non
+12.9,62.4
+_non
+58.3,63.8
+_non
+14.7,93.2
+_non
+59.6,91.5
+
+(setvar "CLAYER" "0")
+;S7: true color 38,140,95 on the entity
+(setvar "CECOLOR" "RGB:38,140,95")
+_SOLID
+_non
+81.6,62.7
+_non
+122.4,61.9
+_non
+84.2,92.6
+_non
+119.8,94.3
+
+(setvar "CECOLOR" "BYLAYER")
+;S8: THICKNESS 6.35, ELEVATION 4.15
+(setvar "THICKNESS" 6.35)
+(setvar "ELEVATION" 4.15)
+_SOLID
+_non
+142.3,62.6
+_non
+183.7,63.4
+_non
+143.8,92.9
+_non
+181.6,91.7
+
+(setvar "THICKNESS" 0.0)
+(setvar "ELEVATION" 0.0)
+;S9: in a UCS rotated 30 degrees about X (inclined normal)
+_UCS
+_X
+30
+_SOLID
+_non
+203.2,62.4
+_non
+232.5,63.1
+_non
+204.7,84.6
+_non
+231.4,83.9
+
+_UCS
+_W
+;S10: mirrored copy of S1 about the vertical line x = 70.85
+_SOLID
+_non
+12.4,114.6
+_non
+61.7,116.3
+_non
+16.8,145.9
+_non
+57.2,141.4
+
+_MIRROR
+_L
+
+_non
+70.85,100
+_non
+70.85,160
+_N
+;--- named UCS: origin 25.4,18.7, rotated 22.5 about Z, saved as SD-UCS
+_UCS
+_O
+_non
+25.4,18.7
+_UCS
+_Z
+22.5
+_UCS
+_S
+SD-UCS
+_UCS
+_W
+;--- grid, snap and UCS icon of the model viewport
+GRIDMODE
+1
+GRIDUNIT
+7.5,12.5
+SNAPUNIT
+2.5,4.25
+SNAPBASE
+3.15,4.35
+SNAPANG
+15
+SNAPSTYL
+0
+SNAPMODE
+1
+GRIDDISPLAY
+6
+GRIDMAJOR
+7
+(setvar "UCSICON" 3)
+_ZOOM
+_E
