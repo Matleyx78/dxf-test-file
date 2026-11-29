@@ -1,0 +1,171 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setvar "SPLINETYPE" 5)
+5
+Command: _PLINE
+Specify start point: _non
+11.4,13.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+23.7,31.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+38.2,16.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+52.9,34.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+67.3,11.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: (setvar "SPLINETYPE" 6)
+6
+Command: _PLINE
+Specify start point: _non
+11.9,53.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+24.3,72.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+39.1,57.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+53.6,75.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+68.2,52.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+12.6,93.1
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+26.1,111.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+40.8,96.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+55.2,114.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+69.7,92.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+82.4,109.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _R
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _E
+Enter new order <4>: 6
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _X
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _PLINE
+Specify start point: _non
+13.2,133.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+27.4,152.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+41.6,136.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+56.3,155.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+70.9,131.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+84.1,150.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+96.8,138.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _R
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _E
+Enter new order <4>: 11
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _X
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _PLINE
+Specify start point: _non
+111.2,12.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+134.8,14.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+141.7,33.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+122.3,41.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+107.6,29.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+113.4,57.1
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+136.9,55.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+144.2,74.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+125.7,83.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+109.8,71.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+113.4,57.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: (setvar "SPLINETYPE" 6)
+6
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
