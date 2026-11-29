@@ -1,0 +1,79 @@
+;Tecnigrafo 0.8.2 (issue #921) - autocad-spline-blocco
+;Splines in a block (command line versions of AutoCAD 2021, accoreconsole).
+;Block SPLINE_BLK, base 0,0: one spline from 4 fit points and one by control
+;vertices (PLINE, PEDIT Spline, SPLINE Object). I1 inserted at 60,10 with scale
+;X 2, Y 1 (Z follows X), kept as an insert; I2 the same at 60,50, exploded;
+;I3 at 60,100 with scale X 2, Y 1 and rotation 30, exploded.
+CMDECHO
+1
+_SPLINE
+_non
+3.1,2.4
+_non
+11.7,13.9
+_non
+19.8,4.6
+_non
+28.3,15.2
+
+
+
+(setq tg-a (entlast))
+_PLINE
+_non
+2.6,21.3
+_non
+9.4,30.8
+_non
+17.2,23.1
+_non
+24.9,31.7
+_non
+31.5,22.6
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+(setq tg-b (entlast))
+_-BLOCK
+SPLINE_BLK
+_non
+0,0
+!tg-a
+!tg-b
+
+;--- I1: scale (2,1), kept
+_-INSERT
+SPLINE_BLK
+_non
+60,10
+2
+1
+0
+;--- I2: scale (2,1), exploded
+_-INSERT
+SPLINE_BLK
+_non
+60,50
+2
+1
+0
+_EXPLODE
+_L
+;--- I3: scale (2,1), rotation 30, exploded
+_-INSERT
+SPLINE_BLK
+_non
+60,100
+2
+1
+30
+_EXPLODE
+_L
+_ZOOM
+_E
