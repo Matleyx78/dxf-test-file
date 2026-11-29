@@ -1,0 +1,114 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _SPLINE
+Specify first point or [Object]: _non
+11.3,12.7
+Specify next point: _non
+24.9,31.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+41.2,18.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+57.8,36.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+73.5,14.9
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+11.6,52.3
+Specify next point: _non
+26.4,71.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+43.7,58.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+60.1,76.9
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent: _non
+17.2,74.5
+Specify end tangent: _non
+71.9,61.3
+Command: _SPLINE
+Specify first point or [Object]: _non
+12.1,92.4
+Specify next point: _non
+27.8,108.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+44.3,97.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+61.6,113.2
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent: _non
+21.7,89.6
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+12.8,132.5
+Specify next point: _non
+28.2,149.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+45.6,137.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+62.4,153.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent: _non
+74.1,148.2
+Command: _SPLINE
+Specify first point or [Object]: _non
+101.4,12.2
+Specify next point: _non
+117.9,29.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _F
+Specify fit tolerance <0.0000>: 0.85
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+134.6,15.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+151.3,33.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+167.2,13.1
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+103.7,55.4
+Specify next point: _non
+121.5,74.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+142.9,69.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+151.8,49.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+104.2,95.1
+Specify next point: _non
+122.6,116.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+144.1,109.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+153.4,90.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent: _non
+131.7,84.2
+Command: _SPLINE
+Specify first point or [Object]: _non
+105.9,133.6
+Specify next point: _non
+119.3,154.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _F
+Specify fit tolerance <0.0000>: 1.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+138.7,158.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+156.2,146.5
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+149.8,129.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent: _non
+112.4,127.8
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
