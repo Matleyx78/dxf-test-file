@@ -1,0 +1,439 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-blocchi
+;Block definitions with their own base points: a plain block, a ByBlock
+;block (color, linetype, lineweight), a block with entities on another
+;layer, nested blocks on three levels, a block with attribute definitions
+;(no mode, invisible, constant, verify, preset, lock position, multiple
+;lines), a block redefined after being inserted. Inserts with uniform, non-uniform and mirrored scales,
+;rotations, ByBlock properties, a MINSERT array, attribute values typed and
+;left to their defaults.
+;Every object has its own values (bit comparison between DWG and DXF).
+;ATTREQ (1) and ATTDIA are not changed: the console asks the attribute
+;values on the command line. Only drawing or not-saved variables are
+;changed (CLAYER, CECOLOR, CELTYPE, CELWEIGHT, TEXTSTYLE, TEXTSIZE, AFLAGS);
+;they go back to the template values at the end.
+;Each definition is made in an empty drawing and takes everything (_ALL):
+;all blocks are defined before the first insert.
+CMDECHO
+1
+(setq tg-afl (getvar "AFLAGS"))
+;--- linetype, layers, text style for one attribute
+_-LINETYPE
+_L
+DASHED
+acadiso.lin
+
+_-LAYER
+_N
+BK-INSERIMENTI,BK-INTERNO
+_C
+112
+BK-INSERIMENTI
+_C
+44
+BK-INTERNO
+_LT
+DASHED
+BK-INTERNO
+
+_-STYLE
+BK-ATTR
+arial.ttf
+0
+0.94
+0
+_N
+_N
+TEXTSTYLE
+Standard
+;=== definitions, all on layer 0 unless stated
+;--- BK-BASE: rectangle, circle, arc, text; base point 1.35,0.85
+_RECTANG
+_non
+0,0
+_non
+23.7,11.3
+_CIRCLE
+_non
+11.85,5.65
+3.45
+_ARC
+_non
+2.1,8.4
+_non
+5.3,10.2
+_non
+8.6,8.9
+_TEXT
+_non
+1.2,1.1
+1.75
+0
+BASE
+_-BLOCK
+BK-BASE
+_non
+1.35,0.85
+_ALL
+
+;--- BK-DABLOCCO: color, linetype and lineweight ByBlock; base point 0.45,-0.3
+(setvar "CECOLOR" "BYBLOCK")
+(setvar "CELTYPE" "ByBlock")
+(setvar "CELWEIGHT" -2)
+_CIRCLE
+_non
+0,0
+5.15
+_LINE
+_non
+-6.2,0
+_non
+6.2,0
+
+_LINE
+_non
+0,-4.3
+_non
+0,4.3
+
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELWEIGHT" -1)
+_-BLOCK
+BK-DABLOCCO
+_non
+0.45,-0.3
+_ALL
+
+;--- BK-LAYER: triangle on BK-INTERNO, circle on 0 with ACI 211; base point 8.7,0
+(setvar "CLAYER" "BK-INTERNO")
+_PLINE
+_non
+0,0
+_W
+0
+0
+_non
+17.4,0
+_non
+8.7,9.6
+_C
+(setvar "CLAYER" "0")
+(setvar "CECOLOR" "211")
+_CIRCLE
+_non
+8.7,3.2
+1.95
+(setvar "CECOLOR" "BYLAYER")
+_-BLOCK
+BK-LAYER
+_non
+8.7,0
+_ALL
+
+;--- BK-ANNIDATO: rectangle, BK-BASE (scale 0.75, rotation 12), BK-DABLOCCO (scale 1.15, rotation 27)
+_RECTANG
+_non
+0,0
+_non
+46.3,24.8
+_-INSERT
+BK-BASE
+_non
+3.1,4.7
+0.75
+
+12
+_-INSERT
+BK-DABLOCCO
+_non
+37.2,12.4
+1.15
+
+27
+_-BLOCK
+BK-ANNIDATO
+_non
+2.25,1.15
+_ALL
+
+;--- BK-ANNIDATO2: BK-ANNIDATO (scale 0.6, rotation 9.5) and a circle; base point -1.4,2.6
+_-INSERT
+BK-ANNIDATO
+_non
+0,0
+0.6
+
+9.5
+_CIRCLE
+_non
+31.4,14.7
+2.65
+_-BLOCK
+BK-ANNIDATO2
+_non
+-1.4,2.6
+_ALL
+
+;--- BK-ATTRIBUTI: rectangle and seven attribute definitions, one mode each (AFLAGS)
+_RECTANG
+_non
+0,0
+_non
+52.6,31.4
+;A1 no mode
+(setvar "AFLAGS" 0)
+_-ATTDEF
+
+CODICE
+Code
+K-17
+_non
+2.4,26.1
+2.35
+0
+;A2 invisible
+(setvar "AFLAGS" 1)
+_-ATTDEF
+
+NOTA
+Note
+hidden note
+_non
+2.4,21.3
+2.15
+0
+;A3 constant (value only)
+(setvar "AFLAGS" 2)
+_-ATTDEF
+
+COSTRUTTORE
+ACME-42
+_non
+2.4,16.8
+1.95
+0
+;A4 verify, text style BK-ATTR
+(setvar "AFLAGS" 4)
+_-ATTDEF
+
+TENSIONE
+Voltage
+24V
+_S
+BK-ATTR
+_non
+27.6,26.1
+2.55
+0
+TEXTSTYLE
+Standard
+;A5 preset
+(setvar "AFLAGS" 8)
+_-ATTDEF
+
+POSIZIONE
+Position
+Q7
+_non
+27.6,21.3
+2.05
+0
+;A6 lock position, justification MC, rotation 10.5
+(setvar "AFLAGS" 16)
+_-ATTDEF
+
+SIGLA
+Tag
+S-3
+_J
+_MC
+_non
+39.4,9.2
+2.75
+10.5
+;A7 multiple lines, width 24.5
+(setvar "AFLAGS" 32)
+_-ATTDEF
+
+DESCRIZIONE
+Description
+first line
+second line
+
+_non
+2.4,11.6
+_H
+1.85
+_W
+24.5
+(setvar "AFLAGS" tg-afl)
+_-BLOCK
+BK-ATTRIBUTI
+_non
+3.65,2.45
+_ALL
+
+;--- BK-RIDEFINITO: first a square, redefined with a circle after the inserts
+_RECTANG
+_non
+0,0
+_non
+9.4,9.4
+_-BLOCK
+BK-RIDEFINITO
+_non
+0.6,0.4
+_ALL
+
+;=== inserts, layer BK-INSERIMENTI
+(setvar "CLAYER" "BK-INSERIMENTI")
+;I1 BK-BASE, scale 1, rotation 7.5
+_-INSERT
+BK-BASE
+_non
+14.3,152.6
+1
+
+7.5
+;I2 BK-BASE, X 1.85, Y 0.65, rotation 3.25
+_-INSERT
+BK-BASE
+_non
+52.7,151.9
+1.85
+0.65
+3.25
+;I3 BK-BASE mirrored, X -1, Y 1, rotation 21
+_-INSERT
+BK-BASE
+_non
+109.4,152.2
+-1
+1
+21
+;I4 BK-BASE, scale 2.35, rotation 133
+_-INSERT
+BK-BASE
+_non
+151.8,141.3
+2.35
+
+133
+;I5 BK-DABLOCCO on layer 0, everything ByLayer, scale 1.4, rotation 4.75
+(setvar "CLAYER" "0")
+_-INSERT
+BK-DABLOCCO
+_non
+190.6,155.2
+1.4
+
+4.75
+;I6 BK-DABLOCCO with true color 214,87,33, linetype DASHED, lineweight 0.53, scale 1.65, rotation 15.25
+(setvar "CLAYER" "BK-INSERIMENTI")
+(setvar "CECOLOR" "RGB:214,87,33")
+(setvar "CELTYPE" "DASHED")
+(setvar "CELWEIGHT" 53)
+_-INSERT
+BK-DABLOCCO
+_non
+220.3,155.4
+1.65
+
+15.25
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELWEIGHT" -1)
+;I7 BK-LAYER, scale 1.3, rotation 6.5
+_-INSERT
+BK-LAYER
+_non
+12.7,118.4
+1.3
+
+6.5
+;I8 BK-ANNIDATO2 (three levels), scale 1.45, rotation 2.75
+_-INSERT
+BK-ANNIDATO2
+_non
+52.4,104.6
+1.45
+
+2.75
+;I9 MINSERT of BK-BASE: scale 0.55, rotation 4.5, 3 rows, 2 columns, distances 8.35 and 16.45
+_MINSERT
+BK-BASE
+_non
+128.6,102.3
+0.55
+
+4.5
+3
+2
+8.35
+16.45
+;I10 BK-ATTRIBUTI with typed values (order of the prompts: DESCRIZIONE, SIGLA,
+;TENSIONE, NOTA, CODICE, then TENSIONE again for Verify)
+_-INSERT
+BK-ATTRIBUTI
+_non
+12.6,61.4
+1
+
+0
+panel 3 left
+row B
+
+S-31
+230V
+check wiring
+K-29
+230V
+;I11 BK-ATTRIBUTI with the default values, scale 0.9, rotation 8
+_-INSERT
+BK-ATTRIBUTI
+_non
+78.3,58.9
+0.9
+
+8
+
+
+
+
+
+
+;I12, I13 BK-RIDEFINITO, then the block is redefined with a circle
+_-INSERT
+BK-RIDEFINITO
+_non
+182.6,68.7
+1.1
+
+2.15
+_-INSERT
+BK-RIDEFINITO
+_non
+203.9,72.1
+0.85
+
+36.5
+(setvar "CLAYER" "0")
+_CIRCLE
+_non
+231.7,66.4
+4.85
+_-BLOCK
+BK-RIDEFINITO
+_Y
+_non
+232.3,62.15
+_L
+
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "AFLAGS" tg-afl)
+(setvar "TEXTSIZE" 2.5)
+TEXTSTYLE
+Standard
+_ZOOM
+_E

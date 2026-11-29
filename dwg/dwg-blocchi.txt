@@ -1,0 +1,55 @@
+Test file set: dwg-blocchi
+Built (UTC): 2026-11-29 19:12:34
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 208
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 206 shared
+  only in 2010: BLOCKS ATTDEF x1, ENTITIES ATTRIB x2, OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x36, OBJECTS XRECORD x39
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 206 shared
+  only in 2013: BLOCKS ATTDEF x1, ENTITIES ATTRIB x2, OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x11, OBJECTS XRECORD x14
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-blocchi-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ATTRIB          12 ->    12
+    INSERT          13 ->    13
+    SEQEND           2 ->     2
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  6e1680cc51637ac3860e481644d83cf47ee30d502241ff9d947eb3eac5a5d950  dwg-blocchi.scr
+  40e8b4f6144d7905ca5159c8cb3ab5cb9ce62109573bca4e60031c11748ee7a2  dwg-blocchi-2010.dxf
+  10d9c404100555773a9ef64598978f131cd81a9330e803b64950511dc1a5d1a8  dwg-blocchi-2010.dwg
+  242845c26b7624078bbb225e120f4857a1575e679efa6295527fe6ae5276f0fb  dwg-blocchi-2013.dxf
+  c795ba9ac36297a98a388c377c87c8049d84bc04eca4b26762102e233f9a21cf  dwg-blocchi-2013.dwg
+  7f97de26524e036cdcc010b8f85a5fd863d872749384ae77fc45044665ec0a62  dwg-blocchi-2018.dxf
+  7f4c021dfde19a21d9e9dec4b966e0a12b4cd744249ce749a2880af83249c026  dwg-blocchi-2018.dwg
+
+RESULT: PASS
