@@ -1,0 +1,51 @@
+Test file set: dwg-vuoto
+Built (UTC): 2026-11-29 10:04:21
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 132
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 130 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 130 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-vuoto-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  ad125348ee0ab9b5f1d93ccd5d9294d22fa854b48375dc6ef7789b71ab78cbef  dwg-vuoto.scr
+  e1524341a58143bac2c3f2229bb47e415df9225762107b10ef10b04ce46afd6f  dwg-vuoto-2010.dxf
+  433ade5d7967dac6d8470ddba519b604809dfb15a258b50c8afab5a9d99944ed  dwg-vuoto-2010.dwg
+  65a1523c3aa47898577cf546c66aded3150d2f5df622f7ffb4dc821575243392  dwg-vuoto-2013.dxf
+  2d8e5ecb39c4f7098858c1030bbe8a9c302b2f7f2efc8bf454b0f770034c2e8d  dwg-vuoto-2013.dwg
+  b33048ab16ebae8c2e4faa6936c76808432a5252a405c6789ba9b151cc4b1351  dwg-vuoto-2018.dxf
+  3da45bfd69f9b164d99a2aa5a1c364f48134a7d5a3d3ad18431ebe0d149397d9  dwg-vuoto-2018.dwg
+
+RESULT: PASS
