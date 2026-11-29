@@ -1,0 +1,7 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-vuoto
+;New drawing from acadiso-Tecnigrafo.dwt, nothing drawn. The DWG and DXF
+;twins hold only what the template puts in every drawing, among them
+;CELLSTYLEMAP, ACDBDETAILVIEWSTYLE and ACDBSECTIONVIEWSTYLE.
+;No drawing setting is changed: the drawing is the template as it is.
+CMDECHO
+1
