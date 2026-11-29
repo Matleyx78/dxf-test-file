@@ -1,0 +1,82 @@
+[a mano nella riga di comando di AutoCAD 2021 con interfaccia]
+Comando: SPLINE
+Impostazioni correnti: Metodo=Adatta   Nodi=Corda
+Specificare primo punto o [Metodo/Nodi/Oggetto]: _M
+Specificare metodo di creazione spline [Adatta/VC] <Adatta>: _F
+Impostazioni correnti: Metodo=Adatta   Nodi=Corda
+Specificare primo punto o [Metodo/Nodi/Oggetto]: _K
+Immettere parametrizzazione dei nodi [Corda/radice Quadrata/Uniforme] <Corda>: _C
+Impostazioni correnti: Metodo=Adatta   Nodi=Corda
+Specificare primo punto o [Metodo/Nodi/Oggetto]: 11.3,12.7
+Specificare punto successivo o [Inizio tangenza/Tolleranza]: 24.9,31.6
+Specificare il punto successivo o [fine Tangenza/toLleranza/Annulla]: 41.2,18.4
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 57.8,36.1
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 73.5,14.9
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]:
+Comando: SPLINE
+Impostazioni correnti: Metodo=Adatta   Nodi=Corda
+Specificare primo punto o [Metodo/Nodi/Oggetto]: _K
+Immettere parametrizzazione dei nodi [Corda/radice Quadrata/Uniforme] <Corda>: _S
+Impostazioni correnti: Metodo=Adatta   Nodi=Radice quadrata
+Specificare primo punto o [Metodo/Nodi/Oggetto]: 11.3,52.7
+Specificare punto successivo o [Inizio tangenza/Tolleranza]: 24.9,71.6
+Specificare il punto successivo o [fine Tangenza/toLleranza/Annulla]: 41.2,58.4
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 57.8,76.1
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 73.5,54.9
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]:
+Comando: SPLINE
+Impostazioni correnti: Metodo=Adatta   Nodi=Radice quadrata
+Specificare primo punto o [Metodo/Nodi/Oggetto]: _M
+Specificare metodo di creazione spline [Adatta/VC] <Adatta>: _CV
+Impostazioni correnti: Metodo=VC   Grado=3
+Specificare primo punto o [Metodo/graDo/Oggetto]: _D
+Digitare grado di spline <3>: 1
+Impostazioni correnti: Metodo=VC   Grado=1
+Specificare primo punto o [Metodo/graDo/Oggetto]: 101.7,12.4
+Specificare punto successivo: 118.3,33.9
+Immettere il punto successivo o [Annulla]: 136.2,16.8
+Specificare punto successivo o [Chiudi/Annulla]: 152.9,35.2
+Specificare punto successivo o [Chiudi/Annulla]: 169.4,14.6
+Specificare punto successivo o [Chiudi/Annulla]:
+Comando: SPLINE
+Impostazioni correnti: Metodo=VC   Grado=1
+Specificare primo punto o [Metodo/graDo/Oggetto]: _M
+Specificare metodo di creazione spline [Adatta/VC] <VC>: _CV
+Impostazioni correnti: Metodo=VC   Grado=1
+Specificare primo punto o [Metodo/graDo/Oggetto]: _D
+Digitare grado di spline <1>: 1
+Digitare grado di spline <1>: 104.3,52.6
+È richiesto un valore intero compreso tra -32768 e 32767, o la parola chiave di un'opzione.
+Digitare grado di spline <1>: 123.8,73.1
+È richiesto un valore intero compreso tra -32768 e 32767, o la parola chiave di un'opzione.
+Digitare grado di spline <1>: 146.5,66.7
+È richiesto un valore intero compreso tra -32768 e 32767, o la parola chiave di un'opzione.
+Digitare grado di spline <1>: 1
+Digitare grado di spline <1>: 104.3,52.6
+È richiesto un valore intero compreso tra -32768 e 32767, o la parola chiave di un'opzione.
+Digitare grado di spline <1>: 1
+Digitare grado di spline <1>: 1
+Digitare grado di spline <1>:
+Impostazioni correnti: Metodo=VC   Grado=1
+Specificare primo punto o [Metodo/graDo/Oggetto]: 104.3,52.6
+Specificare punto successivo: 123.8,73.1
+Immettere il punto successivo o [Annulla]: 146.5,66.7
+Specificare punto successivo o [Chiudi/Annulla]: 155.2,47.9
+Specificare punto successivo o [Chiudi/Annulla]: _C
+Comando: SPLINE
+Impostazioni correnti: Metodo=Adatta   Nodi=Corda
+Specificare primo punto o [Metodo/Nodi/Oggetto]: _K
+Immettere parametrizzazione dei nodi [Corda/radice Quadrata/Uniforme] <Corda>: _U
+Impostazioni correnti: Metodo=Adatta   Nodi=Uniforme
+Specificare primo punto o [Metodo/Nodi/Oggetto]: 11.3,92.7
+Specificare punto successivo o [Inizio tangenza/Tolleranza]: 24.9,111.6
+Specificare il punto successivo o [fine Tangenza/toLleranza/Annulla]: 41.2,98.4
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 57.8,116.1
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]: 73.5,94.9
+Specificare punto successivo o [fine Tangenza/toLleranza/Annulla/Chiudi]:
+[eseguito come script: autocad-spline-a-mano.scr]
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
