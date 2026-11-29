@@ -1,0 +1,145 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-quote-z
+;Z coordinates, elevation, thickness and inclined normals: lines with Z,
+;circle, arc and text in Z, THICKNESS on circle and line, polylines with
+;positive and negative ELEVATION, circle and polyline in a UCS turned 45
+;degrees about X, a circle with thickness in a UCS turned 180 degrees about Y.
+;Every object has its own values (bit comparison between DWG and DXF).
+;Only drawing variables are changed (CLAYER, THICKNESS, ELEVATION, TEXTSIZE,
+;PLINEWID, UCS); they go back to the template values.
+CMDECHO
+1
+_-LAYER
+_N
+QZ-QUOTE,QZ-INCLINATI
+_C
+52
+QZ-QUOTE
+_C
+176
+QZ-INCLINATI
+
+(setvar "CLAYER" "QZ-QUOTE")
+;--- lines: constant Z 12.6, then Z from -4.3 to 17.9
+_LINE
+_non
+7.4,6.1,12.6
+_non
+33.9,9.8,12.6
+
+_LINE
+_non
+8.2,18.7,-4.3
+_non
+29.5,27.4,17.9
+
+;--- circle with center at Z 9.1
+_CIRCLE
+_non
+52.6,14.2,9.1
+6.4
+;--- arc through three points at Z 6.8 (ELEVATION: after a 3D first point ARC asks for 2D points)
+(setvar "ELEVATION" 6.8)
+_ARC
+_non
+96.1,44.2
+_non
+104.7,53.9
+_non
+115.3,46.6
+(setvar "ELEVATION" 0.0)
+;--- THICKNESS 13.7: circle and line; text at Z 4.7 (TEXT does not take THICKNESS)
+(setvar "THICKNESS" 13.7)
+_CIRCLE
+_non
+74.1,15.8
+5.2
+_LINE
+_non
+91.3,8.6
+_non
+112.7,21.4
+
+(setvar "THICKNESS" 0.0)
+_TEXT
+_non
+13.6,91.2,4.7
+3.2
+0
+Quota Z
+;--- polyline with ELEVATION 21.3 and THICKNESS 8.9, tangent arc
+(setvar "ELEVATION" 21.3)
+(setvar "THICKNESS" 8.9)
+_PLINE
+_non
+12.5,42.1
+_non
+34.8,42.1
+_A
+_non
+41.7,55.3
+_L
+_non
+27.9,61.6
+
+;--- polyline with ELEVATION -17.6, width 0.45, arc with included angle 83
+(setvar "ELEVATION" -17.6)
+(setvar "THICKNESS" 0.0)
+_PLINE
+_non
+52.3,41.4
+_W
+0.45
+0.45
+_non
+77.6,41.4
+_A
+_A
+83
+_non
+81.2,58.7
+
+(setvar "ELEVATION" 0.0)
+;--- UCS turned 45 degrees about X: circle, then polyline at UCS elevation 5.4
+(setvar "CLAYER" "QZ-INCLINATI")
+_UCS
+_X
+45
+_CIRCLE
+_non
+131.5,22.7
+7.1
+(setvar "ELEVATION" 5.4)
+_PLINE
+_non
+128.3,41.6
+_W
+0
+0
+_non
+149.2,41.6
+_non
+149.2,57.3
+
+(setvar "ELEVATION" 0.0)
+_UCS
+_W
+;--- UCS turned 180 degrees about Y: circle with THICKNESS 7.3
+_UCS
+_Y
+180
+(setvar "THICKNESS" 7.3)
+_CIRCLE
+_non
+47.8,82.4
+6.9
+(setvar "THICKNESS" 0.0)
+_UCS
+_W
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "THICKNESS" 0.0)
+(setvar "ELEVATION" 0.0)
+(setvar "PLINEWID" 0.0)
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
