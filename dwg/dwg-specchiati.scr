@@ -1,0 +1,208 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-specchiati
+;Mirrored objects. Group 1 (layer SP-PIANO): circle, arc, polyline, texts
+;mirrored in the plane with MIRROR (normal stays +Z), one text with MIRRTEXT 1.
+;Group 2 (SP-UCS): objects drawn in a UCS turned 180 degrees about Y (normal -Z).
+;Group 3 (SP-RUOTATI): objects turned 180 degrees about X with ROTATE3D.
+;Every object has its own values (bit comparison between DWG and DXF).
+;Only drawing variables are changed (CLAYER, MIRRTEXT, TEXTSIZE, PLINEWID,
+;UCS); they go back to the template values.
+CMDECHO
+1
+_-LAYER
+_N
+SP-PIANO,SP-UCS,SP-RUOTATI
+_C
+31
+SP-PIANO
+_C
+141
+SP-UCS
+_C
+221
+SP-RUOTATI
+
+;=== group 1: mirrored in the plane about the line x = -3.7
+(setvar "CLAYER" "SP-PIANO")
+;--- circle
+_CIRCLE
+_non
+21.6,14.3
+5.8
+_MIRROR
+_L
+
+_non
+-3.7,0
+_non
+-3.7,10
+_N
+;--- arc through three points
+_ARC
+_non
+12.1,31.7
+_non
+19.4,38.9
+_non
+28.3,33.2
+_MIRROR
+_L
+
+_non
+-3.7,0
+_non
+-3.7,10
+_N
+;--- polyline: width 0.35, one arc segment (included angle 71)
+_PLINE
+_non
+9.2,47.6
+_W
+0.35
+0.35
+_non
+31.8,47.6
+_A
+_A
+71
+_non
+37.4,58.3
+_L
+_non
+22.9,63.1
+
+_MIRROR
+_L
+
+_non
+-3.7,0
+_non
+-3.7,10
+_N
+;--- text, middle center, MIRRTEXT 0: the copy stays readable
+_TEXT
+_J
+_MC
+_non
+24.8,74.6
+3.3
+6.5
+Specchiato MC
+_MIRROR
+_L
+
+_non
+-3.7,0
+_non
+-3.7,10
+_N
+;--- text, left, MIRRTEXT 1: the copy is written backwards
+_TEXT
+_non
+13.5,84.1
+2.7
+0
+Specchiato rovescio
+(setvar "MIRRTEXT" 1)
+_MIRROR
+_L
+
+_non
+-3.7,0
+_non
+-3.7,10
+_N
+(setvar "MIRRTEXT" 0)
+;=== group 2: drawn in a UCS turned 180 degrees about Y (points are UCS points)
+(setvar "CLAYER" "SP-UCS")
+_UCS
+_Y
+180
+_CIRCLE
+_non
+47.3,118.6
+7.9
+_ARC
+_C
+_non
+63.2,121.4
+_non
+71.5,125.9
+_A
+97
+_PLINE
+_non
+39.6,137.2
+_W
+0.55
+1.25
+_non
+58.4,137.2
+_A
+_non
+64.9,148.7
+_L
+_non
+51.3,156.1
+
+_TEXT
+_non
+42.7,165.3
+4.1
+11.5
+Rovesciato UCS
+_UCS
+_W
+;=== group 3: turned 180 degrees about the line y = 190 parallel to X
+(setvar "CLAYER" "SP-RUOTATI")
+_CIRCLE
+_non
+131.8,127.4
+6.6
+_ROTATE3D
+_L
+
+_X
+_non
+0,190
+180
+_PLINE
+_non
+118.3,141.9
+_W
+0.15
+0.15
+_non
+146.7,141.9
+_A
+_A
+-58
+_non
+153.2,152.6
+
+_ROTATE3D
+_L
+
+_X
+_non
+0,190
+180
+_TEXT
+_non
+122.4,163.8
+3.6
+0
+Ruotato X
+_ROTATE3D
+_L
+
+_X
+_non
+0,190
+180
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "MIRRTEXT" 0)
+(setvar "PLINEWID" 0.0)
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E

@@ -1,0 +1,55 @@
+Test file set: dwg-specchiati
+Built (UTC): 2026-11-29 11:26:12
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 152
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 150 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 150 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-specchiati-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ARC              3 ->     3
+    CIRCLE           4 ->     4
+    LWPOLYLINE       4 ->     4
+    TEXT             6 ->     6
+  
+  LWPOLYLINE detail: 4 polylines, 15 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  8376ac671958303fa92c24798ad84cf9dfb61004a952032741dddc9551665042  dwg-specchiati.scr
+  6b12f6d630bf0144d6d483db48551adf9d37deab324c104138e986b91fe98c68  dwg-specchiati-2010.dxf
+  55bb34f26a6ef5ec71db9663e094860deb3d1cfd85487607ea1a9afaa6bf81bc  dwg-specchiati-2010.dwg
+  85cfb6da329e05d5fd9915e9599431e728f0fdcdad31ec6c48bb50fd058bfd62  dwg-specchiati-2013.dxf
+  c3db5526d20d0212c1fa16b4f23d69e07a1dbf10be1fe24bcb3dab9557dff268  dwg-specchiati-2013.dwg
+  02abfb0a620aaf64fd7ffcfaae66fb9eaf11ea4ada542633be260bc084195950  dwg-specchiati-2018.dxf
+  fc7aab90d9ce56db667c06d1e30a46ea67bd1e00cc633a891e2d1474bc1a24c4  dwg-specchiati-2018.dwg
+
+RESULT: PASS
