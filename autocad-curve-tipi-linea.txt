@@ -1,0 +1,137 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _-LINETYPE
+Current line type:  "ByLayer"
+Enter an option [?/Create/Load/Set]: _L
+Enter linetype(s) to load: TRATTO
+Enter name of linetype file to search <acadiso.lin>: tratto-simbolo.lin
+Linetype "TRATTO" loaded.
+Enter an option [?/Create/Load/Set]:
+Command: (setvar "CELTYPE" "TRATTO")
+"TRATTO"
+Command: _SPLINE
+Specify first point or [Object]: _non
+5.3,10.2
+Specify next point: _non
+22.6,31.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+41.9,14.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+60.4,35.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+78.2,12.1
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+115.4,22.6
+Specify endpoint of axis: _non
+140.7,22.6
+Specify distance to other axis or [Rotation]: 11.3
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+185.2,22.6
+Specify endpoint of axis: _non
+207.9,31.1
+Specify distance to other axis or [Rotation]: 8.4
+Specify start angle or [Parameter]: 25
+Specify end angle or [Parameter/Included angle]: 290
+Command: _PLINE
+Specify start point: _non
+0,60
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <0.0000>: 0.8
+Specify ending width <0.8000>: 0.8
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+24,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+36,72
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+36,84
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _A
+Specify included angle: -120
+Specify endpoint of arc (hold Ctrl to switch direction) or [CEnter/Radius]: _non
+18,92
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]:
+Command: (setq tg-p1 (entlast))
+<Entity name: 1fa4e9b5980>
+Command: _PLINE
+Specify start point: _non
+0,110
+Current line-width is 0.8000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <0.8000>: 0.6
+Specify ending width <0.6000>: 0.6
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+24,110
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+36,122
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+36,134
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _A
+Specify included angle: -120
+Specify endpoint of arc (hold Ctrl to switch direction) or [CEnter/Radius]: _non
+18,142
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _L
+Enter polyline linetype generation option [ON/OFF] <Off>: _ON
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: (setq tg-p2 (entlast))
+<Entity name: 1fa4e9b5990>
+Command: (setvar "CELTYPE" "ByLayer")
+"ByLayer"
+Command: (setvar "PLINEWID" 0.0)
+0.0
+Command: _-BLOCK
+Enter block name or [?]: STIRATO
+Specify insertion base point or [Annotative/mOde]: _non
+0,60
+Select objects: !tg-p1
+<Entity name: 1fa4e9b5980>
+1 found
+Select objects: !tg-p2
+<Entity name: 1fa4e9b5990>
+1 found, 2 total
+Select objects:
+Command: _-INSERT
+Enter block name or [?]: STIRATO
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+100,60
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _-INSERT
+Enter block name or [?] <STIRATO>: STIRATO
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+100,160
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _EXPLODE
+Select object: _L
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E

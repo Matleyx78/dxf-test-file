@@ -1,0 +1,123 @@
+;Tecnigrafo 0.8.2 (issue #921) - autocad-curve-tipi-linea
+;Linetype TRATTO (5, -2, from tratto-simbolo.lin of dxf-test-file) along
+;curves, and a stretched block (tecnigrafo #762), command line versions of
+;AutoCAD 2021 (accoreconsole). C1 spline from fit points, C2 full ellipse,
+;C3 elliptical arc, all with TRATTO on the entity. Block STIRATO: P1 polyline
+;width 0.8 with two arc segments, TRATTO, PLINEGEN off; P2 the same shape,
+;width 0.6, TRATTO, Ltype gen on (PEDIT). I1 inserted with scale X 2, Y 1;
+;I2 the same, exploded.
+CMDECHO
+1
+_-LINETYPE
+_L
+TRATTO
+tratto-simbolo.lin
+
+;--- curves with TRATTO
+(setvar "CELTYPE" "TRATTO")
+_SPLINE
+_non
+5.3,10.2
+_non
+22.6,31.4
+_non
+41.9,14.7
+_non
+60.4,35.8
+_non
+78.2,12.1
+
+
+
+_ELLIPSE
+_C
+_non
+115.4,22.6
+_non
+140.7,22.6
+11.3
+_ELLIPSE
+_A
+_C
+_non
+185.2,22.6
+_non
+207.9,31.1
+8.4
+25
+290
+;--- block STIRATO, base 0,0
+_PLINE
+_non
+0,60
+_W
+0.8
+0.8
+_non
+24,60
+_A
+_non
+36,72
+_L
+_non
+36,84
+_A
+_A
+-120
+_non
+18,92
+
+(setq tg-p1 (entlast))
+_PLINE
+_non
+0,110
+_W
+0.6
+0.6
+_non
+24,110
+_A
+_non
+36,122
+_L
+_non
+36,134
+_A
+_A
+-120
+_non
+18,142
+
+_PEDIT
+_L
+_L
+_ON
+
+(setq tg-p2 (entlast))
+(setvar "CELTYPE" "ByLayer")
+(setvar "PLINEWID" 0.0)
+_-BLOCK
+STIRATO
+_non
+0,60
+!tg-p1
+!tg-p2
+
+_-INSERT
+STIRATO
+_non
+100,60
+2
+1
+0
+_-INSERT
+STIRATO
+_non
+100,160
+2
+1
+0
+_EXPLODE
+_L
+_ZOOM
+_E
