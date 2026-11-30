@@ -1,0 +1,58 @@
+Test file set: dwg-xref
+Built (UTC): 2026-11-30 04:22:24
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+External references (copied next to the drawing, not published): dwg-xref-parte-2018.dwg, dwg-xref-parte-2013.dwg
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+xref dwg-xref-parte-2018 in DXF 2018: 70 = 36, path dwg-xref-parte-2018.dwg
+xref dwg-xref-parte-2013 in DXF 2018: 70 = 44, path dwg-xref-parte-2013.dwg
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 152
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 150 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 150 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-xref-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    INSERT           3 ->     3
+    LWPOLYLINE       1 ->     1
+    TEXT             1 ->     1
+  
+  LWPOLYLINE detail: 1 polylines, 4 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  9bc06f9ee4b1352c0d06e893353579aaec2750345d8c565864668a690d03649e  dwg-xref.scr
+  3c4010ea3906c19e1475506bb7911d9cbe17a8f6c058765f985ff913a18a0fbd  dwg-xref-2010.dxf
+  b10db5e734bbb020007745a509d47dac73daaad41aefa00bfaed1891508dc296  dwg-xref-2010.dwg
+  6b2f7d71c1f31eb1144df55841c807ff3ece104205924ade7216e435397ab38f  dwg-xref-2013.dxf
+  c93b04bad46b0c49e6b9c4662df123215e266bbf2d366600517e58d866163a5b  dwg-xref-2013.dwg
+  3943e18d66692a88c9171738b5d7c9de3aec9000d2bf98870e813b8b6dd6f213  dwg-xref-2018.dxf
+  4666f020558e296bb1731fba19e9f49d230d41b3506508df8828285cfc5238a6  dwg-xref-2018.dwg
+
+RESULT: PASS

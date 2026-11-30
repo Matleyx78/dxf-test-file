@@ -1,0 +1,56 @@
+Test file set: dwg-xref-parte
+Built (UTC): 2026-11-30 04:21:01
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 145
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 143 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 143 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-xref-parte-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    INSERT           2 ->     2
+    LINE             1 ->     1
+    LWPOLYLINE       1 ->     1
+    TEXT             1 ->     1
+  
+  LWPOLYLINE detail: 1 polylines, 4 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  f8dcf4ea02cf3518913bae363d9236bbb51c91452b5c8165ca1c7659054f8de5  dwg-xref-parte.scr
+  c8f86399972a35bc538f9a7edf222a8585f1afac07cefce961357305a7b60719  dwg-xref-parte-2010.dxf
+  3e16d3e04d9e9472ee4513d5203ba374db07d5387496a77b04076ad375cf7d92  dwg-xref-parte-2010.dwg
+  9097a9c8c9451ec877c3f763fb37b80b03490a984dea7b41b5c420918ea0e5ed  dwg-xref-parte-2013.dxf
+  74238c1cd2c0797e39437483cfae8382754eb41a5e9bcfeafb6db20baa14c595  dwg-xref-parte-2013.dwg
+  2be504461761ecb275491d25ae1a2b7a2419ffa3f44750c17763a738be3673a7  dwg-xref-parte-2018.dxf
+  2beca19f08ce0345eb406cadabcd82b290bcae90e584e712917fc500c6cc68c5  dwg-xref-parte-2018.dwg
+
+RESULT: PASS
