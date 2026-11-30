@@ -1,0 +1,542 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _SPLINE
+Specify first point or [Object]: _non
+12.4,21.7
+Specify next point: _non
+31.8,47.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+55.6,26.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+78.2,51.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+101.3,28.4
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+141.2,18.3
+Specify next point: _non
+168.9,14.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+192.7,37.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+171.4,62.5
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+139.6,51.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _PLINE
+Specify start point: _non
+222.6,19.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+238.1,58.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+261.9,17.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+284.3,61.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+307.5,23.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+341.7,21.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+377.4,16.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+398.2,44.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+368.6,66.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+336.9,52.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+442.8,18.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+459.6,59.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+482.3,15.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+506.9,61.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+529.4,21.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _R
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _W
+Spline is not rational. Will make it so.
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 3.4
+Enter new weight (current = 3.4000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 0.55
+Enter new weight (current = 0.5500) or [Next/Previous/Select point/eXit] <N>: _X
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _X
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _SPLINE
+Specify first point or [Object]: _non
+12.6,121.3
+Specify next point: _non
+32.1,147.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+55.9,126.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+78.4,152.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+101.7,128.9
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _LINE
+Specify first point: _non
+20.7,108.4
+Specify next point or [Undo]: _non
+28.2,162.6
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+36.4,109.5
+Specify second point of arc or [Center/End]: _non
+42.9,136.7
+Specify end point of arc: _non
+37.3,164.1
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+57.8,137.6
+Specify radius of circle or [Diameter]: 9.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+74.6,138.7
+Specify endpoint of axis: _non
+76.4,159.1
+Specify distance to other axis or [Rotation]: 4.7
+Command: _PLINE
+Specify start point: _non
+84.7,106.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+88.1,135.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+85.3,166.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+93.2,163.6
+Specify next point: _non
+96.5,140.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+94.9,112.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _PLINE
+Specify start point: _non
+12.9,218.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+29.8,259.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+52.6,215.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+77.2,261.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+99.7,221.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _R
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _W
+Spline is not rational. Will make it so.
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 2.6
+Enter new weight (current = 2.6000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 0.65
+Enter new weight (current = 0.6500) or [Next/Previous/Select point/eXit] <N>: _X
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _X
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _LINE
+Specify first point: _non
+21.3,207.9
+Specify next point or [Undo]: _non
+26.8,266.4
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+37.6,206.2
+Specify second point of arc or [Center/End]: _non
+44.1,236.5
+Specify end point of arc: _non
+38.4,268.7
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+58.3,236.9
+Specify radius of circle or [Diameter] <9.6000>: 9.8
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+75.1,238.2
+Specify endpoint of axis: _non
+76.7,259.4
+Specify distance to other axis or [Rotation]: 4.4
+Command: _PLINE
+Specify start point: _non
+85.6,204.7
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+89.2,236.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+86.1,269.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+93.8,268.2
+Specify next point: _non
+97.1,239.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+95.2,203.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+141.6,318.7
+Specify next point: _non
+169.3,314.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+193.1,338.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+171.8,362.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+140.1,352.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _LINE
+Specify first point: _non
+135.2,341.7
+Specify next point or [Undo]: _non
+199.6,329.4
+Specify next point or [Undo]:
+Command: _PLINE
+Specify start point: _non
+342.3,321.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+377.9,316.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+398.6,345.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+369.2,366.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+337.4,352.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Open/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+368.7,341.2
+Specify endpoint of axis: _non
+398.5,343.6
+Specify distance to other axis or [Rotation]: 7.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _LINE
+Specify first point: _non
+3.9,58.2
+Specify next point or [Undo]: _end
+of 14.526,26.682
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+109.6,57.3
+Specify next point or [Undo]: _end
+of 98.529,33.054
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+57.1,72.4
+Specify next point or [Undo]: _mid
+of 51.879,28.069
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+47.3,74.9
+Specify next point or [Undo]: _nea
+to 43.438,36.756
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+66.2,77.1
+Specify next point or [Undo]: _per
+to 78.402,51.426
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+21.6,81.3
+Specify next point or [Undo]: _tan
+to 83.781,51.236
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+128.3,76.4
+Specify next point or [Undo]: _mid
+of 188.047,50.673
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+205.1,72.8
+Specify next point or [Undo]: _nea
+to 192.282,36.393
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+207.4,9.7
+Specify next point or [Undo]: _per
+to 188.011,26.313
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+124.9,8.2
+Specify next point or [Undo]: _tan
+to 160.699,12.499
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+216.2,63.1
+Specify next point or [Undo]: _end
+of 224.278,23.455
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+313.8,62.4
+Specify next point or [Undo]: _end
+of 305.16,27.312
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+262.7,74.6
+Specify next point or [Undo]: _mid
+of 259.434,38.805
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+248.3,76.9
+Specify next point or [Undo]: _nea
+to 250.216,42.254
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+271.4,79.3
+Specify next point or [Undo]: _per
+to 278.937,45.363
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+231.8,83.5
+Specify next point or [Undo]: _tan
+to 291.743,42.459
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+329.4,77.3
+Specify next point or [Undo]: _mid
+of 360.265,60.183
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+409.2,74.1
+Specify next point or [Undo]: _nea
+to 372.8,59.095
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+411.6,8.8
+Specify next point or [Undo]: _per
+to 385.66,29.67
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+326.1,7.4
+Specify next point or [Undo]: _tan
+to 341.911,46.839
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+436.3,64.2
+Specify next point or [Undo]: _end
+of 444.609,22.764
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+536.7,63.5
+Specify next point or [Undo]: _end
+of 526.856,25.545
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+483.9,76.2
+Specify next point or [Undo]: _mid
+of 472.956,43.906
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+469.4,78.6
+Specify next point or [Undo]: _nea
+to 464.922,50.815
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+492.8,80.7
+Specify next point or [Undo]: _per
+to 491.452,40.9
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+451.7,84.9
+Specify next point or [Undo]: _tan
+to 520.097,32.527
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+14.1,176.2
+Specify next point or [Undo]: _int
+of 26.145,146.061
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+30.3,177.4
+Specify next point or [Undo]: _int
+of 43.117,137.127
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+50.6,178.1
+Specify next point or [Undo]: _int
+of 60.282,128.103
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+66.9,179.3
+Specify next point or [Undo]: _int
+of 70.533,142.638
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+80.2,180.4
+Specify next point or [Undo]: _int
+of 87.015,149.799
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+99.8,181.6
+Specify next point or [Undo]: _int
+of 96.806,137.129
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+13.6,281.2
+Specify next point or [Undo]: _int
+of 24.952,244.344
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+31.4,282.3
+Specify next point or [Undo]: _int
+of 44.194,243.053
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+51.7,283.5
+Specify next point or [Undo]: _int
+of 49.808,241.238
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+68.2,284.6
+Specify next point or [Undo]: _int
+of 71.209,241.512
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+81.9,285.7
+Specify next point or [Undo]: _int
+of 89.251,234.541
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+101.3,286.8
+Specify next point or [Undo]: _int
+of 97.226,225.897
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+151.4,381.5
+Specify next point or [Undo]: _int
+of 191.449,330.827
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+352.6,383.7
+Specify next point or [Undo]: _int
+of 390.045,337.467
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
