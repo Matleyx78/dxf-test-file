@@ -1,0 +1,53 @@
+Test file set: dwg-solid
+Built (UTC): 2026-11-29 19:26:04
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 145
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 143 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 143 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-solid-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    SOLID           11 ->    11
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  04151700d29d86cb13e661e9563e5bc2c1b014ea2be28d87a56df2c836cbf444  dwg-solid.scr
+  9ff4ba6f1849c1004df201e22ccb226286650d007234501530e054de02c14811  dwg-solid-2010.dxf
+  2219369e217a269da346ada1e57a62e98b83d05d03a6ef793198bf93f4c54609  dwg-solid-2010.dwg
+  569e3978adf5e8d00dc1619c1adf7e04348c0b2ec732ef9cf2517d43995b0e2c  dwg-solid-2013.dxf
+  d985f3ffd8140741853c53bffc6841661d1adc49b7709c1cfce96211cc47eddb  dwg-solid-2013.dwg
+  c2493f0c3047b3a86daa9cb9ded63937c1e213299a7fc553d50f6c74f098540d  dwg-solid-2018.dxf
+  5e81f0f27b15239de9d5984817740ab817b17ff036d4926837f50e5700d7c337  dwg-solid-2018.dwg
+
+RESULT: PASS
