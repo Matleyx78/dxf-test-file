@@ -1,0 +1,54 @@
+Test file set: dwg-testi
+Built (UTC): 2026-11-29 18:15:36
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 165
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 163 shared
+  only in 2010: ENTITIES LINE x1, ENTITIES MTEXT x2, OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x31, OBJECTS XRECORD x35
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 163 shared
+  only in 2013: ENTITIES LINE x1, ENTITIES MTEXT x2, OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x6, OBJECTS XRECORD x10
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-testi-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    MTEXT            4 ->     4
+    TEXT            20 ->    20
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  95d6611f09057bbfd9c762f7e2cff92dad67bd7b2d3eece1c38d8485db7555a1  dwg-testi.scr
+  7fb877c725a0b9be960fd255bca393b370924b12f67cfd203c97df67f7241652  dwg-testi-2010.dxf
+  99069abeaf3a7be56560021d89d38d7754d46107c16857016f0ffd35f399bdca  dwg-testi-2010.dwg
+  9b290838cfc3621dbd7b6c49700b707cd26a86e4776895edbb235967a9e6fbac  dwg-testi-2013.dxf
+  f278531387ec1c5a97f70e5eb4881e5afdb7da08f2d52a79fc857cca7b1afdca  dwg-testi-2013.dwg
+  19cb43d1fcfc3f29d8a890646f1046cb14ad1672c5bc6d8fc204b0a5d5e8b781  dwg-testi-2018.dxf
+  faa4e58857209c876db7c149c39efe6df1ceb9983d826447216c02c1976c0f64  dwg-testi-2018.dwg
+
+RESULT: PASS
