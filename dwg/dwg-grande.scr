@@ -1,0 +1,17 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-grande
+;100000 LINE entities drawn by the LINE command in an AutoLISP loop: a grid
+;of 400 columns and 250 rows with a step of 2.5. Line i starts at
+;(2.5 * (i mod 400), 2.5 * (i div 400)) and goes +1.7 + 0.05 * (i mod 7) in X
+;and +0.9 + 0.03 * (i mod 11) in Y: every line has its own start point.
+;CMDECHO is 0 during the loop (the log would hold every prompt) and goes
+;back to 1. Nothing else is changed.
+CMDECHO
+0
+(setq i 0)
+(while (< i 100000) (command "_.LINE" "_non" (list (* (rem i 400) 2.5) (* (/ i 400) 2.5)) "_non" (list (+ (* (rem i 400) 2.5) 1.7 (* (rem i 7) 0.05)) (+ (* (/ i 400) 2.5) 0.9 (* (rem i 11) 0.03))) "") (setq i (1+ i)))
+(setq i nil)
+CMDECHO
+1
+(princ (strcat "\nLines: " (itoa (sslength (ssget "_X" (list (cons 0 "LINE")))))))
+_ZOOM
+_E
