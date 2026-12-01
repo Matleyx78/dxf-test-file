@@ -1,0 +1,332 @@
+[a mano nella riga di comando di AutoCAD LT 2026 con interfaccia in inglese]
+Command: SPLMETHOD
+Enter new value for SPLMETHOD <0>:
+Command: SPLKNOTS
+Enter new value for SPLKNOTS <0>:
+Command: SPLDEGREE
+Enter new value for SPLDEGREE <3>:
+Command: SPLINE
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: M
+Enter spline creation method [Fit/CV] <Fit>: CV
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <3>: 2
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: 12.4,11.7
+Enter next point: 27.9,38.2
+Enter next point or [Undo]: 44.6,15.3
+Enter next point or [Close/Undo]: 61.8,41.9
+Enter next point or [Close/Undo]: 78.3,19.6
+Enter next point or [Close/Undo]:
+Command: SPLINE
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <2>: 5
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: 207.3,14.8
+Enter next point: 218.9,43.1
+Enter next point or [Undo]: 231.6,12.9
+Enter next point or [Close/Undo]: 246.2,45.7
+Enter next point or [Close/Undo]: 259.4,16.6
+Enter next point or [Close/Undo]: 273.8,41.3
+Enter next point or [Close/Undo]: 288.5,18.2
+Enter next point or [Close/Undo]:
+Command: SPLINE
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <5>: 3
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: 108.6,13.2
+Enter next point: 121.7,42.8
+Enter next point or [Undo]: 137.9,17.4
+Enter next point or [Close/Undo]: 153.1,44.6
+Enter next point or [Close/Undo]: 168.7,16.1
+Enter next point or [Close/Undo]: 184.2,39.5
+Enter next point or [Close/Undo]:
+Command: SPLINE
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <3>: 3
+Enter degree of spline <3>: 14.7,72.3
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>: 39.8,63.4
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>: 71.2,79.6
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>: 58.3,104.7
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>: 23.6,101.2
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>: C
+Requires an integer between -32768 and 32767, or option keyword.
+Enter degree of spline <3>:
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: 14.7,72.3
+Enter next point: 39.8,63.4
+Enter next point or [Undo]: 71.2,79.6
+Enter next point or [Close/Undo]: 58.3,104.7
+Enter next point or [Close/Undo]: 23.6,101.2
+Enter next point or [Close/Undo]: C
+Command: SPLINE
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <3>: 2
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: 116.4,68.9
+Enter next point: 163.5,74.2
+Enter next point or [Undo]: 171.8,103.6
+Enter next point or [Close/Undo]: 124.1,96.7
+Enter next point or [Close/Undo]: C
+Command: SPLINE
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=2
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <2>: 5
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: 213.9,71.4
+Enter next point: 236.7,104.3
+Enter next point or [Undo]: 262.5,66.8
+Enter next point or [Close/Undo]: 284.1,98.9
+Enter next point or [Close/Undo]:
+Command:
+SPLINE
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: *Cancel*
+Command: SPLINE
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: CV
+Current settings: Method=CV   Degree=5
+Specify first point or [Method/Degree/Object]: D
+Enter degree of spline <5>: 0
+Enter degree of spline <5>: 11
+Enter degree of spline <5>: 3
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: 17.2,131.6
+Enter next point: 33.5,162.8
+Enter next point or [Undo]: 48.9,128.4
+Enter next point or [Close/Undo]: U
+Enter next point or [Undo]: 52.3,159.1
+Enter next point or [Close/Undo]: 76.8,134.7
+Enter next point or [Close/Undo]:
+Command: SPLINE
+Current settings: Method=CV   Degree=3
+Specify first point or [Method/Degree/Object]: M
+Enter spline creation method [Fit/CV] <CV>: F
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: K
+Enter knot parameterization [Chord/Square root/Uniform] <Chord>: C
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: 111.8,133.4
+Enter next point or [start Tangency/toLerance]: 127.3,161.9
+Enter next point or [end Tangency/toLerance/Undo]: 143.6,129.7
+Enter next point or [end Tangency/toLerance/Undo/Close]: L
+Specify fit tolerance <0.0000>: 0.7
+Enter next point or [end Tangency/toLerance/Undo/Close]: 158.2,163.5
+Enter next point or [end Tangency/toLerance/Undo/Close]: 179.4,137.8
+Enter next point or [end Tangency/toLerance/Undo/Close]:
+Command: SPLINE
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: M
+Enter spline creation method [Fit/CV] <Fit>: F
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: 216.5,129.8
+Enter next point or [start Tangency/toLerance]: 248.1,138.6
+Enter next point or [end Tangency/toLerance/Undo]: 281.7,131.2
+Enter next point or [end Tangency/toLerance/Undo/Close]: 268.4,166.3
+Enter next point or [end Tangency/toLerance/Undo/Close]: 227.9,163.1
+Enter next point or [end Tangency/toLerance/Undo/Close]: C
+Command:
+SPLINE
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: *Cancel*
+Command: SPLINE
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: M
+Enter spline creation method [Fit/CV] <Fit>: F
+Current settings: Method=Fit   Knots=Chord
+Specify first point or [Method/Knots/Object]: K
+Enter knot parameterization [Chord/Square root/Uniform] <Chord>: S
+Current settings: Method=Fit   Knots=Square root
+Specify first point or [Method/Knots/Object]: 13.6,193.1
+Enter next point or [start Tangency/toLerance]: 29.4,219.8
+Enter next point or [end Tangency/toLerance/Undo]: 42.7,196.5
+Enter next point or [end Tangency/toLerance/Undo/Close]: 63.2,224.7
+Enter next point or [end Tangency/toLerance/Undo/Close]: 79.1,198.3
+Enter next point or [end Tangency/toLerance/Undo/Close]:
+Command:
+SPLINE
+Current settings: Method=Fit   Knots=Square root
+Specify first point or [Method/Knots/Object]: *Cancel*
+Command: SPLINE
+Current settings: Method=Fit   Knots=Square root
+Specify first point or [Method/Knots/Object]: M
+Enter spline creation method [Fit/CV] <Fit>: F
+Current settings: Method=Fit   Knots=Square root
+Specify first point or [Method/Knots/Object]: K
+Enter knot parameterization [Chord/Square root/Uniform] <Square root>: U
+Current settings: Method=Fit   Knots=Uniform
+Specify first point or [Method/Knots/Object]: 114.2,191.7
+Enter next point or [start Tangency/toLerance]: 132.8,223.6
+Enter next point or [end Tangency/toLerance/Undo]: 147.1,194.9
+Enter next point or [end Tangency/toLerance/Undo/Close]: 166.5,221.2
+Enter next point or [end Tangency/toLerance/Undo/Close]: 183.9,195.4
+Enter next point or [end Tangency/toLerance/Undo/Close]:
+Command:
+SPLINE
+Current settings: Method=Fit   Knots=Uniform
+Specify first point or [Method/Knots/Object]: *Cancel*
+Command: SPLMETHOD
+Enter new value for SPLMETHOD <0>: 0
+Command: SPLKNOTS
+Enter new value for SPLKNOTS <2>: 0
+Command: SPLDEGREE
+Enter new value for SPLDEGREE <3>: 3
+[eseguito come script: autocad-spline-cv-a-mano.scr]
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _LINE
+Specify first point: _non
+6.9,291.4
+Specify next point or [Undo]: _non
+46.2,291.4
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+58.3,290.6
+Specify second point of arc or [Center/End]: _non
+73.1,305.4
+Specify end point of arc: _non
+87.9,290.6
+Command: _PLINE
+Specify start point: _non
+97.4,291.1
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+124.6,291.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124.6,309.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+137.8,290.2
+Specify next point: _non
+151.3,306.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+165.4,292.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+179.6,307.5
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+194.3,291.6
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _LINE
+Specify first point: _non
+4.8,330.9
+Specify next point or [Undo]: _non
+44.1,330.9
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+59.6,329.8
+Specify second point of arc or [Center/End]: _non
+75.4,345.6
+Specify end point of arc: _non
+91.2,329.8
+Command: _PLINE
+Specify start point: _non
+98.8,330.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+127.3,330.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+127.3,347.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+139.5,329.3
+Specify next point: _non
+153.6,345.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+167.9,331.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+181.2,346.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+196.7,330.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _BREAK
+Select object: _non
+27.3,291.4
+Specify second break point or [First point]: _F
+Specify first break point: _non
+27.3,291.4
+Specify second break point: _non
+27.3,291.4
+Command: _BREAK
+Select object: _non
+73.1,305.4
+Specify second break point or [First point]: _F
+Specify first break point: _non
+73.1,305.4
+Specify second break point: _non
+73.1,305.4
+Command: _BREAK
+Select object: _non
+124.6,300.2
+Specify second break point or [First point]: _F
+Specify first break point: _non
+124.6,300.2
+Specify second break point: _non
+124.6,300.2
+Command: _BREAK
+Select object: _non
+165.4,292.7
+Specify second break point or [First point]: _F
+Specify first break point: _non
+165.4,292.7
+Specify second break point: _non
+165.4,292.7
+Command: _BREAKATPOINT
+Select object: _non
+31.7,330.9
+Specify break point: _non
+31.7,330.9
+Command: _BREAKATPOINT
+Select object: _non
+75.4,345.6
+Specify break point: _non
+75.4,345.6
+Command: _BREAKATPOINT
+Select object: _non
+127.3,338.5
+Specify break point: _non
+127.3,338.5
+Command: _BREAKATPOINT
+Select object: _non
+167.9,331.8
+Specify break point: _non
+167.9,331.8
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
