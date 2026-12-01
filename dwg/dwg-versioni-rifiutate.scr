@@ -1,0 +1,197 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-entita-base
+;Lines, circles, arcs, polylines with widths and bulges, TEXT and MTEXT;
+;layers, ACI and true colors, linetypes, lineweights, transparency.
+;Every object has its own values (bit comparison between DWG and DXF).
+;Only drawing variables are changed (CECOLOR, CELTYPE, CELWEIGHT,
+;CETRANSPARENCY, CELTSCALE, CLAYER, PLINEWID, TEXTSIZE); they go back to the
+;template values. CETRANSPARENCY is set from the command line: setvar rejects it.
+CMDECHO
+1
+;--- linetypes from acadiso.lin
+_-LINETYPE
+_L
+DASHED,CENTER,HIDDEN2
+acadiso.lin
+
+;--- layers: each with its own color, linetype, lineweight, transparency
+_-LAYER
+_N
+EB-VERO,EB-ACI,EB-NASCOSTO
+_C
+_T
+173,41,67
+EB-VERO
+_C
+94
+EB-ACI
+_C
+211
+EB-NASCOSTO
+_LT
+DASHED
+EB-VERO
+_LT
+CENTER
+EB-ACI
+_LT
+HIDDEN2
+EB-NASCOSTO
+_LW
+0.35
+EB-VERO
+_LW
+0.18
+EB-ACI
+_LW
+0.70
+EB-NASCOSTO
+_TR
+27
+EB-VERO
+_TR
+63
+EB-NASCOSTO
+
+;--- L1: everything by layer, on EB-ACI
+(setvar "CLAYER" "EB-ACI")
+_LINE
+_non
+12.7,8.3
+_non
+57.9,21.4
+
+;--- L2: every property on the entity, on EB-NASCOSTO
+(setvar "CLAYER" "EB-NASCOSTO")
+(setvar "CECOLOR" "RGB:23,145,201")
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 1.7)
+(setvar "CELWEIGHT" 50)
+CETRANSPARENCY
+41
+_LINE
+_non
+14.2,33.6
+_non
+48.1,47.3
+
+;--- L3: color, lineweight and transparency ByBlock, linetype ByBlock, on EB-VERO
+(setvar "CLAYER" "EB-VERO")
+(setvar "CECOLOR" "BYBLOCK")
+(setvar "CELTYPE" "ByBlock")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -2)
+CETRANSPARENCY
+ByBlock
+_LINE
+_non
+19.6,58.2
+_non
+61.4,52.7
+
+;--- C1: circle on EB-VERO, ACI color 152 on the entity
+(setvar "CECOLOR" "152")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELWEIGHT" -1)
+CETRANSPARENCY
+ByLayer
+_CIRCLE
+_non
+81.3,19.6
+9.7
+;--- C2: circle by layer on EB-ACI
+(setvar "CLAYER" "EB-ACI")
+(setvar "CECOLOR" "BYLAYER")
+_CIRCLE
+_non
+103.9,42.7
+5.35
+;--- A1: arc through three points, on EB-NASCOSTO
+(setvar "CLAYER" "EB-NASCOSTO")
+_ARC
+_non
+121.4,11.2
+_non
+134.6,23.9
+_non
+147.3,13.8
+;--- A2: arc from center, start point and included angle, lineweight 0.13 on the entity
+(setvar "CELWEIGHT" 13)
+_ARC
+_C
+_non
+165.2,31.7
+_non
+174.1,36.2
+_A
+113
+(setvar "CELWEIGHT" -1)
+;--- P1: open polyline, tapered widths, one arc segment (included angle -137), on EB-ACI
+(setvar "CLAYER" "EB-ACI")
+_PLINE
+_non
+12.4,71.3
+_W
+0.6
+1.9
+_non
+38.7,71.3
+_A
+_A
+-137
+_non
+55.2,79.4
+_L
+_W
+1.1
+0.4
+_non
+71.6,88.3
+
+;--- P2: closed polyline, constant width 0.85, one tangent arc, on EB-VERO
+(setvar "CLAYER" "EB-VERO")
+_PLINE
+_non
+88.3,66.1
+_W
+0.85
+0.85
+_non
+113.7,66.1
+_non
+113.7,82.9
+_A
+_non
+96.5,91.8
+_L
+_C
+;--- T1: TEXT, height 3.7, rotation 8.5, on EB-ACI
+(setvar "CLAYER" "EB-ACI")
+_TEXT
+_non
+131.6,72.4
+3.7
+8.5
+Entita base T1
+;--- M1: MTEXT, height 2.9, width 41.3, on EB-NASCOSTO
+(setvar "CLAYER" "EB-NASCOSTO")
+_-MTEXT
+_non
+151.2,88.6
+_H
+2.9
+_W
+41.3
+Entita base M1
+
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -1)
+CETRANSPARENCY
+ByLayer
+(setvar "PLINEWID" 0.0)
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
