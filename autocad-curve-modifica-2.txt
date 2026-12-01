@@ -1,0 +1,683 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _SPLINE
+Specify first point or [Object]: _non
+31.4,4.2
+Specify next point: _non
+36.8,22.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+33.1,41.9
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+8.6,18.3
+Specify next point: _non
+22.4,27.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+41.7,15.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+57.3,24.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+95.6,22.4
+Specify endpoint of axis: _non
+113.9,22.4
+Specify distance to other axis or [Rotation]: 9.7
+Command: _SPLINE
+Specify first point or [Object]: _non
+91.2,2.8
+Specify next point: _non
+99.7,21.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+93.4,43.5
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+150.3,21.8
+Specify endpoint of axis: _non
+167.1,24.2
+Specify distance to other axis or [Rotation]: 8.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+165.7,20.1
+Specify endpoint of axis: _non
+165.7,33.9
+Specify distance to other axis or [Rotation]: 6.4
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+215.4,22.6
+Specify endpoint of axis: _non
+236.2,22.6
+Specify distance to other axis or [Rotation]: 11.3
+Command: _LINE
+Specify first point: _non
+205.7,5.0
+Specify next point or [Undo]: _non
+205.7,40.0
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+226.1,5.0
+Specify next point or [Undo]: _non
+226.1,40.0
+Specify next point or [Undo]:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+275.4,22.6
+Specify endpoint of axis: _non
+296.2,22.6
+Specify distance to other axis or [Rotation]: 11.3
+Command: _LINE
+Specify first point: _non
+265.7,5.0
+Specify next point or [Undo]: _non
+265.7,40.0
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+286.1,5.0
+Specify next point or [Undo]: _non
+286.1,40.0
+Specify next point or [Undo]:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+52.7,118.4
+Specify endpoint of axis: _non
+52.7,136.9
+Specify distance to other axis or [Rotation]: 7.8
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+21.6,117.3
+Specify endpoint of axis: _non
+49.8,117.3
+Specify distance to other axis or [Rotation]: 9.2
+Specify start angle or [Parameter]: 110
+Specify end angle or [Parameter/Included angle]: 300
+Command: _ARC
+Specify start point of arc or [Center]: _non
+118.4,142.217
+Specify second point of arc or [Center/End]: _non
+131.4,93.7
+Specify end point of arc: _non
+144.4,142.217
+Command: _SPLINE
+Specify first point or [Object]: _non
+113.6,117.2
+Specify next point: _non
+125.8,125.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+138.1,114.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+149.7,122.6
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+231.2,119.8
+Specify radius of circle or [Diameter]: 23.7
+Command: _SPLINE
+Specify first point or [Object]: _non
+214.7,116.9
+Specify next point: _non
+226.3,124.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+239.1,115.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+246.8,121.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+14.2,204.6
+Specify next point: _non
+38.9,201.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+47.6,223.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+27.4,238.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+9.3,226.5
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _PLINE
+Specify start point: _non
+72.4,206.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+86.1,234.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+101.7,207.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+117.2,236.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+131.6,209.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _R
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _W
+Spline is not rational. Will make it so.
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 2.2
+Enter new weight (current = 2.2000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: _N
+Enter new weight (current = 1.0000) or [Next/Previous/Select point/eXit] <N>: 0.7
+Enter new weight (current = 0.7000) or [Next/Previous/Select point/eXit] <N>: _X
+Enter a vertex editing option [Add/Delete/Elevate order/Move/Weight/eXit] <eXit>: _X
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: (setvar "SPLINETYPE" 5)
+5
+Command: _PLINE
+Specify start point: _non
+152.3,205.7
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+166.8,233.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+182.4,206.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+197.1,235.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+211.5,207.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: (setvar "SPLINETYPE" 6)
+6
+Command: _SPLINE
+Specify first point or [Object]: _non
+232.6,208.4
+Specify next point: _non
+246.3,227.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+262.8,211.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+279.4,229.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+320.4,220.7
+Specify endpoint of axis: _non
+342.6,220.7
+Specify distance to other axis or [Rotation]: 6.1
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+22.8,322.6
+Specify endpoint of axis: _non
+38.1,322.6
+Specify distance to other axis or [Rotation]: 8.4
+Command: _SPLINE
+Specify first point or [Object]: _non
+33.4,302.7
+Specify next point: _non
+41.6,316.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+39.8,341.2
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+62.4,304.1
+Specify next point: _non
+71.8,318.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+84.6,311.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+96.1,322.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+78.3,343.2
+Specify next point: _non
+82.1,326.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+91.7,305.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+112.3,306.4
+Specify next point: _non
+124.7,321.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+139.2,312.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+150.8,327.4
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+128.6,339.7
+Specify second point of arc or [Center/End]: _non
+141.3,326.8
+Specify end point of arc: _non
+155.2,341.4
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+192.4,322.1
+Specify endpoint of axis: _non
+210.6,322.1
+Specify distance to other axis or [Rotation]: 9.3
+Specify start angle or [Parameter]: 20
+Specify end angle or [Parameter/Included angle]: 160
+Command: _LINE
+Specify first point: _non
+195.3,305.4
+Specify next point or [Undo]: _non
+195.3,339.8
+Specify next point or [Undo]:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+252.4,322.1
+Specify endpoint of axis: _non
+270.6,322.1
+Specify distance to other axis or [Rotation]: 9.3
+Specify start angle or [Parameter]: 20
+Specify end angle or [Parameter/Included angle]: 160
+Command: _LINE
+Specify first point: _non
+255.3,305.4
+Specify next point or [Undo]: _non
+255.3,339.8
+Specify next point or [Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+312.4,306.2
+Specify next point: _non
+323.9,321.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+336.5,311.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+347.2,324.8
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _LINE
+Specify first point: _non
+337.6,302.4
+Specify next point or [Undo]: _non
+343.1,334.7
+Specify next point or [Undo]:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+24.6,421.3
+Specify endpoint of axis: _non
+41.2,421.3
+Specify distance to other axis or [Rotation]: 9.6
+Specify start angle or [Parameter]: 0
+Specify end angle or [Parameter/Included angle]: 210
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+24.6,421.3
+Specify endpoint of axis: _non
+41.2,421.3
+Specify distance to other axis or [Rotation]: 9.6
+Specify start angle or [Parameter]: 210
+Specify end angle or [Parameter/Included angle]: 360
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+84.7,421.3
+Specify endpoint of axis: _non
+101.5,421.3
+Specify distance to other axis or [Rotation]: 8.8
+Specify start angle or [Parameter]: 20
+Specify end angle or [Parameter/Included angle]: 140
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+84.7,421.3
+Specify endpoint of axis: _non
+101.5,421.3
+Specify distance to other axis or [Rotation]: 8.8
+Specify start angle or [Parameter]: 170
+Specify end angle or [Parameter/Included angle]: 300
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+144.2,421.6
+Specify endpoint of axis: _non
+158.9,421.6
+Specify distance to other axis or [Rotation]: 7.4
+Specify start angle or [Parameter]: 180
+Specify end angle or [Parameter/Included angle]: 360
+Command: _LINE
+Specify first point: _non
+158.9,421.6
+Specify next point or [Undo]: _non
+171.3,436.2
+Specify next point or [Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+192.6,412.3
+Specify next point: _non
+203.1,428.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+216.8,415.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _PLINE
+Specify start point: _non
+216.8,415.7
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+229.3,429.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+241.5,413.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+262.3,414.2
+Specify next point: _non
+274.6,430.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+288.1,419.4
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+300.2,419.4
+Specify endpoint of axis: _non
+288.1,419.4
+Specify distance to other axis or [Rotation]: 6.8
+Specify start angle or [Parameter]: 0
+Specify end angle or [Parameter/Included angle]: 200
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+31.4,4.2
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+57.3,24.8
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+91.2,2.8
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+113.9,22.4
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+165.7,33.9
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+167.1,24.2
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+205.7,6.1
+1 found
+Select objects: _non
+226.1,6.3
+1 found, 2 total
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+194.6,22.6
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+265.7,6.1
+1 found
+Select objects: _non
+286.1,6.3
+1 found, 2 total
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+296.2,22.6
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _EXTEND
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ...
+Select objects or [mOde] <select all>: _non
+52.7,136.9
+1 found
+Select objects:
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: _non
+26.82,108.26
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]:
+Command: _EXTEND
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ...
+Select objects or [mOde] <select all>: _non
+131.4,93.7
+1 found
+Select objects:
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: _non
+113.6,117.2
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]: _non
+149.7,122.6
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]:
+Command: _EXTEND
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ...
+Select objects or [mOde] <select all>: _non
+231.2,96.1
+1 found
+Select objects:
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: _non
+214.7,116.9
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]: _non
+246.8,121.7
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]:
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: 2.3
+Select object to offset or [Exit/Undo] <Exit>: _non
+14.2,204.6
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+28.1,252.4
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <2.3000>: 1.9
+Select object to offset or [Exit/Undo] <Exit>: _non
+72.4,206.3
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+101.9,250.7
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <1.9000>: 3.1
+Select object to offset or [Exit/Undo] <Exit>: _non
+152.3,205.7
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+182.0,196.2
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <3.1000>: _T
+Select object to offset or [Exit/Undo] <Exit>: _non
+232.6,208.4
+Specify through point or [Exit/Multiple/Undo] <Exit>: _non
+262.8,209.4
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: 3.8
+Select object to offset or [Exit/Undo] <Exit>: _non
+342.6,220.7
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+320.4,220.7
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <0.0000>: 2.7
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+22.8,331.0
+Select second object or shift-select to apply corner or [Radius]: _non
+39.8,341.2
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+62.4,304.1
+Select second object or shift-select to apply corner or [Radius]: _non
+78.3,343.2
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+112.3,306.4
+Select second object or shift-select to apply corner or [Radius]: _non
+141.3,326.8
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+184.118,330.382
+Select second object or shift-select to apply corner or [Radius]: _non
+195.3,306.2
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+260.682,330.382
+Select second object or shift-select to apply corner or [Radius]: _non
+255.3,306.2
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 2.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <2.7000>: 0
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+312.4,306.2
+Select second object or shift-select to apply corner or [Radius]: _non
+338.15,305.63
+Command: _JOIN
+Select source object: _non
+24.6,430.9
+Select elliptical arcs to join to source or [cLose]: _non
+24.6,411.7
+Select elliptical arcs to join to source: 1 found
+1 elliptical arc joined to source
+Command: _JOIN
+Select source object: _non
+84.7,430.1
+Select elliptical arcs to join to source or [cLose]: _non
+84.7,412.5
+Select elliptical arcs to join to source: 1 found
+1 elliptical arc joined to source
+Command: _JOIN
+Select source object: _non
+144.2,414.2
+Select elliptical arcs to join to source or [cLose]: _non
+165.1,428.9
+Select elliptical arcs to join to source: 0 found
+Command: _JOIN
+Select source object: _non
+192.6,412.3
+Select any open curves to join to source: _non
+229.3,429.1
+1 found
+Select any open curves to join to source:
+1 object joined to source
+Command: _SPLINEDIT
+Select spline: _non
+262.3,414.2
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _J
+Select any open curves to join to source: _non
+312.3,419.4
+1 found
+Select any open curves to join to source:
+1 object joined to source
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: (setvar "SPLINETYPE" 6)
+6
+Command: (setvar "FILLETRAD" 0.0)
+0.0
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
