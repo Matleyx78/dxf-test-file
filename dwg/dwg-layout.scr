@@ -1,0 +1,223 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-layout
+;Paper space with viewports. Model space: lines, circles and a text on two
+;layers. Layout1: a title frame and a text in paper space, five viewports
+;(rectangular, polygonal with its LWPOLYLINE, from a circle, locked with a
+;layer frozen in it, turned off), each with its own center and scale, a
+;viewport color override of a layer. A layout LY-TAVOLA with one
+;viewport (a copy of Layout1), and Layout2 renamed LY-RINOMINATO.
+;Every object has its own values (bit comparison between DWG and DXF).
+;The first switch to a layout creates a default viewport (ID 2, 205.6 x
+;156): it is erased, so that every viewport has its own values.
+;CLAYER goes back to 0; the drawing is saved with Layout1 current, in
+;paper space.
+CMDECHO
+1
+(defun tg-vpid (e) (cdr (assoc 69 (entget e))))
+(defun tg-erase-default (/ ss) (setq ss (ssget "_X" (list (cons 0 "VIEWPORT") (cons 69 2) (cons 410 (getvar "CTAB"))))) (if ss (command "_.ERASE" ss "")) (princ))
+_-LAYER
+_N
+LY-PIANTA,LY-NASCOSTO,LY-CARTIGLIO
+_C
+150
+LY-PIANTA
+_C
+30
+LY-NASCOSTO
+_C
+251
+LY-CARTIGLIO
+
+;--- model space content
+(setvar "CLAYER" "LY-PIANTA")
+_LINE
+_non
+13.7,8.3
+_non
+211.9,104.6
+
+_CIRCLE
+_non
+97.4,52.1
+41.3
+_CIRCLE
+_non
+163.8,81.6
+17.45
+_TEXT
+_non
+24.6,112.8
+6.35
+0
+LY model text
+(setvar "CLAYER" "LY-NASCOSTO")
+_LINE
+_non
+21.4,97.2
+_non
+188.3,14.9
+
+_CIRCLE
+_non
+58.7,31.4
+12.85
+(setvar "CLAYER" "0")
+;--- LY-TAVOLA: copy of Layout1, made before Layout1 is first opened. A layout
+;made with -LAYOUT _N gets the PublishToWeb PNG.pc3 page setup, with a local
+;path in its ACAD_PSEXT XDATA; the copy keeps the page setup of the template.
+_-LAYOUT
+_C
+Layout1
+LY-TAVOLA
+;--- Layout1 (A4 landscape of the template, limits -20,-7.5 to 277,202.5)
+CTAB
+Layout1
+(tg-erase-default)
+(setvar "CLAYER" "LY-CARTIGLIO")
+_RECTANG
+_non
+-10.4,-2.7
+_non
+266.8,197.3
+_TEXT
+_non
+180.3,4.6
+3.85
+0
+LY paper space title
+(setvar "CLAYER" "0")
+;VP1 rectangular
+_MVIEW
+_non
+12.3,103.6
+_non
+128.7,188.4
+(setq tg-vp1 (entlast))
+;VP2 polygonal (AutoCAD adds a LWPOLYLINE as its clip boundary)
+_MVIEW
+_P
+_non
+141.6,104.2
+_non
+258.3,101.7
+_non
+252.9,186.6
+_non
+176.4,191.3
+_C
+(setq tg-vp2 (entlast))
+;VP3 from a circle drawn in paper space
+_CIRCLE
+_non
+62.4,51.3
+38.15
+_MVIEW
+_O
+_L
+(setq tg-vp3 (entlast))
+;VP4 rectangular, locked later, layer LY-NASCOSTO frozen in it
+_MVIEW
+_non
+147.2,12.6
+_non
+251.8,88.9
+(setq tg-vp4 (entlast))
+;VP5 small rectangular, turned off later
+_MVIEW
+_non
+112.6,12.4
+_non
+138.3,38.6
+(setq tg-vp5 (entlast))
+;the viewports must be on screen for the selections below
+_ZOOM
+_E
+;--- center and scale of each viewport (the scale is fixed with nXP)
+_MSPACE
+(setvar "CVPORT" (tg-vpid tg-vp1))
+_ZOOM
+_C
+_non
+97.4,52.1
+0.62XP
+(setvar "CVPORT" (tg-vpid tg-vp2))
+_ZOOM
+_C
+_non
+60.2,40.7
+0.37XP
+(setvar "CVPORT" (tg-vpid tg-vp3))
+_ZOOM
+_C
+_non
+130.5,75.3
+1.15XP
+(setvar "CVPORT" (tg-vpid tg-vp4))
+_ZOOM
+_C
+_non
+101.6,58.9
+0.85XP
+(setvar "CVPORT" (tg-vpid tg-vp5))
+_ZOOM
+_C
+_non
+163.8,81.6
+1.35XP
+_PSPACE
+;--- layer LY-NASCOSTO frozen in VP4; LY-PIANTA drawn with ACI 84 in VP1
+_VPLAYER
+_F
+LY-NASCOSTO
+_S
+!tg-vp4
+
+
+_VPLAYER
+_C
+84
+LY-PIANTA
+_S
+!tg-vp1
+
+
+;--- VP4 locked, VP5 turned off
+_MVIEW
+_L
+_ON
+!tg-vp4
+
+_MVIEW
+_OFF
+!tg-vp5
+
+;--- layout LY-TAVOLA (copied from Layout1 at the start) with one viewport, scale 0.27XP
+CTAB
+LY-TAVOLA
+(tg-erase-default)
+_MVIEW
+_non
+18.4,21.7
+_non
+236.9,171.3
+(setq tg-vp6 (entlast))
+_ZOOM
+_E
+_MSPACE
+(setvar "CVPORT" (tg-vpid tg-vp6))
+_ZOOM
+_C
+_non
+112.6,59.4
+0.27XP
+_PSPACE
+;--- Layout2 renamed
+_-LAYOUT
+_R
+Layout2
+LY-RINOMINATO
+;--- end on Layout1, paper space
+CTAB
+Layout1
+_PSPACE
+_ZOOM
+_E

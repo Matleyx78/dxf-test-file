@@ -1,0 +1,57 @@
+Test file set: dwg-layout
+Built (UTC): 2026-11-29 19:41:12
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 2
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 4 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 176
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x29, DICTIONARYVAR x7, LAYOUT x4, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x29
+Handles DXF 2010 vs 2018: 174 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 174 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-layout-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    CIRCLE           4 ->     4
+    LINE             2 ->     2
+    LWPOLYLINE       2 ->     2
+    TEXT             2 ->     2
+    VIEWPORT         6 ->     6
+  
+  LWPOLYLINE detail: 2 polylines, 8 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  20b673f5a349a6b0424d97e9aa37492ab801c3ff86dc757d2805d7c27b3e8988  dwg-layout.scr
+  af1c91b2c0181630c1fcfeb24c16a10f0508a79a40a6f1c233d77430b5983395  dwg-layout-2010.dxf
+  e69e586780d5afe2ce6f0f5de7e154f8436db15afabddb96ce3b9bd5d1f83bc0  dwg-layout-2010.dwg
+  3cc6f9988b8ed0d251a05f04e30cf5dfcf00f873f2f8c38bcc056737d0c2e26e  dwg-layout-2013.dxf
+  17d7b557ce2d9d635e8668fe9daf52355c885c6e78385f5cf50834cb9746f1f5  dwg-layout-2013.dwg
+  5d79a9eb7b60c0269d51ae07fef7420da455dc2060fb52ee45e97be2ccf3441f  dwg-layout-2018.dxf
+  70758c387a18485b35cc9b29c370646f9a17b73bbb20aad412e25ea61ef602c6  dwg-layout-2018.dwg
+
+RESULT: PASS
