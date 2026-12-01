@@ -1,0 +1,68 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-xref
+;External references to the drawing of dwg-xref-parte (published next to
+;this drawing, made by the recipe dwg-xref-parte.scr): two attachments of
+;dwg-xref-parte-2018.dwg and one overlay of dwg-xref-parte-2013.dwg, each
+;with its own point, scale and rotation, plus a frame and a text of the host on layer XH-OSPITE (ACI 211).
+;Every object has its own values (bit comparison between DWG and DXF).
+;The reference is given by its file name: New-TestFile -Xref copies it next
+;to the host and saves the host before the recipe, so AutoCAD (REFPATHTYPE
+;1, not changed) writes a relative path.
+;Only CLAYER is changed; it goes back to 0.
+CMDECHO
+1
+_-LAYER
+_N
+XH-OSPITE,XH-RIFERIMENTI
+_C
+211
+XH-OSPITE
+_C
+76
+XH-RIFERIMENTI
+
+;--- host content
+(setvar "CLAYER" "XH-OSPITE")
+_RECTANG
+_non
+-6.3,-5.7
+_non
+151.8,74.2
+_TEXT
+_non
+3.6,67.4
+3.35
+0
+XREF HOST H-7
+;--- references, layer XH-RIFERIMENTI
+(setvar "CLAYER" "XH-RIFERIMENTI")
+;XR1: attach, scale 1, rotation 0
+_-XREF
+_A
+dwg-xref-parte-2018.dwg
+_non
+12.4,8.6
+1
+
+0
+;XR2: attach again (same definition), X 1.25, Y 0.85, rotation 14.5
+_-XREF
+_A
+dwg-xref-parte-2018.dwg
+_non
+71.3,9.7
+1.25
+0.85
+14.5
+;XR3: overlay of the 2013 copy of the part (an overlay of the file already
+;attached would only reuse the attached definition), scale 0.65, rotation 32
+_-XREF
+_O
+dwg-xref-parte-2013.dwg
+_non
+108.6,41.3
+0.65
+
+32
+(setvar "CLAYER" "0")
+_ZOOM
+_E
