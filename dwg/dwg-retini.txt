@@ -1,0 +1,56 @@
+Test file set: dwg-retini
+Built (UTC): 2026-11-29 18:52:18
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 165
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 163 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 163 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-retini-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    CIRCLE           4 ->     4
+    HATCH           10 ->    10
+    LINE             4 ->     4
+    LWPOLYLINE       9 ->     9
+  
+  LWPOLYLINE detail: 9 polylines, 35 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  187e223b3cdc1a63152d271b5191baa4bfa977354969dca19c1c15265c0e7b6c  dwg-retini.scr
+  e28d3b04bab0a66b842f196e3b22b6ed0dc4ccf16d737365fdbafc53ac5962a3  dwg-retini-2010.dxf
+  e76fa8751f1d6e1f26b1489a769da838cb7028453f119ce1066030c8dea29e59  dwg-retini-2010.dwg
+  7768281914cc2058b3bad0f5e9f8307272abc634a4c5ce7b2fcec8aa3a2de10c  dwg-retini-2013.dxf
+  12dbec27af30c22956ee77055556f0a464a287801810ab53d98f46c4edfe71a0  dwg-retini-2013.dwg
+  96b989f8de1bc187b7e9d5c6ab7badc10c1610225f11424ae9561ef8a48409ee  dwg-retini-2018.dxf
+  688cf7e57a9cf6de3440525aaefda8a1d0fbff3f2c3b5dfb33efb7c8b396ea6a  dwg-retini-2018.dwg
+
+RESULT: PASS

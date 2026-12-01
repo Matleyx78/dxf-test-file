@@ -1,0 +1,322 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-retini
+;Hatches with the command line -HATCH: predefined patterns with their own
+;scale and angle, SOLID with true color and transparency, two-color
+;gradient, user-defined double hatch, island styles Normal, Outer and
+;Ignore, boundaries made of lines and circle, of a polyline with an arc, of
+;a selected circle, a drawn boundary (not associative, no boundary object),
+;a custom origin, a background color, an own layer, one hatch with two
+;separate areas.
+;Every object has its own values (bit comparison between DWG and DXF).
+;Every hatch uses "DRaw order / do Not assign": no SORTENTSTABLE.
+;The -HATCH options change HPNAME, HPSCALE, HPANG, HPDOUBLE, HPSPACE,
+;HPISLANDDETECTION, HPDRAWORDER, HPCOLOR, HPBACKGROUNDCOLOR,
+;HPTRANSPARENCY, HPLAYER and the gradient variables GF*: all of them are
+;read at the start and set back at the end, with CLAYER.
+CMDECHO
+1
+(setq tg-hpv '("HPNAME" "HPSCALE" "HPANG" "HPDOUBLE" "HPSPACE" "HPISLANDDETECTION" "HPDRAWORDER" "HPCOLOR" "HPBACKGROUNDCOLOR" "HPTRANSPARENCY" "HPLAYER" "GFCLR1" "GFCLR2" "GFNAME" "GFANG" "GFSHIFT" "GFCLRSTATE" "GFCLRLUM"))
+(setq tg-hp (mapcar 'getvar tg-hpv))
+;--- layers
+_-LAYER
+_N
+HR-CONTORNI,HR-RETINI,HR-SOTTOFONDO
+_C
+92
+HR-CONTORNI
+_C
+23
+HR-RETINI
+_C
+_T
+118,96,51
+HR-SOTTOFONDO
+
+;--- boundaries, layer HR-CONTORNI
+(setvar "CLAYER" "HR-CONTORNI")
+;B1: four lines and a circle island
+_LINE
+_non
+12.3,10.4
+_non
+71.6,10.4
+_non
+71.6,48.2
+_non
+12.3,48.2
+_C
+_CIRCLE
+_non
+41.9,29.3
+9.65
+;B2: closed polyline with a tangent arc, a rectangle inside, a circle inside it
+_PLINE
+_non
+88.4,10.2
+_W
+0
+0
+_non
+141.7,10.2
+_A
+_non
+141.7,46.8
+_L
+_non
+88.4,46.8
+_C
+_RECTANG
+_non
+97.3,17.6
+_non
+128.9,39.4
+_CIRCLE
+_non
+113.1,28.5
+5.15
+;B3: circle, hatched by selection
+_CIRCLE
+_non
+178.6,29.1
+18.35
+(setq tg-b3 (entlast))
+;B4: rectangle for the gradient
+_RECTANG
+_non
+212.4,10.6
+_non
+268.9,47.3
+;B10 (hatch H10): closed polyline triangle for the user-defined hatch
+_PLINE
+_non
+12.6,64.3
+_W
+0
+0
+_non
+68.2,64.3
+_non
+39.7,98.6
+_C
+;B6: rectangle for the custom origin and background color
+_RECTANG
+_non
+212.7,62.1
+_non
+267.8,98.3
+;B7: rectangle with a circle island, style Ignore
+_RECTANG
+_non
+12.1,112.4
+_non
+70.8,149.6
+_CIRCLE
+_non
+41.4,131.1
+8.85
+;B8: rectangle for the hatch on its own layer
+_RECTANG
+_non
+88.6,112.7
+_non
+146.2,149.1
+;B9: two rectangles, one hatch with two areas
+_RECTANG
+_non
+212.5,112.3
+_non
+237.4,149.2
+_RECTANG
+_non
+243.6,112.3
+_non
+268.1,149.2
+;internal points need the boundaries on screen
+_ZOOM
+_E
+;--- hatches, layer HR-RETINI
+(setvar "CLAYER" "HR-RETINI")
+;H1: ANSI31 scale 1.35 angle 17, style Normal, between the lines and the circle
+_-HATCH
+_DR
+_N
+_A
+_S
+_N
+
+_P
+ANSI31
+1.35
+17
+_non
+15.1,12.7
+
+;H2: NET scale 2.15 angle 8.5, style Outer, between polyline and rectangle
+_-HATCH
+_DR
+_N
+_A
+_S
+_O
+
+_P
+NET
+2.15
+8.5
+_non
+91.2,13.4
+
+;H3: SOLID, true color 200,30,90, transparency 37, by selecting the circle, style Normal
+_-HATCH
+_DR
+_N
+_A
+_S
+_N
+
+_P
+SOLID
+_CO
+_T
+200,30,90
+.
+_T
+37
+_S
+!tg-b3
+
+
+;H4: two-color gradient GR_CYLIN, angle 28, not centered, style Normal
+_-HATCH
+_DR
+_N
+_A
+_S
+_N
+
+_P
+_G
+_T
+_T
+57,181,74
+_T
+241,196,15
+_P
+_G
+GR_CYLIN
+28
+_N
+_CO
+.
+_T
+.
+_non
+215.3,13.9
+
+;H5: HONEY scale 1.45 angle 23 on a drawn boundary (not associative)
+_-HATCH
+_DR
+_N
+_P
+HONEY
+1.45
+23
+_W
+_N
+_non
+88.3,63.9
+_non
+141.6,66.2
+_non
+132.8,97.4
+_non
+92.6,93.1
+_C
+
+
+;H6: ANSI37 scale 0.65 angle 52, origin 223.4,64.7 (not stored), background color 15,70,40
+_-HATCH
+_DR
+_N
+_P
+ANSI37
+0.65
+52
+_CO
+.
+_T
+15,70,40
+_O
+_S
+_non
+223.4,64.7
+_N
+_non
+214.9,96.1
+
+;H7: ANSI32 scale 0.95 angle 64, style Ignore (the circle is hatched over)
+_-HATCH
+_DR
+_N
+_A
+_S
+_I
+
+_CO
+.
+.
+_P
+ANSI32
+0.95
+64
+_non
+14.6,114.8
+
+;H8: EARTH scale 1.75 angle 11 on layer HR-SOTTOFONDO
+_-HATCH
+_DR
+_N
+_A
+_S
+_N
+
+_P
+EARTH
+1.75
+11
+_LA
+HR-SOTTOFONDO
+_non
+90.7,115.2
+
+;H9: AR-CONC scale 0.065 angle 38, one hatch for two areas
+_-HATCH
+_DR
+_N
+_LA
+.
+_P
+AR-CONC
+0.065
+38
+_non
+215.8,114.6
+_non
+246.2,114.9
+
+;H10 (last: HPDOUBLE stays on after it): user defined, angle 33, spacing 2.75, double
+_-HATCH
+_DR
+_N
+_P
+_U
+33
+2.75
+_Y
+_non
+39.7,75.2
+
+;--- back to the values read at the start
+(mapcar 'setvar tg-hpv tg-hp)
+(setvar "CLAYER" "0")
+_ZOOM
+_E
