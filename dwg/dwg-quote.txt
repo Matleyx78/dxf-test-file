@@ -1,0 +1,58 @@
+Test file set: dwg-quote
+Built (UTC): 2026-11-29 18:21:55
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+Personal names: searched in recipe, DXF and DWG (DWG search is best effort)
+
+Handles in DXF 2018: 536
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x34, DICTIONARYVAR x7, DIMASSOC x14, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 534 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 534 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-quote-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ARC              3 ->     3
+    ARC_DIMENSION     1 ->     1
+    CIRCLE           3 ->     3
+    DIMENSION       25 ->    25
+    LARGE_RADIAL_DIMENSION     1 ->     1
+    LINE             5 ->     5
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  626a172c34d768b3f17e5f969a9abe71cfae0991233475630954295c88573399  dwg-quote.scr
+  dcfb5821faca4b79f24f1e2679eeff17d15450bafac92149d6d94fb8864b937e  dwg-quote-2010.dxf
+  c5eab9743c0a7ad40cd5bd8f5445df9c586b9be889eec8cd0bee455ff3e80267  dwg-quote-2010.dwg
+  e282f0fc5b7aeed4550043699978c2af9eb941ee32b6c26b4ea99e73f47a627a  dwg-quote-2013.dxf
+  07a13d5487fb48bcb8d28974f930537dc6a66fd24d5692c38b1050d716caf78e  dwg-quote-2013.dwg
+  e9c58981b4488139486475f4257522afbc65b9107247d7551147a64a6fb2f8c2  dwg-quote-2018.dxf
+  ac9cb6cde5d1661bb9d6fae18e3434030a2dfb478aa7ed40cdebd2d2ac8161d0  dwg-quote-2018.dwg
+
+RESULT: PASS

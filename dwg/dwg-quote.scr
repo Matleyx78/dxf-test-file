@@ -1,0 +1,360 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-quote
+;Every dimension type: linear (horizontal, vertical, rotated, from an object),
+;aligned, angular (two lines, three points, arc, circle), radius, diameter,
+;arc length, jogged radius, ordinate X and Y, continued and baseline chains,
+;text override and text angle, a dimension override (XDATA), a jog line.
+;Associative dimensions (DIMASSOC objects): points taken with an explicit
+;_end snap, or the object selected; the others use _non and are not
+;associative. Three dimension styles: ISO-25 of the template, DQ-TOLL
+;(tolerances, alternate units, dot arrows), DQ-ARCH (architectural ticks,
+;colors, own text style, scale and decimals).
+;Every object has its own values (bit comparison between DWG and DXF).
+;Only drawing variables are changed (CLAYER, TEXTSTYLE, dimension variables
+;through the styles); they go back to the template values at the end.
+;Objects are selected as (entity point) lists from AutoLISP: a single-pick
+;prompt does not take !variable.
+CMDECHO
+1
+;--- layers and the text style of DQ-ARCH
+_-LAYER
+_N
+DQ-GEOMETRIA,DQ-QUOTE
+_C
+71
+DQ-GEOMETRIA
+_C
+131
+DQ-QUOTE
+
+_-STYLE
+DQ-TESTO
+isocpeur.ttf
+0
+0.93
+0
+_N
+_N
+TEXTSTYLE
+Standard
+;--- geometry, layer DQ-GEOMETRIA
+(setvar "CLAYER" "DQ-GEOMETRIA")
+;G1 horizontal line
+_LINE
+_non
+12.4,14.6
+_non
+63.1,14.6
+
+;G2 vertical line
+_LINE
+_non
+82.7,8.3
+_non
+82.7,47.9
+
+;G3 inclined line
+_LINE
+_non
+104.2,9.6
+_non
+141.8,36.3
+
+(setq tg-g3 (entlast))
+;G4 horizontal line, angle with G3
+_LINE
+_non
+108.5,9.6
+_non
+149.3,9.6
+
+(setq tg-g4 (entlast))
+;G5 circle, radius 13.45
+_CIRCLE
+_non
+178.3,24.1
+13.45
+(setq tg-g5 (entlast))
+;G6 circle, radius 9.85
+_CIRCLE
+_non
+226.8,24.7
+9.85
+(setq tg-g6 (entlast))
+;G7 arc, radius 15.3, included angle 113.5
+_ARC
+_C
+_non
+36.2,72.4
+_non
+51.5,72.4
+_A
+113.5
+(setq tg-g7 (entlast))
+;G8 arc, radius 21.65, included angle 74.5
+_ARC
+_C
+_non
+96.8,70.6
+_non
+118.45,70.6
+_A
+74.5
+(setq tg-g8 (entlast))
+;G9 arc, radius 11.25, included angle 141.5
+_ARC
+_C
+_non
+152.4,68.9
+_non
+163.65,68.9
+_A
+141.5
+(setq tg-g9 (entlast))
+;G10 inclined line, dimensioned by selection
+_LINE
+_non
+196.3,58.2
+_non
+231.7,79.5
+
+(setq tg-g10 (entlast))
+;G11 circle, radius 6.35, for the DQ-ARCH diameter
+_CIRCLE
+_non
+60.3,100.2
+6.35
+(setq tg-g11 (entlast))
+;objects are picked on screen: everything visible first
+_ZOOM
+_E
+;--- dimensions, layer DQ-QUOTE, style ISO-25
+(setvar "CLAYER" "DQ-QUOTE")
+;D1 linear horizontal on G1, associative (_end)
+_DIMLINEAR
+_end
+12.4,14.6
+_end
+63.1,14.6
+_non
+37.9,6.2
+;D2 linear vertical on G2, associative (_end)
+_DIMLINEAR
+_end
+82.7,8.3
+_end
+82.7,47.9
+_V
+_non
+74.1,28.3
+;D3 aligned on G3, associative (_end)
+_DIMALIGNED
+_end
+104.2,9.6
+_end
+141.8,36.3
+_non
+117.3,33.8
+;D4 angular between G3 and G4, associative (selection)
+(command "_.DIMANGULAR" (list tg-g3 '(122.99 22.94 0.0)) (list tg-g4 '(128.9 9.6 0.0)) "_non" '(131.2 17.4 0.0))
+;D5 radius of G5, associative (selection)
+(command "_.DIMRADIUS" (list tg-g5 '(191.75 24.1 0.0)) "_non" '(188.7 37.2 0.0))
+;D6 diameter of G6, associative (selection)
+(command "_.DIMDIAMETER" (list tg-g6 '(236.65 24.7 0.0)) "_non" '(240.1 15.3 0.0))
+;D7 arc length of G8 (ARC_DIMENSION), associative (selection)
+(command "_.DIMARC" (list tg-g8 '(115.5495 81.425 0.0)) "_non" '(121.9 88.6 0.0))
+;D8 jogged radius of G7 (LARGE_RADIAL_DIMENSION): center override, line location, jog
+(command "_.DIMJOGGED" (list tg-g7 '(46.0347 84.1205 0.0)) "_non" '(63.4 95.1 0.0) "_non" '(47.3 90.6 0.0) "_non" '(55.8 88.9 0.0))
+;D9 angular of the arc G9, associative (selection)
+(command "_.DIMANGULAR" (list tg-g9 '(156.2477 79.4716 0.0)) "_non" '(154.1 85.3 0.0))
+;D10 angular on the circle G6: picked point, second point, location
+(command "_.DIMANGULAR" (list tg-g6 '(217.5441 28.0689 0.0)) "_non" '(231.2 39.8 0.0) "_non" '(219.3 41.6 0.0))
+;D11 linear from the object G10, forced horizontal, associative (selection)
+(command "_.DIMLINEAR" "" (list tg-g10 '(214.0 68.85 0.0)) "_H" "_non" '(214.0 88.1 0.0))
+;D12 linear rotated 23.5, not associative
+_DIMLINEAR
+_non
+12.3,40.6
+_non
+58.9,52.4
+_R
+23.5
+_non
+31.4,58.7
+;D13 angular from three points, not associative
+_DIMANGULAR
+
+_non
+196.4,108.7
+_non
+233.9,121.4
+_non
+229.6,101.3
+_non
+221.3,112.9
+;D14 ordinate X of the start of G1, associative (_end)
+_DIMORDINATE
+_end
+12.4,14.6
+_X
+_non
+12.4,-6.8
+;D15 ordinate Y of the top of G2, associative (_end)
+_DIMORDINATE
+_end
+82.7,47.9
+_Y
+_non
+93.6,47.9
+;D16-D18 linear and two continued dimensions
+_DIMLINEAR
+_non
+12.1,128.3
+_non
+26.8,128.3
+_non
+19.4,121.6
+_DIMCONTINUE
+_non
+43.7,128.3
+_non
+58.2,128.3
+
+
+;D19-D21 linear and two baseline dimensions
+_DIMLINEAR
+_non
+82.4,128.6
+_non
+95.1,128.6
+_non
+88.7,122.3
+_DIMBASELINE
+_non
+109.8,128.6
+_non
+127.3,128.6
+
+
+;D22 linear with text override and text angle 7.5
+_DIMLINEAR
+_non
+148.3,128.1
+_non
+187.9,128.1
+_T
+<> mm
+_A
+7.5
+_non
+167.2,135.4
+;D23 aligned with overrides (DIMTXT 3.35, DIMCLRT 5), not saved in the style
+DIMTXT
+3.35
+DIMCLRT
+5
+_DIMALIGNED
+_non
+151.6,150.3
+_non
+184.2,163.8
+_non
+160.8,166.4
+_-DIMSTYLE
+_R
+ISO-25
+;D24 linear with a jog line
+_DIMLINEAR
+_non
+201.3,128.4
+_non
+246.9,128.4
+_non
+224.7,121.8
+_DIMJOGLINE
+_L
+_non
+215.6,121.8
+;--- style DQ-TOLL: tolerances +0.07/-0.03, alternate units in inches, dot arrows
+DIMTOL
+1
+DIMTP
+0.07
+DIMTM
+0.03
+DIMTDEC
+3
+DIMALT
+1
+DIMALTF
+0.0393700787
+DIMALTD
+3
+DIMBLK
+_DOT
+_-DIMSTYLE
+_S
+DQ-TOLL
+;D25 linear in DQ-TOLL
+_DIMLINEAR
+_non
+12.6,152.7
+_non
+61.4,152.7
+_non
+37.1,145.3
+;--- style DQ-ARCH: ticks, colors, text style DQ-TESTO, scale 1.15, 3 decimals with point
+_-DIMSTYLE
+_R
+ISO-25
+DIMBLK
+_ARCHTICK
+DIMASZ
+2.35
+DIMTXT
+2.85
+DIMEXE
+1.65
+DIMEXO
+0.95
+DIMGAP
+0.55
+DIMDEC
+3
+DIMDSEP
+.
+DIMTAD
+0
+DIMCLRD
+3
+DIMCLRE
+4
+DIMCLRT
+6
+DIMTXSTY
+DQ-TESTO
+DIMSCALE
+1.15
+DIMLFAC
+1.25
+_-DIMSTYLE
+_S
+DQ-ARCH
+;D26 aligned in DQ-ARCH
+_DIMALIGNED
+_non
+82.3,148.1
+_non
+121.7,166.4
+_non
+95.6,169.3
+;D27 diameter of G11 in DQ-ARCH, associative (selection)
+(command "_.DIMDIAMETER" (list tg-g11 '(66.65 100.2 0.0)) "_non" '(71.8 108.4 0.0))
+;--- back to the template values
+_-DIMSTYLE
+_R
+ISO-25
+(setvar "CLAYER" "0")
+TEXTSTYLE
+Standard
+_ZOOM
+_E
