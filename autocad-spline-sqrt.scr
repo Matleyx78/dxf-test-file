@@ -1,0 +1,15 @@
+;Tecnigrafo 0.8.2 (PR #1079, plan section 5, D7) - autocad-spline-sqrt
+;Does AutoCAD keep the fit points of a spline with Square root or Uniform
+;knots when it reads them from a DXF?
+;Base drawing (not written by AutoCAD, not published): the DXF 2018
+;autocad-spline-a-mano.dxf with only K2 (knots Square root, 70 = 1096) and
+;K3 (knots Uniform, 70 = 1160), each given back its 5 fit points (74 = 5,
+;11/21/31: 11.3,52.7 24.9,71.6 41.2,58.4 57.8,76.1 73.5,54.9 for K2, the same
+;40 higher for K3) and the fit tolerance (44 = 1e-10), as AutoCAD writes K1
+;(Chord). Control points and knots unchanged.
+;This recipe changes nothing: AutoCAD opens the base DXF, saves it as DXF
+;2018 (and then as DWG), and the build reopens and saves it as usual.
+CMDECHO
+1
+_ZOOM
+_E
