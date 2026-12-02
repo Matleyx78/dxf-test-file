@@ -1,0 +1,5 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E

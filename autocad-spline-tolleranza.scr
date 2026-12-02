@@ -1,0 +1,16 @@
+;Tecnigrafo 0.8.2 (PR #1081, decision D11, premise to confirm first) -
+;autocad-spline-tolleranza
+;Does AutoCAD keep the control points of a spline with fit points and a fit
+;tolerance when it reads them from a DXF, or does it compute them again from
+;the fit points?
+;Base drawing (not written by AutoCAD, not published): the DXF 2018
+;autocad-spline-passaggi.dxf with only S5 (handle 90: 5 fit points, default
+;tangents, fit tolerance 44 = 0.85, 70 = 1064), its 5 interior control points
+;(2nd to 6th) moved by +0.3 in X. Fit points, tangents, 44, knots, flags and
+;the first and last control points unchanged.
+;This recipe changes nothing: AutoCAD opens the base DXF, saves it as DXF
+;2018, and the build reopens and saves it as usual.
+CMDECHO
+1
+_ZOOM
+_E
