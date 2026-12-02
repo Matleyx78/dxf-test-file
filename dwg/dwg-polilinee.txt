@@ -1,0 +1,70 @@
+Test file set: dwg-polilinee
+Built (UTC): 2026-12-02 14:03:49
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: W.164.0.0
+Plot device names replaced with none_device: 3
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Login name cleared in 3 of 3 DWG (reopened, AUDIT 0 errors)
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 309
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+POLYLINE in DXF 2018: 10 (handle, layer, flags, kind, VERTEX count and flags)
+  97 PL-2D-APERTA 70=0 (2D): 6 VERTEX, 70: 0 x6
+  9F PL-2D-CHIUSA 70=1 (2D, closed): 5 VERTEX, 70: 0 x5
+  A6 PL-2D-ESTRUSA 70=0 (2D): 4 VERTEX, 70: 0 x4
+  AC PL-2D-ADATTATA 70=2 (2D, curve fit): 11 VERTEX, 70: 0, 1, 0, 1, 2, 1, 0, 1, 2, 1, 0
+  B9 PL-2D-SPLINE-Q 70=4 75=5 (2D, spline fit): 45 VERTEX, 70: 16, 8 x40, 16 x4
+  E8 PL-2D-SPLINE-C 70=5 75=6 (2D, spline fit, closed): 30 VERTEX, 70: 16, 8 x25, 16 x4
+  108 PL-2D-TRATTEGGIO 70=128 (2D, linetype generation): 8 VERTEX, 70: 0 x8
+  112 PL-3D-APERTA 70=8 (3D): 4 VERTEX, 70: 32 x4
+  118 PL-3D-CHIUSA 70=9 (3D, closed): 5 VERTEX, 70: 32 x5
+  11F PL-3D-SPLINE 70=12 75=6 (3D, spline fit): 28 VERTEX, 70: 48, 40 x23, 48 x4
+Handles DXF 2010 vs 2018: 307 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 307 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-polilinee-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    POLYLINE        10 ->    10
+    SEQEND          10 ->    10
+    VERTEX         146 ->   146
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+  POLYLINE after round trip: 10, same handles, flags and VERTEX flags
+
+SHA-256:
+  0fde15f1e510aa974153573a77a8ef069484480140de97e9fed2fb9163e86607  dwg-polilinee.scr
+  7141a3c53c3d75895dcde3d6b1e79931392ff07760b6c2ce12818c9d785555fd  dwg-polilinee-2010.dxf
+  f876dc18f640e947e6eba6a0ca25ea90cd9e17bfca8d80c93c7e803f7fb6f747  dwg-polilinee-2010.dwg
+  55bdc1d2c6da4b910bba7d2f8ae0194f722ad7f788c6fa925b6e27ff1c83ce20  dwg-polilinee-2013.dxf
+  68141730710bf98064d25e82c9ba4067263becd791ceff6ce69e4ee09c8f482d  dwg-polilinee-2013.dwg
+  8162b5ec01c9c2f3c2c2377b6847c8138d05a9dc03fe717a47e4fb4ab24a9237  dwg-polilinee-2018.dxf
+  ae9ad899a3fea8082d16946770ce958a465800d3f279fee5c5d1d65b2b877b21  dwg-polilinee-2018.dwg
+
+RESULT: PASS
