@@ -1,0 +1,276 @@
+;Tecnigrafo 0.8.2 (PR #1083, plan section 5, after the plan review) -
+;autocad-splinedit-3
+;SPLINEDIT Fit data submenu, third set (command line version of AutoCAD LT
+;2026, accoreconsole). Each case on its own copy, 45 lower each, so that
+;before and after are both in the file.
+;Base drawing (written by AutoCAD, not published): base F of autocad-splinedit
+;(5 fit points), copied by 110,0, Fit data Kink at fit point 3 (as F9), base F
+;erased, saved as DXF 2018 and opened again by this build: spline Q, 70 = 1288,
+;no fit points in the file.
+;P (x 12-77): new spline from 5 fit points, copies: 1 Fit data Close; 2 Fit
+;  data Close then Open; 3 Fit data Kink at fit point 2, then at fit point 4,
+;  in the same Kink; after a Kink at fit point 3, in the submenu: 4 Add after
+;  fit point 2; 5 Close; 6 Purge; 7 toLerance 0.45.
+;Q (x 121-184): the spline read from the file, copies: 1 Fit data Close; 2
+;  Fit data Close then Open; 3 Fit data Kink at fit point 2, then at fit
+;  point 4; 4 Add after fit point 2; 5 Purge; 6 toLerance 0.55.
+;Copies are picked through AutoLISP variables; points on a copy need it on
+;screen, hence a ZOOM Extents before each pick.
+CMDECHO
+1
+;=== Q: the only spline of the base drawing
+(setq tg-q (ssname (ssget "_X" '((0 . "SPLINE"))) 0))
+;=== P: base, 5 fit points
+_SPLINE
+_non
+12.6,14.1
+_non
+27.3,33.8
+_non
+43.9,16.7
+_non
+59.4,35.2
+_non
+76.8,13.5
+
+
+
+(setq tg-p (entlast))
+;=== P1: Fit data Close
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-45
+_SPLINEDIT
+_L
+_F
+_C
+_X
+_X
+;=== P2: Fit data Close, then Open
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-90
+_SPLINEDIT
+_L
+_F
+_C
+_O
+_X
+_X
+;=== P3: Fit data Kink at fit point 2, then at fit point 4
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-135
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+27.3,-101.2
+_non
+59.4,-99.8
+
+_X
+_X
+;=== P4: Kink at fit point 3, then Add after fit point 2
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-180
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+43.9,-163.3
+
+_A
+_non
+27.3,-146.2
+_non
+36.1,-149.7
+
+
+_X
+_X
+;=== P5: Kink at fit point 3, then Close
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-225
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+43.9,-208.3
+
+_C
+_X
+_X
+;=== P6: Kink at fit point 3, then Purge
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-270
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+43.9,-253.3
+
+_P
+_X
+;=== P7: Kink at fit point 3, then toLerance 0.45
+_COPY
+!tg-p
+
+_non
+0,0
+_non
+0,-315
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+43.9,-298.3
+
+_L
+0.45
+_X
+_X
+;=== Q1: Fit data Close
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-45
+_SPLINEDIT
+_L
+_F
+_C
+_X
+_X
+;=== Q2: Fit data Close, then Open
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-90
+_SPLINEDIT
+_L
+_F
+_C
+_O
+_X
+_X
+;=== Q3: Fit data Kink at fit point 2, then at fit point 4
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-135
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_K
+_non
+134.9,-103.4
+_non
+167.8,-98.9
+
+_X
+_X
+;=== Q4: Fit data Add after fit point 2
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-180
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_F
+_A
+_non
+134.9,-148.4
+_non
+143.4,-149.3
+
+
+_X
+_X
+;=== Q5: Fit data Purge
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-225
+_SPLINEDIT
+_L
+_F
+_P
+_X
+;=== Q6: Fit data toLerance 0.55
+_COPY
+!tg-q
+
+_non
+0,0
+_non
+0,-270
+_SPLINEDIT
+_L
+_F
+_L
+0.55
+_X
+_X
+_ZOOM
+_E

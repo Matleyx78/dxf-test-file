@@ -1,0 +1,137 @@
+;Tecnigrafo 0.8.2 (PR #1083, plan section 5, after the plan review) -
+;autocad-lengthen-2
+;LENGTHEN by angle where PT4 still has no reference (command line version of
+;AutoCAD LT 2026, accoreconsole). Everything is drawn first, then ZOOM
+;Extents, then all six objects are measured, then changed. Every pick is a
+;point on the object near the end that changes (9/10 of a line or segment,
+;5 degrees inside the end of an arc).
+;G1 line 12.3,8.7 - 47.9,21.4: DElta Angle 15.
+;G2 open polyline (line, arc, line), last segment 82.3,11.6 - 94.7,19.3:
+;  DElta Angle 15 on its end.
+;A1 arc, center 121.6,14.2, radius 9.3, 35 to 335 (300 degrees): DElta
+;  Angle 60, to 360.
+;A2 arc, center 149.8,14.7, radius 8.6, 50 to 350 (300 degrees): DElta
+;  Angle 75, to 375.
+;A3 arc, center 177.3,14.5, radius 9.1, 15 to 260 (245 degrees): Total
+;  Angle 360, then (the prompt repeats) Total Angle 338.
+;A4 arc, center 204.9,14.1, radius 8.2, 70 to 300 (230 degrees): Total
+;  Angle 400, then (the prompt repeats) Total Angle 341.
+CMDECHO
+1
+;--- G1: line
+_LINE
+_non
+12.3,8.7
+_non
+47.9,21.4
+
+;--- G2: open polyline, line, arc (tangent), line
+_PLINE
+_non
+61.2,6.4
+_non
+70.5,14.8
+_A
+_non
+82.3,11.6
+_L
+_non
+94.7,19.3
+
+;--- A1: arc, center, start point at 35 degrees, included angle 300
+_ARC
+_C
+_non
+121.6,14.2
+_non
+129.2181140119,19.5342608581
+_A
+300
+;--- A2: arc, center, start point at 50 degrees, included angle 300
+_ARC
+_C
+_non
+149.8,14.7
+_non
+155.3279734433,21.2879822108
+_A
+300
+;--- A3: arc, center, start point at 15 degrees, included angle 245
+_ARC
+_C
+_non
+177.3,14.5
+_non
+186.0899250192,16.8552533104
+_A
+245
+;--- A4: arc, center, start point at 70 degrees, included angle 230
+_ARC
+_C
+_non
+204.9,14.1
+_non
+207.7045651753,21.8054794904
+_A
+230
+_ZOOM
+_E
+;=== LENGTHEN: measure G1, G2, A1..A4 first
+_LENGTHEN
+_non
+44.34,20.13
+_non
+93.46,18.53
+_non
+129.6540362552,9.5500000000
+_non
+158.1069621061,12.4741562121
+_non
+174.9447466896,5.7100749808
+_non
+208.3654697463,6.6682761463
+;--- G1, G2: DElta Angle 15
+_DE
+_A
+15
+_non
+44.34,20.13
+_non
+93.46,18.53
+
+;--- A1: DElta Angle 60 (300 + 60 = 360)
+_LENGTHEN
+_DE
+_A
+60
+_non
+129.6540362552,9.5500000000
+
+;--- A2: DElta Angle 75 (300 + 75 = 375)
+_LENGTHEN
+_DE
+_A
+75
+_non
+158.1069621061,12.4741562121
+
+;--- A3: Total Angle 360, then 338
+_LENGTHEN
+_T
+_A
+360
+338
+_non
+174.9447466896,5.7100749808
+
+;--- A4: Total Angle 400, then 341
+_LENGTHEN
+_T
+_A
+400
+341
+_non
+208.3654697463,6.6682761463
+
+_ZOOM
+_E
