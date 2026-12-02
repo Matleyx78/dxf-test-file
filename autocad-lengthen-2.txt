@@ -1,0 +1,124 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _LINE
+Specify first point: _non
+12.3,8.7
+Specify next point or [Undo]: _non
+47.9,21.4
+Specify next point or [Undo]:
+Command: _PLINE
+Specify start point: _non
+61.2,6.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+70.5,14.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+82.3,11.6
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+94.7,19.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _ARC
+Specify start point of arc or [Center]: _C
+Specify center point of arc: _non
+121.6,14.2
+Specify start point of arc: _non
+129.2181140119,19.5342608581
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _A
+Specify included angle (hold Ctrl to switch direction): 300
+Command: _ARC
+Specify start point of arc or [Center]: _C
+Specify center point of arc: _non
+149.8,14.7
+Specify start point of arc: _non
+155.3279734433,21.2879822108
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _A
+Specify included angle (hold Ctrl to switch direction): 300
+Command: _ARC
+Specify start point of arc or [Center]: _C
+Specify center point of arc: _non
+177.3,14.5
+Specify start point of arc: _non
+186.0899250192,16.8552533104
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _A
+Specify included angle (hold Ctrl to switch direction): 245
+Command: _ARC
+Specify start point of arc or [Center]: _C
+Specify center point of arc: _non
+204.9,14.1
+Specify start point of arc: _non
+207.7045651753,21.8054794904
+Specify end point of arc (hold Ctrl to switch direction) or [Angle/chord Length]: _A
+Specify included angle (hold Ctrl to switch direction): 230
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+44.34,20.13
+Current length: 37.7975
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+93.46,18.53
+Current length: 41.6547
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+129.6540362552,9.5500000000
+Current length: 48.6947, included angle: 300
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+158.1069621061,12.4741562121
+Current length: 45.0295, included angle: 300
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+174.9447466896,5.7100749808
+Current length: 38.9121, included angle: 245
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+208.3654697463,6.6682761463
+Current length: 32.9169, included angle: 230
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _DE
+Enter delta length or [Angle] <0.0000>: _A
+Enter delta angle <0>: 15
+Select an object to change or [Undo]: _non
+44.34,20.13
+Cannot LENGTHEN this object by angle.
+Select an object to change or [Undo]: _non
+93.46,18.53
+Cannot LENGTHEN this object by angle.
+Select an object to change or [Undo]:
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <DElta>: _DE
+Enter delta length or [Angle] <0.0000>: _A
+Enter delta angle <15>: 60
+Select an object to change or [Undo]: _non
+129.6540362552,9.5500000000
+Invalid angle.
+Select an object to change or [Undo]:
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <DElta>: _DE
+Enter delta length or [Angle] <0.0000>: _A
+Enter delta angle <60>: 75
+Select an object to change or [Undo]: _non
+158.1069621061,12.4741562121
+Invalid angle.
+Select an object to change or [Undo]:
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <DElta>: _T
+Specify total length or [Angle] <1.0000>: _A
+Specify total angle <57>: 360
+Value must be greater than 0 and less than 360.
+Specify total angle <57>: 338
+Select an object to change or [Undo]: _non
+174.9447466896,5.7100749808
+Select an object to change or [Undo]:
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _T
+Specify total length or [Angle] <1.0000>: _A
+Specify total angle <338>: 400
+Value must be greater than 0 and less than 360.
+Specify total angle <338>: 341
+Select an object to change or [Undo]: _non
+208.3654697463,6.6682761463
+Select an object to change or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E

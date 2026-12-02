@@ -1,0 +1,310 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-q (ssname (ssget "_X" '((0 . "SPLINE"))) 0))
+<Entity name: 1a6b2716ed0>
+Command: _SPLINE
+Specify first point or [Object]: _non
+12.6,14.1
+Specify next point: _non
+27.3,33.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+43.9,16.7
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+59.4,35.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+76.8,13.5
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: (setq tg-p (entlast))
+<Entity name: 1a6b2716860>
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-45
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _C
+Enter a fit data option
+[Add/Open/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Open/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-90
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _C
+Enter a fit data option
+[Add/Open/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _O
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-135
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Regenerating model.
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+27.3,-101.2
+Specify a point on the spline <exit>: _non
+59.4,-99.8
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-180
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+43.9,-163.3
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _A
+Specify existing fit point on spline <exit>: _non
+27.3,-146.2
+Specify new fit point to add <exit>: _non
+36.1,-149.7
+Specify new fit point to add <exit>:
+Specify existing fit point on spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-225
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+43.9,-208.3
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _C
+Enter a fit data option
+[Add/Open/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Open/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-270
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+43.9,-253.3
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _P
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-p
+<Entity name: 1a6b2716860>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-315
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+43.9,-298.3
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _L
+Enter fit tolerance <1.0000E-10>: 0.45
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-45
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _C
+Enter a fit data option
+[Add/Open/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Open/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-90
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _C
+Enter a fit data option
+[Add/Open/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _O
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-135
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _K
+Specify a point on the spline <exit>: _non
+134.9,-103.4
+Specify a point on the spline <exit>: _non
+167.8,-98.9
+Specify a point on the spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-180
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _A
+Specify existing fit point on spline <exit>: _non
+134.9,-148.4
+Specify new fit point to add <exit>: _non
+143.4,-149.3
+Specify new fit point to add <exit>:
+Specify existing fit point on spline <exit>:
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-225
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _P
+Enter an option [Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _COPY
+Select objects: !tg-q
+<Entity name: 1a6b2716ed0>
+1 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,0
+Specify second point or [Array] <use first point as displacement>: _non
+0,-270
+Command: _SPLINEDIT
+Select spline: _L
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _F
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _L
+Enter fit tolerance <1.0000E-10>: 0.55
+Enter a fit data option
+[Add/Close/Delete/Kink/Move/Purge/Tangents/toLerance/eXit] <eXit>: _X
+Enter an option [Fit data/Close/Join/Move vertex/Refine/rEverse/convert to Polyline/Undo/eXit] <eXit>: _X
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
