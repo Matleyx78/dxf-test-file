@@ -1,0 +1,44 @@
+Test file set: dwg-stile-tabella-bordi-esterni
+Built (UTC): 2026-12-03 10:37:02
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2018
+
+Build language: en-US
+AutoCAD core: W.164.0.0
+Plot device names replaced with none_device: 3
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Login name cleared in 1 of 1 DWG (reopened, AUDIT 0 errors)
+Last saved by: cleared in 1 of 1 DXF
+DXF 2018: AC1032
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 136
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x2, DICTIONARY x21, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x2, VISUALSTYLE x24, XRECORD x20
+TABLESTYLE in DXF 2018: PROVA 8D (CELLSTYLEMAP A9: _TITLE, _HEADER, _DATA); Standard 65 (CELLSTYLEMAP A8: _TITLE, _HEADER, _DATA)
+  TABLESTYLE PROVA vs Standard (DXF 2018, code#occurrence): 274#1: '-2' -> '30'; 64#1: '0' -> '21'; 276#1: '-2' -> '50'; 66#1: '0' -> '23'; 277#1: '-2' -> '70'; 67#1: '0' -> '25'; 279#1: '-2' -> '90'; 69#1: '0' -> '27'
+  CELLSTYLEMAP of PROVA vs Standard (DXF 2018): 40#8: '1.125' -> '0.045'; 40#9: '1.125' -> '0.045'; 40#10: '1.125' -> '0.045'; 40#11: '1.125' -> '0.045'; 40#12: '1.125' -> '0.045'; 40#13: '1.125' -> '0.045'; 40#21: '1.125' -> '0.045'; 40#22: '1.125' -> '0.045'; 40#23: '1.125' -> '0.045'; 40#24: '1.125' -> '0.045'; 40#25: '1.125' -> '0.045'; 40#26: '1.125' -> '0.045'; 62#19: '0' -> '21'; 92#19: '-2' -> '30'; 40#34: '1.125' -> '0.045'; 40#35: '1.125' -> '0.045'; 62#21: '0' -> '23'; 92#21: '-2' -> '50'; 40#36: '1.125' -> '0.045'; 62#22: '0' -> '25'; 92#22: '-2' -> '70'; 40#37: '1.125' -> '0.045'; 40#38: '1.125' -> '0.045'; 62#24: '0' -> '27'; 92#24: '-2' -> '90'; 40#39: '1.125' -> '0.045'
+
+Round trip of dwg-stile-tabella-bordi-esterni-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  6c13ad58f957c5324327f7ea81543b6d6d0341a0541804f8ace36e0ac51d9a54  dwg-stile-tabella-bordi-esterni.scr
+  58c5411d0c53a9db9c6280f3f1d78e97a525b58016c41856f8265e867cdd6475  dwg-stile-tabella-bordi-esterni-2018.dxf
+  8a21cb2712d6f74967a2f1536afbd02c833ccb3b3588736377edc058b204b702  dwg-stile-tabella-bordi-esterni-2018.dwg
+
+RESULT: PASS
