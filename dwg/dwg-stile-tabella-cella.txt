@@ -1,0 +1,46 @@
+Test file set: dwg-stile-tabella-cella
+Built (UTC): 2026-12-13 16:36:30
+Base drawing: dwg-stile-tabella-cella-gui.dwg (not published)
+Versions (DWG + DXF twin): 2018
+Note: CELLA-PROVA is added BY HAND with the TABLESTYLE dialog of AutoCAD 2021 (full, GUI in English): the console has no dialog and no ActiveX. The drawing it starts from is made by the console with the recipe of dwg-stile-tabella-base, so PROVA is the same copy of Standard as in the base and in the other variants. Values of CELLA-PROVA: Start With Data; fill color ACI 152; alignment Middle Right; margins 2.75 and 1.875; text style TESTO-PROVA, height 3.25, color ACI 61; all borders lineweight 0.35 mm, color ACI 205.
+Note: Opening the drawing, the GUI added an FBXASSET XRECORD (zipped render material package, no personal data) to the extension dictionary of the material Global; the recipe removes it, so the object types are the same as in the base.
+Note: The base and the other variants were built with AutoCAD LT 2026, this variant with AutoCAD 2021: besides the cell style, the DXF 2018 differs from dwg-stile-tabella-base-2018.dxf in $ACADMAINTVER, the entry count of the VIEW table (no VIEW in either), the DbSaveVer XDATA of the VPORT table (written by LT only), the *Active viewport saved by the GUI, and the objects AutoCAD makes again at every save (CELLSTYLEMAP, ACAD_ROUNDTRIP_2008 dictionaries, ACDB_RECOMPOSE_DATA), which get new handles. TABLESTYLE PROVA (8D) and Standard (65) are the same apart from the handle of their round-trip dictionary.
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Last saved by: cleared in 1 of 1 DXF
+DXF 2018: AC1032
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 136
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x2, DICTIONARY x21, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x2, VISUALSTYLE x24, XRECORD x20
+TABLESTYLE in DXF 2018: PROVA 8D (CELLSTYLEMAP BC: _TITLE, _HEADER, _DATA, CELLA-PROVA); Standard 65 (CELLSTYLEMAP BB: _TITLE, _HEADER, _DATA)
+  TABLESTYLE PROVA vs Standard (DXF 2018, code#occurrence): same values
+  CELLSTYLEMAP of PROVA vs Standard (DXF 2018): 90#1: '3' -> '4'; 40#8: '1.125' -> '0.045'; 40#9: '1.125' -> '0.045'; 40#10: '1.125' -> '0.045'; 40#11: '1.125' -> '0.045'; 40#12: '1.125' -> '0.045'; 40#13: '1.125' -> '0.045'; 40#21: '1.125' -> '0.045'; 40#22: '1.125' -> '0.045'; 40#23: '1.125' -> '0.045'; 40#24: '1.125' -> '0.045'; 40#25: '1.125' -> '0.045'; 40#26: '1.125' -> '0.045'; 40#34: '1.125' -> '0.045'; 40#35: '1.125' -> '0.045'; 40#36: '1.125' -> '0.045'; 40#37: '1.125' -> '0.045'; 40#38: '1.125' -> '0.045'; 40#39: '1.125' -> '0.045'; pairs: 296 -> 394
+
+Round trip of dwg-stile-tabella-cella-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  f8554d2dce6fc492d0274425833ef69fa3147b72cfa602643e18dcc4b8fa146a  dwg-stile-tabella-cella.scr
+  dc0f1f95e953b861c49544366f0a6fe51ce98e78429bf3f551b8c28851070f83  dwg-stile-tabella-cella-2018.dxf
+  3d06e62a5492684bbe878ea0856cb14f23bee1fa4dea5e680e774a309af69841  dwg-stile-tabella-cella-2018.dwg
+
+RESULT: PASS

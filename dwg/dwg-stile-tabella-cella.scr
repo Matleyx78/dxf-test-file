@@ -1,0 +1,29 @@
+;Tecnigrafo test files for issues #1075 and #1082 (DWG) - dwg-stile-tabella-cella
+;Table style PROVA copied from Standard (entmakex of the Standard data,
+;then dictadd into ACAD_TABLESTYLE) and text style TESTO-PROVA (isocp.shx,
+;width 0.875), not used by Standard. No table is drawn.
+;Variant: a new cell style CELLA-PROVA added to PROVA. The console has no
+;TABLESTYLE dialog and no ActiveX, so this is done BY HAND in AutoCAD 2021
+;(full, GUI started in English with /language en-US), on a drawing made by
+;the console with the recipe of dwg-stile-tabella-base (not published).
+;[by hand] TABLESTYLE, Styles PROVA, Modify...
+;[by hand] Cell styles: Create a new cell style, New Style Name CELLA-PROVA,
+;[by hand]   Start With Data, Continue
+;[by hand] General: Fill color Index 152; Alignment Middle Right;
+;[by hand]   Margins Horizontal 2.75, Vertical 1.875
+;[by hand] Text: Text style TESTO-PROVA; Text height 3.25; Text color Index 61
+;[by hand] Borders: Lineweight 0.35 mm, Color Index 205, All borders
+;[by hand] OK, Close (no Set current); saved as DWG 2018.
+;This recipe then runs on that DWG (base file instead of the template).
+;Opening the drawing, the GUI added an FBXASSET XRECORD (a zipped render
+;material package with a thumbnail, no personal data) to the extension
+;dictionary of the material Global: it has nothing to do with the table
+;style and is removed here, so that the variant differs from the base only
+;in the cell style.
+CMDECHO
+1
+(setq tg-mat (cdr (assoc -1 (dictsearch (cdr (assoc -1 (dictsearch (namedobjdict) "ACAD_MATERIAL"))) "Global"))))
+(setq tg-xd (cdr (assoc 360 (member (quote (102 . "{ACAD_XDICTIONARY")) (entget tg-mat)))))
+(setq tg-fbx (if tg-xd (dictremove tg-xd "FBXASSET")))
+(princ (if (and tg-fbx (entdel tg-fbx)) "\nTG-FBXASSET removed" "\nTG-FBXASSET not found"))
+(princ)
