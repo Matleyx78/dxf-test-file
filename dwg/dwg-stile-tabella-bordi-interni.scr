@@ -1,0 +1,20 @@
+;Tecnigrafo test files for issues #1075 and #1082 (DWG) - dwg-stile-tabella-bordi-interni
+;Table style PROVA copied from Standard (entmakex of the Standard data,
+;then dictadd into ACAD_TABLESTYLE) and text style TESTO-PROVA (isocp.shx,
+;width 0.875), not used by Standard. No table is drawn.
+;Variant: inner borders of the data cells invisible, first group:
+;horizontal inside 285 = 0, vertical inside 288 = 0.
+;The console has no dialog: PROVA is changed with entmod, group codes as in
+;the DXF (code, occurrence, value); the data cell style is the first group.
+CMDECHO
+1
+(defun tg-strip (l / r) (foreach p l (if (not (member (car p) (quote (-1 5 102 330 360)))) (setq r (cons p r)))) (reverse r))
+(defun tg-setn (l k n v / i r) (setq i 0) (foreach p l (if (= (car p) k) (progn (setq i (1+ i)) (if (= i n) (setq p (cons k v))))) (setq r (cons p r))) (reverse r))
+(defun tg-tsd () (cdr (assoc -1 (dictsearch (namedobjdict) "ACAD_TABLESTYLE"))))
+(defun tg-copy (nm / d new) (setq d (tg-tsd)) (setq new (entmakex (tg-strip (dictsearch d "Standard")))) (if new (dictadd d nm new)) new)
+(defun tg-set (e l / d) (setq d (entget e)) (foreach x l (setq d (tg-setn d (car x) (cadr x) (caddr x)))) (princ (if (entmod d) "\nTG-SET ok" "\nTG-SET FAILED")) (princ))
+(entmake (list (cons 0 "STYLE") (cons 100 "AcDbSymbolTableRecord") (cons 100 "AcDbTextStyleTableRecord") (cons 2 "TESTO-PROVA") (cons 70 0) (cons 40 0.0) (cons 41 0.875) (cons 50 0.0) (cons 71 0) (cons 42 2.5) (cons 3 "isocp.shx") (cons 4 "")))
+(setq tg-e (tg-copy "PROVA"))
+(princ (if tg-e "\nTG-COPY ok" "\nTG-COPY FAILED"))
+(tg-set tg-e (quote ((285 1 0) (288 1 0))))
+(princ)

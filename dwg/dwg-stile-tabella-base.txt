@@ -1,0 +1,62 @@
+Test file set: dwg-stile-tabella-base
+Built (UTC): 2026-12-03 10:35:05
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+Note: PROVA is copied from Standard with entmakex of the Standard data (old DXF group codes) and dictadd: the console has no dialog, no -TABLESTYLE command and no ActiveX (vlax-get-acad-object returns nil), so this is the only way. The copy has the same TABLESTYLE values as Standard, but in its CELLSTYLEMAP some values the old group codes do not carry differ from those of Standard: they are listed in the CELLSTYLEMAP comparison below.
+Note: Skipped: the new cell style CELLA-PROVA (last item of the list). A cell style can be added only with the TABLESTYLE dialog or with ActiveX (CreateCellStyle); the console has neither, and the old group codes have no cell styles. It needs AutoCAD with its interface, by hand.
+
+Build language: en-US
+AutoCAD core: W.164.0.0
+Plot device names replaced with none_device: 3
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Login name cleared in 3 of 3 DWG (reopened, AUDIT 0 errors)
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 136
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x2, DICTIONARY x21, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x2, VISUALSTYLE x24, XRECORD x20
+TABLESTYLE in DXF 2010: PROVA 8D (CELLSTYLEMAP A9: _TITLE, _HEADER, _DATA); Standard 65 (CELLSTYLEMAP A8: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2013: PROVA 8D (CELLSTYLEMAP 138: _TITLE, _HEADER, _DATA); Standard 65 (CELLSTYLEMAP 137: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2018: PROVA 8D (CELLSTYLEMAP 161: _TITLE, _HEADER, _DATA); Standard 65 (CELLSTYLEMAP 160: _TITLE, _HEADER, _DATA)
+  TABLESTYLE PROVA vs Standard (DXF 2018, code#occurrence): same values
+  CELLSTYLEMAP of PROVA vs Standard (DXF 2018): 40#8: '1.125' -> '0.045'; 40#9: '1.125' -> '0.045'; 40#10: '1.125' -> '0.045'; 40#11: '1.125' -> '0.045'; 40#12: '1.125' -> '0.045'; 40#13: '1.125' -> '0.045'; 40#21: '1.125' -> '0.045'; 40#22: '1.125' -> '0.045'; 40#23: '1.125' -> '0.045'; 40#24: '1.125' -> '0.045'; 40#25: '1.125' -> '0.045'; 40#26: '1.125' -> '0.045'; 40#34: '1.125' -> '0.045'; 40#35: '1.125' -> '0.045'; 40#36: '1.125' -> '0.045'; 40#37: '1.125' -> '0.045'; 40#38: '1.125' -> '0.045'; 40#39: '1.125' -> '0.045'
+Handles DXF 2010 vs 2018: 133 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x2, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x2, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 133 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x2, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x2, OBJECTS XRECORD x1
+
+Round trip of dwg-stile-tabella-base-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  349950af499f42716adda2209dc8987b00591660c496c8edfa9fe210d058ac33  dwg-stile-tabella-base.scr
+  3115e53c40d284523f2585ccf7bc354ae4953de05e630d68cb8b8a8e16f85755  dwg-stile-tabella-base-2010.dxf
+  2eba593569e61aef6286405815518018c689b5c27cd2ffd9c2d04c9c121f0e7d  dwg-stile-tabella-base-2010.dwg
+  6c2362015e2a0806ee765fa4a3295126f931906ebbf213698b2e34ef3f5a9f21  dwg-stile-tabella-base-2013.dxf
+  07e5b4b47c6edf3c7d0d225fb2c4aee429592d40b0b4cb95b409b530148071c4  dwg-stile-tabella-base-2013.dwg
+  74ddc1f0cdb25047a1fe66adcdc7276e17e7ef54c5ce5f85110443daa2af4c9b  dwg-stile-tabella-base-2018.dxf
+  672fb6c2af0239a08449ffcb54d0d0231c6c14e8943fe7b77b7355c5bc87b5e3  dwg-stile-tabella-base-2018.dwg
+
+RESULT: PASS
