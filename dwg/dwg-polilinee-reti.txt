@@ -1,0 +1,56 @@
+Test file set: dwg-polilinee-reti
+Built (UTC): 2026-12-13 13:21:07
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 467
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 465 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 465 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-polilinee-reti-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    POLYLINE         6 ->     6
+    SEQEND           6 ->     6
+    VERTEX         316 ->   316
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  ca4b0b0203fbe23084c370b44de4b16e64abf6b138e5da976ec9794d20af5bb2  dwg-polilinee-reti.scr
+  13eceab39922728199857b2ce9d3d8e1ccbd19c35ea02136b7957308be111c37  dwg-polilinee-reti-2010.dxf
+  3092da77704754495ab184e5dc67831ae18c5e180059c614d2e9b43be93128b7  dwg-polilinee-reti-2010.dwg
+  dadbeb2a590f440cca5f03ca56bc8cd7fb07b0837f9a82736f452c58d6df0564  dwg-polilinee-reti-2013.dxf
+  8d2ce2ede35ff10037f7238e0f241a51c262a7e24b6b05fa16fd3501efe20a2b  dwg-polilinee-reti-2013.dwg
+  51045e73700246b8417733032e34af599a6a9f059586473f4167c9d23bba51eb  dwg-polilinee-reti-2018.dxf
+  3855a6a0c152f4ed5dad4b70a24d043676391f5c1a6fcc65bf92099e8e00e4e5  dwg-polilinee-reti-2018.dwg
+
+RESULT: PASS
