@@ -1,0 +1,55 @@
+Test file set: dwg-ellissi
+Built (UTC): 2026-12-13 13:14:41
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 168
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x20, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 166 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 166 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-ellissi-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ELLIPSE         15 ->    15
+    INSERT           1 ->     1
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  0ee61204f86cbb1941a8b56b66535db01a1dcd37bed7d2253e3528465c328a8e  dwg-ellissi.scr
+  f500953ae53e7b9ed69afaf25396897bec7f27fa1bf1de20898674efca74db2c  dwg-ellissi-2010.dxf
+  2911a37c1ba82bd1f7b22d5f7568c3df4329c630d8fbd81b9dca3f1435ad471f  dwg-ellissi-2010.dwg
+  d51427ef166452692b327e2250d0e62d8de5525e3839e510b1bd4999a12c3868  dwg-ellissi-2013.dxf
+  e7b2a5e3fb72ea28947db2b6fd9aabe8c7047beddfac5e821bba816b2f54aa89  dwg-ellissi-2013.dwg
+  4396a252090bbb20e1c2d1a99cdc2a1a9cfe6186b340a679643cbb926fac93d5  dwg-ellissi-2018.dxf
+  2d786d8c2e00e407d2f4e279fd2013e3e8a07ca95e9fc2cb1816981383629a5b  dwg-ellissi-2018.dwg
+
+RESULT: PASS

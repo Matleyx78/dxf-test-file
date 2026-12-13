@@ -1,0 +1,308 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-ellissi
+;ELLIPSE entities, the cases fixed by 0.8.2 (autocad-ellissi, #921), each on
+;its own layer and with its own values (bit comparison between DWG and DXF).
+;E1 full, axis and distance; E2 full, the axis given is the minor one;
+;E3 full from Center, oblique; E4 full, Rotation; E5 almost a circle
+;(ratio 0.97); E6 very flat (ratio about 0.06); E7 full oblique, mirrored.
+;A1 arc, start and end angle; A2 arc from Center, Included angle; A3 arc,
+;start and end Parameter; A4 arc mirrored; A5 arc whose end angle passes 0.
+;MIRROR in AutoCAD 2021 gives E7 and A4 the extrusion 0,0,-1.
+;B1 oblique ellipse in a block, inserted with scale X 2.15 Y 0.8 and exploded;
+;B2 arc in a block, inserted with scale 1.35, rotation 17.5 (not exploded).
+;Z1 full ellipse drawn in a UCS turned 180 degrees about Y (extrusion 0,0,-1);
+;Z2 arc drawn at elevation 6.85.
+;PELLIPSE stays 0 (true ellipses). Changed drawing variables (CLAYER, CECOLOR,
+;CELTYPE, CELTSCALE, CELWEIGHT, CETRANSPARENCY, ELEVATION, UCS) go back to the
+;template values. CETRANSPARENCY is set from the command line.
+CMDECHO
+1
+;--- linetypes from acadiso.lin
+_-LINETYPE
+_L
+DASHED,CENTER
+acadiso.lin
+
+;--- layers, each with its own color; linetype, lineweight, transparency on some
+_-LAYER
+_N
+EL-ASSE,EL-CENTRO,EL-ROTAZIONE,EL-FORMA,EL-SPECCHIO,EL-ARCHI,EL-BLOCCO,EL-NORMALE,EL-QUOTA
+_C
+23
+EL-ASSE
+_C
+_T
+64,128,201
+EL-CENTRO
+_C
+61
+EL-ROTAZIONE
+_C
+87
+EL-FORMA
+_C
+109
+EL-SPECCHIO
+_C
+152
+EL-ARCHI
+_C
+174
+EL-BLOCCO
+_C
+196
+EL-NORMALE
+_C
+218
+EL-QUOTA
+_LT
+CENTER
+EL-ROTAZIONE
+_LW
+0.25
+EL-ARCHI
+_LW
+0.53
+EL-QUOTA
+_TR
+18
+EL-ARCHI
+
+;=== E1: full, axis endpoints and distance to the other axis, all by layer
+(setvar "CLAYER" "EL-ASSE")
+_ELLIPSE
+_non
+12.4,17.3
+_non
+53.9,17.3
+11.65
+;=== E2: full, the axis given (16.2 long) is the minor one, ACI 211 on the entity
+(setvar "CECOLOR" "211")
+_ELLIPSE
+_non
+78.6,9.4
+_non
+78.6,25.6
+19.35
+(setvar "CECOLOR" "BYLAYER")
+;=== E3: full from Center, oblique axis, true color on the entity
+(setvar "CLAYER" "EL-CENTRO")
+(setvar "CECOLOR" "RGB:201,77,38")
+_ELLIPSE
+_C
+_non
+131.7,18.2
+_non
+152.3,27.9
+8.45
+(setvar "CECOLOR" "BYLAYER")
+;=== E4: full, Rotation 57.5 degrees about the major axis (ratio cos 57.5),
+;layer linetype CENTER, entity linetype scale 0.65
+(setvar "CLAYER" "EL-ROTAZIONE")
+(setvar "CELTSCALE" 0.65)
+_ELLIPSE
+_non
+171.2,14.8
+_non
+214.7,21.3
+_R
+57.5
+(setvar "CELTSCALE" 1.0)
+;=== E5: full, almost a circle (ratio 0.97), entity lineweight 0.30
+(setvar "CLAYER" "EL-FORMA")
+(setvar "CELWEIGHT" 30)
+_ELLIPSE
+_C
+_non
+26.9,57.6
+_non
+41.3,57.6
+13.968
+(setvar "CELWEIGHT" -1)
+;=== E6: full, very flat (ratio 0.06), entity linetype DASHED scale 0.4
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 0.4)
+_ELLIPSE
+_non
+58.3,49.1
+_non
+109.7,66.2
+1.6243
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+;=== E7: full oblique from Center, mirrored about the line x = 157.25 (original erased)
+(setvar "CLAYER" "EL-SPECCHIO")
+_ELLIPSE
+_C
+_non
+134.1,58.3
+_non
+146.8,65.9
+5.85
+_MIRROR
+_L
+
+_non
+157.25,40.0
+_non
+157.25,80.0
+_Y
+;=== A1: arc, start angle 28, end angle 213, entity transparency 41
+(setvar "CLAYER" "EL-ARCHI")
+CETRANSPARENCY
+41
+_ELLIPSE
+_A
+_non
+11.8,96.2
+_non
+48.3,103.7
+10.15
+28
+213
+CETRANSPARENCY
+ByLayer
+;=== A2: arc from Center, start angle -36.5, Included angle 137
+_ELLIPSE
+_A
+_C
+_non
+76.4,99.8
+_non
+95.1,99.8
+7.35
+-36.5
+_I
+137
+;=== A3: arc, start Parameter 41.5, end Parameter 296.25, ACI 33 on the entity
+(setvar "CECOLOR" "33")
+_ELLIPSE
+_A
+_non
+112.6,91.3
+_non
+112.6,117.9
+6.95
+_P
+41.5
+296.25
+(setvar "CECOLOR" "BYLAYER")
+;=== A4: arc, start 64 end 251, oblique, mirrored about the line y = 86.5 (original erased)
+(setvar "CLAYER" "EL-SPECCHIO")
+_ELLIPSE
+_A
+_non
+141.9,94.7
+_non
+171.3,108.2
+5.4
+64
+251
+_MIRROR
+_L
+
+_non
+130.0,86.5
+_non
+190.0,86.5
+_Y
+;=== A5: arc whose end angle passes the angle 0: start 302.5, end 47.75
+(setvar "CLAYER" "EL-ARCHI")
+_ELLIPSE
+_A
+_C
+_non
+203.4,98.6
+_non
+218.7,104.1
+9.25
+302.5
+47.75
+;=== B1: oblique ellipse in block EL-OBLIQUA, inserted with X 2.15 Y 0.8, exploded
+(setvar "CLAYER" "EL-BLOCCO")
+_ELLIPSE
+_C
+_non
+17.6,138.4
+_non
+29.3,144.9
+4.15
+_-BLOCK
+EL-OBLIQUA
+_non
+14.2,131.7
+_L
+
+_-INSERT
+EL-OBLIQUA
+_non
+9.8,131.3
+2.15
+0.8
+0
+_EXPLODE
+_L
+;=== B2: oblique arc in block EL-ARCO, inserted with scale 1.35 and rotation 17.5
+_ELLIPSE
+_A
+_C
+_non
+83.2,139.6
+_non
+94.8,145.3
+4.7
+22.5
+261
+_-BLOCK
+EL-ARCO
+_non
+79.1,133.4
+_L
+
+_-INSERT
+EL-ARCO
+_non
+76.3,129.2
+1.35
+1.35
+17.5
+;=== Z1: full, drawn in a UCS turned 180 degrees about Y (world X = -UCS X):
+;extrusion 0,0,-1, ACI 141 on the entity
+(setvar "CLAYER" "EL-NORMALE")
+(setvar "CECOLOR" "141")
+_UCS
+_Y
+180
+_ELLIPSE
+_C
+_non
+-136.8,139.3
+_non
+-151.4,146.1
+6.65
+_UCS
+_W
+(setvar "CECOLOR" "BYLAYER")
+;=== Z2: arc at elevation 6.85, start 17.25, end 199.5
+(setvar "CLAYER" "EL-QUOTA")
+(setvar "ELEVATION" 6.85)
+_ELLIPSE
+_A
+_non
+176.3,131.6
+_non
+211.8,142.4
+8.15
+17.25
+199.5
+(setvar "ELEVATION" 0.0)
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -1)
+CETRANSPARENCY
+ByLayer
+(setvar "ELEVATION" 0.0)
+_ZOOM
+_E
