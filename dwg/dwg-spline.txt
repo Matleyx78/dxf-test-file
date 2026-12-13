@@ -1,0 +1,55 @@
+Test file set: dwg-spline
+Built (UTC): 2026-12-13 15:11:04
+Base drawing: dwg-spline-gui.dwg (not published)
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+AUDIT: 0 errors
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 167
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x21, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, SORTENTSTABLE x1, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+Handles DXF 2010 vs 2018: 165 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 165 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-spline-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    ELLIPSE          1 ->     1
+    SPLINE          17 ->    17
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  db804db008372b6fe168ee14e8ce14e6b22d3746679c6a4a3028e743727f2802  dwg-spline.scr
+  773c4ccff6de657f4b3c0ee45f82ed7722e22f0e2af5f42c9b7c10f8f4b490cf  dwg-spline-2010.dxf
+  3ada78f153620d9d99c631a8e0299095e11b3cc10a0affbb406d2f49b8bb0aad  dwg-spline-2010.dwg
+  7e677ec18ba440a9acee2cde9ba1b719376e2a1d82cc5140add09e8f5eea3d79  dwg-spline-2013.dxf
+  3d7763521f8a0ac62d2a8cb84732b1fff7704e85dfc5c56483494c3ca4415d6d  dwg-spline-2013.dwg
+  4701edf9b17c92fb56e43590c998700d38f9343d12a612c67c7c6d6134fec04b  dwg-spline-2018.dxf
+  d84d48e78ee09dd0c5a0edb4f91c3e3ebc013692986c6caa718f1dc674fa7fac  dwg-spline-2018.dwg
+
+RESULT: PASS

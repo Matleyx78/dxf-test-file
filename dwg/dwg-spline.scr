@@ -1,0 +1,405 @@
+;Tecnigrafo test files for issue #1075 (DWG) - dwg-spline
+;SPLINE entities, the cases fixed by 0.8.2 (autocad-spline-*, #921), each on
+;its own layer and with its own values (bit comparison between DWG and DXF).
+;H1-H5 are made BY HAND in AutoCAD 2021 (full, GUI started in English with
+;/language en-US) from acadiso-Tecnigrafo.dwt: Knots, Method CV with Degree 1
+;and Close exist only in the new SPLINE, not in the old command line SPLINE
+;that scripts get. Dynamic input off (DYNMODE 0), object snaps off (F3),
+;options typed in the command line, all on layer 0.
+;[by hand] H1: SPLINE, Method Fit, Knots Square root
+;[by hand]   12.7,172.4  27.3,191.8  43.6,176.9  59.2,195.3  76.8,174.1  Enter
+;[by hand] H2: SPLINE, Method Fit, Knots Uniform
+;[by hand]   101.6,173.2  116.4,192.7  132.9,177.5  148.3,196.4  165.7,175.6  Enter
+;[by hand] H3: SPLINE, Method CV, Degree 1
+;[by hand]   191.3,171.8  204.6,193.1  219.7,175.4  233.2,194.6  Enter
+;[by hand] H4: SPLINE, Method CV, Degree 3
+;[by hand]   14.2,211.6  38.9,208.3  46.1,229.7  27.4,238.2  9.6,226.9  Close
+;[by hand]   (a first try ended with Enter, open, and was erased; in the second
+;[by hand]   Degree 3, equal to the current one, was refused with "Requires an
+;[by hand]   integer between -32768 and 32767, or option keyword.": Enter took <3>)
+;[by hand] H5: SPLINE, Method Fit, Knots Chord
+;[by hand]   103.4,212.8  126.7,209.9  133.8,231.6  112.2,238.7  98.1,227.3  Close
+;[by hand] SPLMETHOD 0, SPLKNOTS 0, SPLDEGREE 3, DYNMODE put back; saved as
+;[by hand] DWG 2018 (the base drawing, not published).
+;This recipe then runs on that DWG (base file instead of the template):
+;it puts H1-H5 on their layers (CHPROP, which does not rebuild the spline;
+;each one found as the spline whose control points have their mean nearest
+;to the mean of its points) and adds the splines that a script can make:
+;P1 fit points, default tangents; P2 start and end tangent; P3 fit tolerance
+;0.65; P4 closed with Close and a tangent (old SPLINE, knots Chord);
+;V2 degree 2 and V3 degree 3 from control vertices (PLINE, PEDIT Spline,
+;SPLINE Object); V5 degree 5 and V10 degree 10 (SPLINEDIT Refine Elevate
+;order 6 and 11); VP closed and periodic from a closed polyline;
+;R1 rational open (SPLINEDIT Refine Weight: vertex 2 2.35, vertex 4 0.55);
+;R2 rational closed and periodic (vertex 1 1.65, vertex 3 2.85);
+;O1 OFFSET 2.35 of an ellipse (kept): a spline with many control points.
+;Changed drawing variables (CLAYER, CECOLOR, CELTYPE, CELTSCALE, CELWEIGHT,
+;CETRANSPARENCY, SPLINETYPE) go back to the template values.
+CMDECHO
+1
+;--- linetype from acadiso.lin
+_-LINETYPE
+_L
+DASHED
+acadiso.lin
+
+;--- layers, each with its own color
+_-LAYER
+_N
+SP-RADICE,SP-UNIFORME,SP-GRADO-1,SP-CV-CHIUSA,SP-FIT-CHIUSA,SP-PASSAGGI,SP-TANGENTI,SP-TOLLERANZA,SP-CHIUSE,SP-VERTICI,SP-GRADO-ALTO,SP-PERIODICA,SP-RAZIONALI,SP-OFFSET
+_C
+212
+SP-RADICE
+_C
+234
+SP-UNIFORME
+_C
+16
+SP-GRADO-1
+_C
+38
+SP-CV-CHIUSA
+_C
+60
+SP-FIT-CHIUSA
+_C
+14
+SP-PASSAGGI
+_C
+36
+SP-TANGENTI
+_C
+58
+SP-TOLLERANZA
+_C
+80
+SP-CHIUSE
+_C
+102
+SP-VERTICI
+_C
+124
+SP-GRADO-ALTO
+_C
+146
+SP-PERIODICA
+_C
+168
+SP-RAZIONALI
+_C
+190
+SP-OFFSET
+
+;=== H1-H5 (drawn by hand on layer 0): each to its own layer
+(defun tgc (d / n x y) (setq n 0 x 0.0 y 0.0) (foreach g d (if (= (car g) 10) (setq n (1+ n) x (+ x (cadr g)) y (+ y (caddr g))))) (list (/ x n) (/ y n)))
+(defun tgput (pt lay / s i e b bd dd) (setq s (ssget "_X" (list (cons 0 "SPLINE") (cons 8 "0"))) i 0 b nil bd 1e99) (if s (while (< i (sslength s)) (setq e (ssname s i) dd (distance (tgc (entget e)) pt)) (if (< dd bd) (setq b e bd dd)) (setq i (1+ i)))) (if (and b (< bd 20.0)) (progn (command "_CHPROP" b "" "_LA" lay "") (princ (strcat "\nTG " lay " found"))) (princ (strcat "\nTG " lay " NOT FOUND"))) (princ))
+(tgput (list 43.92 182.1) "SP-RADICE")
+(tgput (list 132.98 183.08) "SP-UNIFORME")
+(tgput (list 212.2 183.725) "SP-GRADO-1")
+(tgput (list 27.24 222.94) "SP-CV-CHIUSA")
+(tgput (list 114.84 224.06) "SP-FIT-CHIUSA")
+;=== P1: fit points, default tangents, all by layer
+(setvar "CLAYER" "SP-PASSAGGI")
+_SPLINE
+_non
+11.7,12.3
+_non
+25.4,30.8
+_non
+41.9,17.6
+_non
+58.3,35.2
+_non
+74.1,13.8
+
+
+
+;=== P2: start and end tangent (given as points), true color on the entity
+(setvar "CLAYER" "SP-TANGENTI")
+(setvar "CECOLOR" "RGB:92,171,48")
+_SPLINE
+_non
+101.2,13.4
+_non
+116.8,32.1
+_non
+133.5,18.7
+_non
+150.2,36.4
+
+_non
+108.3,35.6
+_non
+162.7,22.9
+(setvar "CECOLOR" "BYLAYER")
+;=== P3: fit tolerance 0.65 set after the second point, entity linetype DASHED scale 0.55
+(setvar "CLAYER" "SP-TOLLERANZA")
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 0.55)
+_SPLINE
+_non
+191.4,11.9
+_non
+205.7,29.6
+_F
+0.65
+_non
+221.3,15.2
+_non
+236.8,33.7
+_non
+251.2,12.6
+
+
+
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+;=== P4: closed with Close, tangent given, entity lineweight 0.40
+(setvar "CLAYER" "SP-CHIUSE")
+(setvar "CELWEIGHT" 40)
+_SPLINE
+_non
+12.4,51.3
+_non
+31.6,72.9
+_non
+52.8,66.1
+_non
+61.7,46.8
+_C
+_non
+39.2,41.6
+(setvar "CELWEIGHT" -1)
+;=== V2: degree 2 from control vertices (SPLINETYPE 5)
+(setvar "CLAYER" "SP-VERTICI")
+(setvar "SPLINETYPE" 5)
+_PLINE
+_non
+101.8,52.6
+_non
+114.3,71.2
+_non
+128.7,55.9
+_non
+143.4,74.3
+_non
+157.6,51.4
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;=== V3: degree 3 from control vertices (SPLINETYPE 6), ACI 222 on the entity
+(setvar "SPLINETYPE" 6)
+(setvar "CECOLOR" "222")
+_PLINE
+_non
+191.7,53.1
+_non
+204.2,71.9
+_non
+218.8,56.7
+_non
+233.5,75.2
+_non
+247.9,52.3
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+(setvar "CECOLOR" "BYLAYER")
+;=== V5: degree 3, then Elevate order 6 (degree 5)
+(setvar "CLAYER" "SP-GRADO-ALTO")
+_PLINE
+_non
+12.9,92.6
+_non
+26.5,111.2
+_non
+41.1,95.9
+_non
+55.6,114.4
+_non
+70.1,91.7
+_non
+82.8,109.1
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_E
+6
+_X
+_X
+;=== V10: degree 3, then Elevate order 11 (degree 10), entity transparency 33
+CETRANSPARENCY
+33
+_PLINE
+_non
+101.9,93.4
+_non
+116.2,112.6
+_non
+130.4,96.1
+_non
+145.1,115.2
+_non
+159.7,91.7
+_non
+172.9,110.3
+_non
+185.6,98.9
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_E
+11
+_X
+_X
+CETRANSPARENCY
+ByLayer
+;=== VP: from a closed polyline, degree 3 (closed and periodic)
+(setvar "CLAYER" "SP-PERIODICA")
+_PLINE
+_non
+201.2,92.6
+_non
+224.8,94.1
+_non
+231.7,113.5
+_non
+212.3,121.8
+_non
+197.6,109.4
+_C
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;=== R1: open cubic, weights: vertex 2 2.35, vertex 4 0.55
+(setvar "CLAYER" "SP-RAZIONALI")
+_PLINE
+_non
+11.9,133.4
+_non
+25.6,152.1
+_non
+40.2,136.9
+_non
+54.5,155.3
+_non
+69.1,132.4
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_W
+_N
+2.35
+_N
+_N
+0.55
+_X
+_X
+_X
+;=== R2: closed cubic, weights: vertex 1 1.65, vertex 3 2.85, ACI 41 on the entity
+(setvar "CECOLOR" "41")
+_PLINE
+_non
+101.4,133.1
+_non
+125.1,134.7
+_non
+131.9,154.2
+_non
+112.6,162.3
+_non
+97.9,149.9
+_C
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_SPLINEDIT
+_L
+_R
+_W
+1.65
+_N
+_N
+2.85
+_X
+_X
+_X
+(setvar "CECOLOR" "BYLAYER")
+;=== O1: OFFSET 2.35 of an ellipse (outside), the ellipse is kept
+(setvar "CLAYER" "SP-OFFSET")
+_ELLIPSE
+_C
+_non
+214.6,145.2
+_non
+229.9,151.4
+7.85
+_ZOOM
+_E
+_OFFSET
+2.35
+_non
+229.9,151.4
+_non
+241.3,156.2
+
+;--- back to the template values
+(setvar "CLAYER" "0")
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -1)
+CETRANSPARENCY
+ByLayer
+(setvar "SPLINETYPE" 6)
+_ZOOM
+_E
