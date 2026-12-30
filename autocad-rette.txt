@@ -1,0 +1,1429 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-sv (list (getvar "TRIMEXTENDMODE") (getvar "FILLETRAD") (getvar "CHAMFERA") (getvar "CHAMFERB")))
+(1 0.0 0.0 0.0)
+Command: (princ tg-sv)
+(1 0.0 0.0 0.0)(1 0.0 0.0 0.0)
+Command: (setvar "TRIMEXTENDMODE" 0)
+0
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+40.3,8.6
+Specify through point: _non
+58.9,47.2
+Specify through point: _non
+27.4,51.3
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _H
+Specify through point: _non
+180.6,-25.4
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _V
+Specify through point: _non
+344.7,21.3
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _A
+Enter angle of xline (0) or [Reference]:  67.4
+Specify through point: _non
+488.2,14.9
+Specify through point:
+Command: _LINE
+Specify first point: _non
+612.4,9.3
+Specify next point or [Undo]: _non
+636.7,20.6
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+575,-35
+Specify opposite corner: _non
+735,95
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _A
+Enter angle of xline (0) or [Reference]:  _R
+Select a line object: _non
+624.55,14.95
+Enter angle of xline <0>: 41.3
+Specify through point: _non
+662.8,17.4
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _B
+Specify angle vertex point: _non
+791.6,11.3
+Specify angle start point: _non
+808.9205,21.3
+Specify angle end point: _non
+788.127,30.9962
+Specify angle end point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _B
+Specify angle vertex point: _non
+947.3,24.6
+Specify angle start point: _non
+928.5061,31.4404
+Specify angle end point: _non
+966.0939,17.7596
+Specify angle end point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _B
+Specify angle vertex point: _non
+1083.8,12.7
+Specify angle start point: _non
+1091.3,25.6904
+Specify angle end point: _non
+1098.8,38.6808
+Specify angle end point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+1231.4,9.8
+Specify through point: _non
+1246.5782,46.8084
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+1175,-35
+Specify opposite corner: _non
+1335,95
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _O
+Specify offset distance or [Through] <Through>: 8.3
+Select a line object: _non
+1231.4,9.8
+Specify side to offset: _non
+1270,25
+Select a line object:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+1378.6,10.4
+Specify through point: _non
+1394.1006,47.2745
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+1325,-35
+Specify opposite corner: _non
+1485,95
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _O
+Specify offset distance or [Through] <8.3000>: _T
+Select a line object: _non
+1378.6,10.4
+Specify through point: _non
+1411.3,22.8
+Select a line object:
+Command: _RAY
+Specify start point: _non
+1524.7,12.3
+Specify through point: _non
+1541.8,47.6
+Specify through point: _non
+1512.9,49.2
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+1686.2,18.4
+Specify through point: _non
+1686.2,18.4
+*Invalid*
+Specify through point: '_RESUME
+Resuming XLINE command.
+Specify through point: _non
+1702.7,51.9
+Specify through point:
+Command: _RAY
+Specify start point: _non
+1721.4,16.8
+Specify through point: _non
+1721.4,16.8
+*Invalid*
+Specify through point: '_RESUME
+Resuming RAY command.
+Specify through point: _non
+1734.6,50.3
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+1831.6,10.2
+Specify through point: _non
+1848.3147,46.5403
+Specify through point:
+Command: _RAY
+Specify start point: _non
+1872.4,11.8
+Specify through point: _non
+1889.2414,48.0818
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+1775,-35
+Specify opposite corner: _non
+1935,95
+Command: _LINE
+Specify first point: _mid
+of 1840.431,29.4
+Specify next point or [Undo]: _non
+1808.4,33.7
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _end
+of 1846.1344,41.8
+No Endpoint found for specified point.
+Invalid point.
+Specify first point: '_RESUME
+Resuming LINE command.
+Specify first point: _non
+1809.6,44.2
+Specify next point or [Undo]: _non
+1814.3,52.9
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _mid
+of 1881.1267,30.6
+No Midpoint found for specified point.
+Invalid point.
+Specify first point: '_RESUME
+Resuming LINE command.
+Specify first point: _non
+1904.7,28.3
+Specify next point or [Undo]: _non
+1911.2,36.4
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _end
+of 1873.9782,15.2
+Specify next point or [Undo]: _non
+1896.8,6.3
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2041.4,8.7
+Specify through point: _non
+2057.35,45.3824
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2039.4833,31.2
+Specify next point or [Undo]: _non
+2064.0833,31.2
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+1986.4,8.7
+Specify through point: _non
+2002.35,45.3824
+Specify through point:
+Command: _LINE
+Specify first point: _non
+1984.4833,31.2
+Specify next point or [Undo]: _non
+2009.0833,31.2
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+1925,-35
+Specify opposite corner: _non
+2085,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2009.0833,31.2
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2003.3142,47.6
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2189.9,7.4
+Specify through point: _non
+2204.56,44.6167
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2182.4936,18.3
+Specify next point or [Undo]: _non
+2207.0936,18.3
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2192.4596,43.6
+Specify next point or [Undo]: _non
+2217.0596,43.6
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2134.9,7.4
+Specify through point: _non
+2149.56,44.6167
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2127.4936,18.3
+Specify next point or [Undo]: _non
+2152.0936,18.3
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2137.4596,43.6
+Specify next point or [Undo]: _non
+2162.0596,43.6
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2075,-35
+Specify opposite corner: _non
+2235,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2152.0936,18.3
+1 found
+Select objects: _non
+2162.0596,43.6
+1 found, 2 total
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2144.1175,30.8
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2340.7,8.1
+Specify through point: _non
+2353.3922,46.0329
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2332.279,17.9
+Specify next point or [Undo]: _non
+2356.879,17.9
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2340.6105,42.8
+Specify next point or [Undo]: _non
+2365.2105,42.8
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2285.7,8.1
+Specify through point: _non
+2298.3922,46.0329
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2277.279,17.9
+Specify next point or [Undo]: _non
+2301.879,17.9
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2285.6105,42.8
+Specify next point or [Undo]: _non
+2310.2105,42.8
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2225,-35
+Specify opposite corner: _non
+2385,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2301.879,17.9
+1 found
+Select objects: _non
+2310.2105,42.8
+1 found, 2 total
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2300.5226,52.4
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2491.8,7.9
+Specify through point: _non
+2509.0204,44.0034
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2485.5852,19.4
+Specify next point or [Undo]: _non
+2510.1852,19.4
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2496.2218,41.7
+Specify next point or [Undo]: _non
+2520.8218,41.7
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+2436.8,7.9
+Specify through point: _non
+2454.0204,44.0034
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2430.5852,19.4
+Specify next point or [Undo]: _non
+2455.1852,19.4
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+2441.2218,41.7
+Specify next point or [Undo]: _non
+2465.8218,41.7
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2375,-35
+Specify opposite corner: _non
+2535,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2447.4366,30.2
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _RAY
+Specify start point: _non
+2638.8,6.9
+Specify through point: _non
+2654.1073,43.8552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2638.0767,33.4
+Specify next point or [Undo]: _non
+2662.6767,33.4
+Specify next point or [Undo]:
+Command: _RAY
+Specify start point: _non
+2583.8,6.9
+Specify through point: _non
+2599.1073,43.8552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2583.0767,33.4
+Specify next point or [Undo]: _non
+2607.6767,33.4
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2525,-35
+Specify opposite corner: _non
+2685,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2607.6767,33.4
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2601.3627,49.3
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _RAY
+Specify start point: _non
+2789.6,7.2
+Specify through point: _non
+2802.9523,44.9057
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2786.8946,32.6
+Specify next point or [Undo]: _non
+2811.4946,32.6
+Specify next point or [Undo]:
+Command: _RAY
+Specify start point: _non
+2734.6,7.2
+Specify through point: _non
+2747.9523,44.9057
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2731.8946,32.6
+Specify next point or [Undo]: _non
+2756.4946,32.6
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2675,-35
+Specify opposite corner: _non
+2835,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2756.4946,32.6
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2738.6724,18.7
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _RAY
+Specify start point: _non
+2940.2,9.6
+Specify through point: _non
+2956.7877,45.9985
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2928.5,9.6
+Specify next point or [Undo]: _non
+2953.1,9.6
+Specify next point or [Undo]:
+Command: _RAY
+Specify start point: _non
+2885.2,9.6
+Specify through point: _non
+2901.7877,45.9985
+Specify through point:
+Command: _LINE
+Specify first point: _non
+2873.5,9.6
+Specify next point or [Undo]: _non
+2898.1,9.6
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2825,-35
+Specify opposite corner: _non
+2985,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+2898.1,9.6
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+2895.1804,31.5
+No intersections in the interior of the curve.
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _V
+Specify through point: _non
+3061.7,20
+Specify through point:
+Command: _LINE
+Specify first point: _non
+3038.4,5.6
+Specify next point or [Undo]: _non
+3084.9,8.3
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+3039.2,13.4
+Specify second point of arc or [Center/End]: _non
+3062.5,19.8
+Specify end point of arc: _non
+3085.3,12.7
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+3061.2,28.6
+Specify endpoint of axis: _non
+3084.6,28.6
+Specify distance to other axis or [Rotation]: 3.4
+Command: _SPLINE
+Specify first point or [Object]: _non
+3038.7,39.6
+Specify next point: _non
+3052.3,43.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+3069.8,37.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+3085.6,42.4
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _PLINE
+Specify start point: _non
+3039.4,50.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+3058.2,54.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+3072.6,49.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+3086.1,53.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+2975,-35
+Specify opposite corner: _non
+3135,95
+Command: _TRIM
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select cutting edges ...
+Select objects or [mOde] <select all>: _non
+3061.7,58.9
+1 found
+Select objects:
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase]: _non
+3084.9,8.3
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: _non
+3085.3,12.7
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: _non
+3084.6,28.6
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: _non
+3085.6,42.4
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]: _non
+3086.1,53.8
+Select object to trim or shift-select to extend or
+ [cuTting edges/Fence/Crossing/mOde/Project/Edge/eRase/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _V
+Specify through point: _non
+3222.4,20
+Specify through point:
+Command: _LINE
+Specify first point: _non
+3171.6,38.3
+Specify next point or [Undo]: _non
+3199.8,46.7
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+3171.6,14.3
+Specify next point or [Undo]: _non
+3199.8,22.7
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3125,-35
+Specify opposite corner: _non
+3285,95
+Command: _EXTEND
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ...
+Select objects or [mOde] <select all>: _non
+3222.4,54.6
+1 found
+Select objects:
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: _non
+3199.8,22.7
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]:
+Command: _LINE
+Specify first point: _non
+3318.3,52.6
+Specify next point or [Undo]: _non
+3379.4,54.1
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3333.6,8.2
+Specify through point: _non
+3347.6083,45.6669
+Specify through point:
+Command: _RAY
+Specify start point: _non
+3361.4,9.3
+Specify through point: _non
+3373.4282,47.4487
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3275,-35
+Specify opposite corner: _non
+3435,95
+Command: _EXTEND
+Current settings: Projection=UCS, Edge=None, Mode=Standard
+Select boundary edges ...
+Select objects or [mOde] <select all>: _non
+3318.3,52.6
+1 found
+Select objects:
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge]: _non
+3342.2741,31.4
+Cannot EXTEND this object.
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]: _non
+3367.5168,28.7
+Object does not intersect an edge.
+Select object to extend or shift-select to trim or
+ [Boundary edges/Fence/Crossing/mOde/Project/Edge/Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3539.2,7.8
+Specify through point: _non
+3554.8292,44.6202
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3484.2,7.8
+Specify through point: _non
+3499.8292,44.6202
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3425,-35
+Specify opposite corner: _non
+3585,95
+Regenerating model.
+Command: _BREAK
+Select object: _non
+3490.0578,21.6
+Specify second break point or [First point]: _non
+3497.4012,38.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3690.1,8.3
+Specify through point: _non
+3703.7808,45.8877
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3635.1,8.3
+Specify through point: _non
+3648.7808,45.8877
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3575,-35
+Specify opposite corner: _non
+3735,95
+Command: _BREAK
+Select object: _non
+3640.9235,24.3
+Specify second break point or [First point]: _F
+Specify first break point: _non
+3643.2165,30.6
+Specify second break point: _non
+3643.2165,30.6
+Command: _RAY
+Specify start point: _non
+3838.7,8.9
+Specify through point: _non
+3854.9695,45.4418
+Specify through point:
+Command: _RAY
+Specify start point: _non
+3783.7,8.9
+Specify through point: _non
+3799.9695,45.4418
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3725,-35
+Specify opposite corner: _non
+3885,95
+Command: _BREAK
+Select object: _non
+3789.7106,22.4
+Specify second break point or [First point]: _non
+3796.2554,37.1
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+3930.8,8.6
+Specify through point: _non
+3945.7843,45.6874
+Specify through point:
+Command: _RAY
+Specify start point: _non
+3962.3,10.7
+Specify through point: _non
+3977.2843,47.7874
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+3875,-35
+Specify opposite corner: _non
+4035,95
+Command: _OFFSET
+Current settings: Erase source=No  Layer=Source  OFFSETGAPTYPE=0
+Specify offset distance or [Through/Erase/Layer] <Through>: 6.4
+Select object to offset or [Exit/Undo] <Exit>: _non
+3938.7593,28.3
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+3953.7593,28.3
+Select object to offset or [Exit/Undo] <Exit>: _non
+3971.5522,33.6
+Specify point on side to offset or [Exit/Multiple/Undo] <Exit>: _non
+3986.5522,33.6
+Select object to offset or [Exit/Undo] <Exit>:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4155.6,31.4
+Specify through point: _non
+4172.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4155.6,31.4
+Specify through point: _non
+4139.0123,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4100.6,31.4
+Specify through point: _non
+4117.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4100.6,31.4
+Specify through point: _non
+4084.0123,67.7985
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4025,-35
+Specify opposite corner: _non
+4185,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <0.0000>: 0
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4108.0739,47.8
+Select second object or shift-select to apply corner or [Radius]: _non
+4093.5362,46.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4305.6,31.4
+Specify through point: _non
+4322.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4305.6,31.4
+Specify through point: _non
+4289.0123,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4250.6,31.4
+Specify through point: _non
+4267.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4250.6,31.4
+Specify through point: _non
+4234.0123,67.7985
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4175,-35
+Specify opposite corner: _non
+4335,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <0.0000>: 4.7
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 4.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4258.0739,47.8
+Select second object or shift-select to apply corner or [Radius]: _non
+4243.5362,46.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4455.6,31.4
+Specify through point: _non
+4470.9073,68.3552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+4423.7,41.3
+Specify next point or [Undo]: _non
+4444.6,36.2
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4400.6,31.4
+Specify through point: _non
+4415.9073,68.3552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+4368.7,41.3
+Specify next point or [Undo]: _non
+4389.6,36.2
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4325,-35
+Specify opposite corner: _non
+4485,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 4.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <4.7000>: 0
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4408.8428,51.3
+Select second object or shift-select to apply corner or [Radius]: _non
+4368.7,41.3
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4605.6,31.4
+Specify through point: _non
+4620.9073,68.3552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+4573.7,41.3
+Specify next point or [Undo]: _non
+4594.6,36.2
+Specify next point or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4550.6,31.4
+Specify through point: _non
+4565.9073,68.3552
+Specify through point:
+Command: _LINE
+Specify first point: _non
+4518.7,41.3
+Specify next point or [Undo]: _non
+4539.6,36.2
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4475,-35
+Specify opposite corner: _non
+4635,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <0.0000>: 4.7
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 4.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4558.8428,51.3
+Select second object or shift-select to apply corner or [Radius]: _non
+4518.7,41.3
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4755.6,31.4
+Specify through point: _non
+4770.9073,68.3552
+Specify through point:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+4721.4,22.8
+Specify second point of arc or [Center/End]: _non
+4732.9,34.6
+Specify end point of arc: _non
+4746.3,37.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4700.6,31.4
+Specify through point: _non
+4715.9073,68.3552
+Specify through point:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+4666.4,22.8
+Specify second point of arc or [Center/End]: _non
+4677.9,34.6
+Specify end point of arc: _non
+4691.3,37.9
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4625,-35
+Specify opposite corner: _non
+4785,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 4.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <4.7000>: 0
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4708.8428,51.3
+Select second object or shift-select to apply corner or [Radius]: _non
+4666.4,22.8
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4905.6,31.4
+Specify through point: _non
+4920.9073,68.3552
+Specify through point:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+4871.4,22.8
+Specify second point of arc or [Center/End]: _non
+4882.9,34.6
+Specify end point of arc: _non
+4896.3,37.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+4850.6,31.4
+Specify through point: _non
+4865.9073,68.3552
+Specify through point:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+4816.4,22.8
+Specify second point of arc or [Center/End]: _non
+4827.9,34.6
+Specify end point of arc: _non
+4841.3,37.9
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4775,-35
+Specify opposite corner: _non
+4935,95
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 0.0000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _R
+Specify fillet radius <0.0000>: 4.7
+Command: _FILLET
+Current settings: Mode = TRIM, Radius = 4.7000
+Select first object or [uNdo/Polyline/Radius/Trim/mUltiple]: _non
+4858.8428,51.3
+Select second object or shift-select to apply corner or [Radius]: _non
+4816.4,22.8
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5055.6,31.4
+Specify through point: _non
+5072.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5055.6,31.4
+Specify through point: _non
+5039.0123,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5000.6,31.4
+Specify through point: _non
+5017.1877,67.7985
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5000.6,31.4
+Specify through point: _non
+4984.0123,67.7985
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+4925,-35
+Specify opposite corner: _non
+5085,95
+Command: _CHAMFER
+(TRIM mode) Current chamfer Dist1 = 0.0000, Dist2 = 0.0000
+Select first line or [uNdo/Polyline/Distance/Angle/Trim/Method/mUltiple]: _D
+Specify first chamfer distance <0.0000>: 3.6
+Specify second chamfer distance <3.6000>: 5.2
+Command: _CHAMFER
+(TRIM mode) Current chamfer Dist1 = 3.6000, Dist2 = 5.2000
+Select first line or [uNdo/Polyline/Distance/Angle/Trim/Method/mUltiple]: _non
+5008.0739,47.8
+Select second line or shift-select to apply corner or [Distance/Angle/Method]: _non
+4993.5362,46.9
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5131.7,8.4
+Specify through point: _non
+5147.9695,44.9418
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5075,-35
+Specify opposite corner: _non
+5235,95
+Command: _LINE
+Specify first point: _non
+5145.9028,40.3
+Specify next point or [Undo]: _non
+5151.3791,52.6
+Specify next point or [Undo]:
+Command: _JOIN
+Select source object: _non
+5136.1523,18.4
+Line, open polyline, arc, elliptical arc, or open spline expected.  Select a supported object: _L
+Select lines to join to source:
+Command: _RAY
+Specify start point: _non
+5171.3,9.7
+Specify through point: _non
+5187.5695,46.2418
+Specify through point:
+Command: _LINE
+Specify first point: _non
+5185.3247,41.2
+Specify next point or [Undo]: _non
+5190.7565,53.4
+Specify next point or [Undo]:
+Command: _JOIN
+Select source object: _non
+5175.7078,19.6
+Line, open polyline, arc, elliptical arc, or open spline expected.  Select a supported object: _L
+Select lines to join to source:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5282.9,8.8
+Specify through point: _non
+5298.5292,45.6202
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5316.4,10.3
+Specify through point: _non
+5332.0292,47.1202
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5225,-35
+Specify opposite corner: _non
+5385,95
+Command: _LENGTHEN
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+5290.7952,27.4
+This object has no length definition.
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _non
+5329.6861,41.6
+This object has no length definition.
+Select an object to measure or [DElta/Percent/Total/DYnamic] <Total>: _DE
+Enter delta length or [Angle] <0.0000>: 5.3
+Select an object to change or [Undo]: _non
+5290.7952,27.4
+Cannot LENGTHEN this object.
+Select an object to change or [Undo]: _non
+5329.6861,41.6
+Cannot LENGTHEN this object.
+Select an object to change or [Undo]:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5433.5,9.1
+Specify through point: _non
+5448.16,46.3167
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5464.8,10.6
+Specify through point: _non
+5479.46,47.8167
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5375,-35
+Specify opposite corner: _non
+5535,95
+Command: _EXPLODE
+Select object: _non
+5440.4722,26.8
+Cannot explode XLINE
+Command: _EXPLODE
+Select object: _non
+5474.4902,35.2
+Cannot explode RAY
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5638.4,9.2
+Specify through point: _non
+5654.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5657.8,11.6
+Specify through point: _non
+5670.4922,49.5329
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5583.4,9.2
+Specify through point: _non
+5599.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5602.8,11.6
+Specify through point: _non
+5615.4922,49.5329
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5525,-35
+Specify opposite corner: _non
+5685,95
+Command: _MOVE
+Select objects: _non
+5592.5745,30.3
+1 found
+Select objects: _non
+5610.5292,34.7
+1 found, 2 total
+Select objects:
+Specify base point or [Displacement] <Displacement>: _non
+9.4,3.8
+Specify second point or <use first point as displacement>:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5788.4,9.2
+Specify through point: _non
+5804.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5807.8,11.6
+Specify through point: _non
+5820.4922,49.5329
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5733.4,9.2
+Specify through point: _non
+5749.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5752.8,11.6
+Specify through point: _non
+5765.4922,49.5329
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5675,-35
+Specify opposite corner: _non
+5835,95
+Command: _ROTATE
+Current positive angle in UCS:  ANGDIR=counterclockwise  ANGBASE=0
+Select objects: _non
+5742.5745,30.3
+1 found
+Select objects: _non
+5760.5292,34.7
+1 found, 2 total
+Select objects:
+Specify base point: _non
+5741.6,22.7
+Specify rotation angle or [Copy/Reference] <0>: 17.5
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5938.4,9.2
+Specify through point: _non
+5954.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5957.8,11.6
+Specify through point: _non
+5970.4922,49.5329
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+5883.4,9.2
+Specify through point: _non
+5899.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+5902.8,11.6
+Specify through point: _non
+5915.4922,49.5329
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5825,-35
+Specify opposite corner: _non
+5985,95
+Command: _SCALE
+Select objects: _non
+5892.5745,30.3
+1 found
+Select objects: _non
+5910.5292,34.7
+1 found, 2 total
+Select objects:
+Specify base point: _non
+5888.9,18.3
+Specify scale factor or [Copy/Reference]: 1.37
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+6033.4,9.2
+Specify through point: _non
+6049.35,45.8824
+Specify through point:
+Command: _RAY
+Specify start point: _non
+6052.8,11.6
+Specify through point: _non
+6065.4922,49.5329
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+5975,-35
+Specify opposite corner: _non
+6135,95
+Command: _MIRROR
+Select objects: _non
+6042.5745,30.3
+1 found
+Select objects: _non
+6060.5292,34.7
+1 found, 2 total
+Select objects:
+Specify first point of mirror line: _non
+6070.3,4.2
+Specify second point of mirror line: _non
+6073.9,55.7
+Erase source objects? [Yes/No] <No>: _N
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+6162.6,7.3
+Specify through point: _non
+6172.9528,45.937
+Specify through point:
+Command: (setq tg-b1 (entlast))
+<Entity name: 1fe5f7752b0>
+Command: _LINE
+Specify first point: _non
+6162.6,7.3
+Specify next point or [Undo]: _non
+6169,9.4
+Specify next point or [Undo]:
+Command: (setq tg-b2 (entlast))
+<Entity name: 1fe5f7752c0>
+Command: _-BLOCK
+Enter block name or [?]: XL-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+6162.6,7.3
+Select objects: !tg-b1
+<Entity name: 1fe5f7752b0>
+1 found
+Select objects: !tg-b2
+<Entity name: 1fe5f7752c0>
+1 found, 2 total
+Select objects:
+Command: _-INSERT
+Enter block name or [?]: XL-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+6182.6,14.8
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _-INSERT
+Enter block name or [?] <XL-BLK>: XL-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+6232.6,14.8
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 2
+Enter Y scale factor <use X scale factor>: 1
+Specify rotation angle <0>: 0
+Command: _EXPLODE
+Select object: _L
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Regenerating model.
+CoreHeartBeat
+Command: _REGEN
+Regenerating model.
+Command: (princ (list (getvar "EXTMIN") (getvar "EXTMAX")))
+((612.4 5.6 0.0) (6245.4 54.7 0.0))((612.4 5.6 0.0) (6245.4 54.7 0.0))
+Command: (setvar "TRIMEXTENDMODE" (nth 0 tg-sv))
+1
+Command: (setvar "FILLETRAD" (nth 1 tg-sv))
+0.0
+Command: (setvar "CHAMFERA" (nth 2 tg-sv))
+0.0
+Command: (setvar "CHAMFERB" (nth 3 tg-sv))
+0.0
