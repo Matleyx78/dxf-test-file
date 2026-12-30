@@ -1,0 +1,1069 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-stretch
+;STRETCH with the displacement 23.7,11.3 (PT8), command line version of
+;AutoCAD 2021 (accoreconsole). Millimetres.
+;The sources are drawn in rows A..G (y 0 to 340), then everything is copied
+;by 0,347.5 and STRETCH works on the copies: each source stays 347.5 below
+;its stretched copy. Every STRETCH is one command with one crossing window
+;(option C, two points), unless stated; the window is the one named in the
+;comment of the source, moved by 0,347.5. Before each row, ZOOM Window on
+;the row.
+;Row A (y 0) lines; row B (y 50) arcs, elliptical arc, splines; row C (y 100)
+;polylines; row D (y 150) circles, ellipses, SOLID, texts, insert, point;
+;row E (y 200) dimensions; row F (y 255) hatches; row G (y 310) ways of
+;selecting: G1 two windows on one line, G2 a line added with a pick, G3 a
+;line removed, G4 a window given left to right, G5 the selection made
+;before the command.
+;XLINE and RAY are drawn after the copy, right of everything (x 510 to 780),
+;each twice: the source and its twin 90 to the right, which is stretched.
+;HPNAME, HPSCALE, HPANG, HPASSOC, PLINEWID and TEXTSIZE go back to the values
+;they had before the recipe.
+CMDECHO
+1
+(setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG") (getvar "HPASSOC")))
+;=== block STR-BLK: rectangle 18.6 x 10.4 and one attribute, base point at its corner
+_RECTANG
+_non
+0,-60
+_non
+18.6,-49.6
+(setq tg-b1 (entlast))
+_-ATTDEF
+
+REF
+Reference
+S-07
+_non
+1.6,-56.8
+2.4
+0
+(setq tg-b2 (entlast))
+_-BLOCK
+STR-BLK
+_non
+0,-60
+!tg-b1
+!tg-b2
+
+;=== row A, y 0: lines
+;A1 one end in the window
+_LINE
+_non
+8.4,6.3
+_non
+31.7,24.9
+
+;A2 both ends in the window
+_LINE
+_non
+58.6,7.1
+_non
+79.3,22.8
+
+;A3 crossed by the window, no end inside
+_LINE
+_non
+108.2,5.8
+_non
+139.6,29.3
+
+;A4 one end exactly on the right side of the window
+_LINE
+_non
+163.4,8.2
+_non
+188.9,21.7
+
+;A5 as long as the displacement: its start goes onto its end
+_LINE
+_non
+212.6,9.4
+_non
+236.3,20.7
+
+;=== row B, y 50: arcs, elliptical arc, splines
+;B1 arc, start in the window
+_ARC
+_non
+12.7,58.3
+_non
+27.4,71.6
+_non
+41.2,57.9
+;B2 arc, end in the window
+_ARC
+_non
+62.3,58.6
+_non
+76.8,72.1
+_non
+91.4,59.2
+;B3 arc, both ends in the window, its top outside
+_ARC
+_non
+112.8,59.1
+_non
+127.3,74.6
+_non
+141.9,58.7
+;B4 elliptical arc from 20 to 250 degrees, its start in the window
+_ELLIPSE
+_A
+_C
+_non
+181.3,64.2
+_non
+199.6,64.2
+8.7
+20
+250
+;B5 spline from fit points, its last point in the window
+_SPLINE
+_non
+224.6,57.4
+_non
+236.2,73.8
+_non
+249.7,60.3
+_non
+262.1,74.9
+
+
+
+;B6 spline by control vertices (PLINE, PEDIT Spline, SPLINE Object), its first vertex in the window
+_PLINE
+_non
+284.3,58.2
+_non
+293.9,75.1
+_non
+307.4,56.8
+_non
+319.6,74.3
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+;=== row C, y 100: polylines
+;C1 open, its last vertex in the window
+_PLINE
+_non
+9.6,106.4
+_non
+31.8,106.4
+_non
+31.8,127.3
+_non
+14.2,133.9
+
+;C2 open, two vertices in the window
+_PLINE
+_non
+58.3,107.2
+_non
+81.6,107.2
+_non
+81.6,129.8
+_non
+60.9,129.8
+
+;C3 closed, one vertex in the window
+_PLINE
+_non
+108.7,106.9
+_non
+134.2,106.9
+_non
+134.2,130.6
+_non
+108.7,130.6
+_C
+;C4 closed, two vertices in the window
+_PLINE
+_non
+158.4,107.6
+_non
+183.9,107.6
+_non
+183.9,131.2
+_non
+158.4,131.2
+_C
+;C5 open, with an arc and widths; the end of the arc in the window
+_PLINE
+_non
+208.6,108.3
+_W
+0.6
+1.7
+_non
+229.4,108.3
+_A
+_non
+229.4,128.9
+_L
+_W
+1.7
+0.5
+_non
+211.3,128.9
+
+(setvar "PLINEWID" 0.0)
+;C6 closed, with an arc; both ends of the arc in the window
+_PLINE
+_non
+258.2,107.4
+_non
+281.7,107.4
+_A
+_non
+281.7,130.3
+_L
+_non
+258.2,130.3
+_C
+;=== row D, y 150: circle, ellipse, SOLID, texts, insert, point
+;D1 circle, center in the window
+_CIRCLE
+_non
+18.6,168.4
+9.3
+;D2 circle, center out of the window
+_CIRCLE
+_non
+58.7,168.9
+9.6
+;D3 ellipse, center in the window
+_ELLIPSE
+_C
+_non
+104.3,168.2
+_non
+119.8,168.2
+6.4
+;D4 ellipse, center out of the window
+_ELLIPSE
+_C
+_non
+152.6,168.7
+_non
+167.9,168.7
+6.7
+;D5 SOLID, its second point in the window
+_SOLID
+_non
+188.4,159.3
+_non
+206.7,160.2
+_non
+189.6,177.8
+_non
+207.9,176.1
+
+;D6 text, its start point in the window
+_TEXT
+_non
+226.3,163.7
+3.4
+0
+Stretch
+;D7 text Fit, its second point in the window
+_TEXT
+_J
+_F
+_non
+252.4,163.2
+_non
+283.7,163.2
+3.1
+Fit text
+;D8 MTEXT, its insertion point (top left) in the window
+_-MTEXT
+_non
+302.6,178.4
+_H
+2.8
+_W
+31.4
+Stretch of a paragraph text
+
+;D9 insert of STR-BLK, its insertion point in the window
+_-INSERT
+STR-BLK
+_non
+346.8,161.3
+1
+
+0
+S-19
+;D10 point
+_POINT
+_non
+384.2,168.6
+;=== row E, y 200: dimensions (not associative, except the radius)
+;E1 linear, its second origin in the window
+_DIMLINEAR
+_non
+12.3,206.7
+_non
+41.8,206.7
+_non
+27.1,217.4
+;E2 linear, only its text in the window
+_DIMLINEAR
+_non
+62.7,206.2
+_non
+98.4,206.2
+_non
+80.6,218.9
+;E3 aligned, its second origin in the window
+_DIMALIGNED
+_non
+118.6,205.9
+_non
+149.3,221.4
+_non
+128.2,222.6
+;E4 angular from three points, its second end in the window
+_DIMANGULAR
+
+_non
+178.4,206.3
+_non
+209.6,206.3
+_non
+201.7,229.8
+_non
+203.9,216.2
+;E5 circle and its radius dimension; the point on the circle and the text in the window
+_CIRCLE
+_non
+246.7,218.4
+10.8
+_DIMRADIUS
+_non
+257.5,218.4
+_non
+262.9,227.6
+;E6 aligned, only its text in the window
+_DIMALIGNED
+_non
+289.3,206.4
+_non
+321.6,219.8
+_non
+298.4,223.1
+;=== row F, y 255: hatches ANSI31, scale 0.9
+;F1 associative hatch, the right side of its boundary in the window
+_PLINE
+_non
+12.8,258.3
+_non
+44.6,258.3
+_non
+44.6,283.7
+_non
+12.8,283.7
+_C
+(setvar "HPASSOC" 1)
+_-HATCH
+_P
+ANSI31
+0.9
+0
+_S
+_L
+
+
+;F2 not associative hatch, the right side of its boundary in the window
+_PLINE
+_non
+68.4,258.9
+_non
+99.7,258.9
+_non
+99.7,284.2
+_non
+68.4,284.2
+_C
+(setvar "HPASSOC" 0)
+_-HATCH
+_S
+_L
+
+
+(setvar "HPASSOC" (nth 3 tg-hp))
+;=== row G, y 310: ways of selecting
+;G1 line, two crossing windows, one on each end
+_LINE
+_non
+9.3,314.6
+_non
+48.7,331.2
+
+;G2 line added with a pick; G2b line with its end in the window
+_LINE
+_non
+72.4,315.3
+_non
+104.9,329.7
+
+_LINE
+_non
+118.3,314.8
+_non
+149.6,330.4
+
+;G3a and G3b lines with their ends in the same window; G3b removed with a pick
+_LINE
+_non
+172.6,313.8
+_non
+203.4,319.4
+
+_LINE
+_non
+172.6,329.6
+_non
+203.4,335.2
+
+;G4a line inside a window given left to right (Window); G4b only crosses it
+_LINE
+_non
+232.7,319.4
+_non
+251.3,328.8
+
+_LINE
+_non
+244.6,311.3
+_non
+281.9,336.6
+
+;G5 line selected before the command
+_LINE
+_non
+304.2,315.7
+_non
+336.8,330.3
+
+;=== the copies: everything copied by 0,347.5; STRETCH works on the copies
+_ZOOM
+_E
+_COPY
+_ALL
+
+_non
+0,347.5
+
+;=== XLINE and RAY, almost vertical, right of everything: sources and twins 90 to the right
+;X1 XLINE, its base point in the window
+_XLINE
+_non
+512.3,14.6
+_non
+518.9,87.2
+
+_XLINE
+_non
+602.3,14.6
+_non
+608.9,87.2
+
+;X2 XLINE crossed by the window, its base point outside
+_XLINE
+_non
+543.7,21.4
+_non
+549.2,93.8
+
+_XLINE
+_non
+633.7,21.4
+_non
+639.2,93.8
+
+;R1 RAY, its start in the window
+_RAY
+_non
+570.4,22.7
+_non
+574.1,71.9
+
+_RAY
+_non
+660.4,22.7
+_non
+664.1,71.9
+
+;R2 RAY crossed by the window, its start outside
+_RAY
+_non
+685.3,24.9
+_non
+689.7,76.2
+
+_RAY
+_non
+775.3,24.9
+_non
+779.7,76.2
+
+;=== STRETCH with displacement 23.7,11.3 (a point, then Enter)
+;--- row A
+_ZOOM
+_W
+_non
+-10,335.5
+_non
+440,392.5
+;--- A1
+_STRETCH
+_C
+_non
+26.2,367.1
+_non
+37.3,377.9
+
+_non
+23.7,11.3
+
+;--- A2
+_STRETCH
+_C
+_non
+53.1,350.4
+_non
+84.8,374.9
+
+_non
+23.7,11.3
+
+;--- A3
+_STRETCH
+_C
+_non
+118.4,357.7
+_non
+129.7,372.1
+
+_non
+23.7,11.3
+
+;--- A4
+_STRETCH
+_C
+_non
+179.3,362
+_non
+188.9,375.3
+
+_non
+23.7,11.3
+
+;--- A5
+_STRETCH
+_C
+_non
+207.4,352.3
+_non
+218.1,361.7
+
+_non
+23.7,11.3
+
+;--- row B
+_ZOOM
+_W
+_non
+-10,387.5
+_non
+440,444.5
+;--- B1
+_STRETCH
+_C
+_non
+7.3,400.6
+_non
+17.9,410.9
+
+_non
+23.7,11.3
+
+;--- B2
+_STRETCH
+_C
+_non
+86.2,401.8
+_non
+96.7,412
+
+_non
+23.7,11.3
+
+;--- B3
+_STRETCH
+_C
+_non
+107.2,401.1
+_non
+147.4,412.3
+
+_non
+23.7,11.3
+
+;--- B4
+_STRETCH
+_C
+_non
+190.6,412.7
+_non
+200.9,421.8
+
+_non
+23.7,11.3
+
+;--- B5
+_STRETCH
+_C
+_non
+256.8,417.1
+_non
+267.4,427.2
+
+_non
+23.7,11.3
+
+;--- B6
+_STRETCH
+_C
+_non
+279.1,400.9
+_non
+289.2,410.6
+
+_non
+23.7,11.3
+
+;--- row C
+_ZOOM
+_W
+_non
+-10,439.5
+_non
+440,496.5
+;--- C1
+_STRETCH
+_C
+_non
+8.9,476.1
+_non
+19.4,486.7
+
+_non
+23.7,11.3
+
+;--- C2
+_STRETCH
+_C
+_non
+76.4,450.1
+_non
+87.1,482.2
+
+_non
+23.7,11.3
+
+;--- C3
+_STRETCH
+_C
+_non
+129.3,472.9
+_non
+139.6,483.3
+
+_non
+23.7,11.3
+
+;--- C4
+_STRETCH
+_C
+_non
+178.6,449.9
+_non
+189.3,484
+
+_non
+23.7,11.3
+
+;--- C5
+_STRETCH
+_C
+_non
+224.1,471.2
+_non
+234.8,481.7
+
+_non
+23.7,11.3
+
+;--- C6
+_STRETCH
+_C
+_non
+276.4,449.8
+_non
+297.6,483.1
+
+_non
+23.7,11.3
+
+;--- row D
+_ZOOM
+_W
+_non
+-10,490.5
+_non
+440,547.5
+;--- D1
+_STRETCH
+_C
+_non
+13.2,510.6
+_non
+31.4,521.1
+
+_non
+23.7,11.3
+
+;--- D2
+_STRETCH
+_C
+_non
+63.4,508.7
+_non
+73.8,524
+
+_non
+23.7,11.3
+
+;--- D3
+_STRETCH
+_C
+_non
+99.1,510.9
+_non
+124.6,520.7
+
+_non
+23.7,11.3
+
+;--- D4
+_STRETCH
+_C
+_non
+158.3,507.9
+_non
+172.5,524.4
+
+_non
+23.7,11.3
+
+;--- D5
+_STRETCH
+_C
+_non
+201.4,502.6
+_non
+212.3,513.1
+
+_non
+23.7,11.3
+
+;--- D6
+_STRETCH
+_C
+_non
+221.2,506.4
+_non
+232.6,516.8
+
+_non
+23.7,11.3
+
+;--- D7
+_STRETCH
+_C
+_non
+278.2,505.9
+_non
+289.1,516.2
+
+_non
+23.7,11.3
+
+;--- D8
+_STRETCH
+_C
+_non
+297.3,520.1
+_non
+308.4,531
+
+_non
+23.7,11.3
+
+;--- D9
+_STRETCH
+_C
+_non
+341.4,503.7
+_non
+352.7,514.3
+
+_non
+23.7,11.3
+
+;--- D10
+_STRETCH
+_C
+_non
+379.1,510.9
+_non
+389.6,521.4
+
+_non
+23.7,11.3
+
+;--- row E
+_ZOOM
+_W
+_non
+-10,540.5
+_non
+440,597.5
+;--- E1
+_STRETCH
+_C
+_non
+36.4,549.3
+_non
+47.2,558.8
+
+_non
+23.7,11.3
+
+;--- E2
+_STRETCH
+_C
+_non
+74.3,563.7
+_non
+86.8,573.2
+
+_non
+23.7,11.3
+
+;--- E3
+_STRETCH
+_C
+_non
+144.1,563.8
+_non
+154.8,574.2
+
+_non
+23.7,11.3
+
+;--- E4
+_STRETCH
+_C
+_non
+196.2,572.1
+_non
+207.3,582.6
+
+_non
+23.7,11.3
+
+;--- E5
+_STRETCH
+_C
+_non
+252.3,567.9
+_non
+268.4,580.2
+
+_non
+23.7,11.3
+
+;--- E6
+_STRETCH
+_C
+_non
+295.6,567.8
+_non
+306.4,577.7
+
+_non
+23.7,11.3
+
+;--- row F
+_ZOOM
+_W
+_non
+-10,594.5
+_non
+440,651.5
+;--- F1
+_STRETCH
+_C
+_non
+39.2,600.9
+_non
+50.3,636.4
+
+_non
+23.7,11.3
+
+;--- F2
+_STRETCH
+_C
+_non
+94.3,601.2
+_non
+105.4,637.1
+
+_non
+23.7,11.3
+
+;--- row G
+_ZOOM
+_W
+_non
+-10,647.5
+_non
+440,704.5
+;--- G1: two crossing windows
+_STRETCH
+_C
+_non
+4.1,656.9
+_non
+14.6,667.3
+_C
+_non
+43.4,673.6
+_non
+53.9,683.9
+
+_non
+23.7,11.3
+
+;--- G2: a crossing window on G2b, then G2 picked at its middle
+_STRETCH
+_C
+_non
+144.3,672.7
+_non
+154.8,683.1
+_non
+88.65,670
+
+_non
+23.7,11.3
+
+;--- G3: a crossing window on both, then Remove and G3b picked at its middle
+_STRETCH
+_C
+_non
+198.2,656.6
+_non
+208.7,687.4
+_R
+_non
+188,679.9
+
+_non
+23.7,11.3
+
+;--- G4: two points left to right, no option (Window)
+_STRETCH
+_non
+228.1,661.7
+_non
+256.8,680.9
+
+_non
+23.7,11.3
+
+;--- G5: the selection is made first (sssetfirst, crossing window on the end), then STRETCH
+(sssetfirst nil (ssget "_C" (list 331.4 672.6) (list 342.2 683.1)))
+_STRETCH
+_non
+23.7,11.3
+
+;--- XLINE and RAY twins
+_ZOOM
+_W
+_non
+590,-5
+_non
+800,115
+;--- X1
+_STRETCH
+_C
+_non
+597.1,9.4
+_non
+607.6,19.8
+
+_non
+23.7,11.3
+
+;--- X2
+_STRETCH
+_C
+_non
+631.2,54.7
+_non
+642.1,65.3
+
+_non
+23.7,11.3
+
+;--- R1
+_STRETCH
+_C
+_non
+655.2,17.5
+_non
+665.8,27.9
+
+_non
+23.7,11.3
+
+;--- R2
+_STRETCH
+_C
+_non
+773.1,54.6
+_non
+783.9,65.2
+
+_non
+23.7,11.3
+
+;=== back to the values before the recipe
+(setvar "HPNAME" (nth 0 tg-hp))
+(setvar "HPSCALE" (nth 1 tg-hp))
+(setvar "HPANG" (nth 2 tg-hp))
+(setvar "HPASSOC" (nth 3 tg-hp))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
