@@ -1,0 +1,347 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-array
+;-ARRAY (PT9), command line version of AutoCAD 2021 (accoreconsole).
+;Millimetres. Each source is drawn, then arrayed at once, selected with Last
+;(two sources: by variable). The source is the first element of its array.
+;y 0, rectangular: R1 3 rows x 4 columns, distances 9.3 and 14.7; R2 3 x 4,
+;  distances -8.6 and -13.4; R3 1 row x 5 columns, distance 11.6; R4 1 x 1;
+;  R5 2 x 3, unit cell given with two points (13.6 x 11.4); R6 two objects
+;  together, 2 x 3, distances 12.3 and 15.8.
+;y 80, polar: P1 line, 5 items, 360, rotated; P2 line, 5 items, 360, not
+;  rotated; P3 circle, 4 items, 137, rotated; P4 text, 4 items, -90, rotated;
+;  P5 text, 4 items, -90, not rotated.
+;y 180, polar: P6 insert of ARR-BLK, no number of items (Enter), angle to
+;  fill 150, angle between items 37.5, rotated; P7 insert, 3 items, 120, not
+;  rotated; P8 polyline, 4 items, 137, rotated; P9 polyline, 4 items, 137,
+;  not rotated, with Base point on its corner; P10 linear dimension, 3 items,
+;  200, rotated; P11 linear dimension, 3 items, 200, not rotated.
+;y 290: M1 circle, 317 rows x 317 columns: 100489 elements, more than
+;  MaxArray (100000, a registry setting read with getenv and not changed).
+;  The command ends after the number of columns, with no message in the
+;  console.
+;R4 writes "One-element array, nothing to do." and stops the script:
+;'_RESUME typed at the keyboard.
+;TEXTSIZE goes back to the value of the template.
+CMDECHO
+1
+(princ (getenv "MaxArray"))
+;=== block ARR-BLK: rectangle 6.2 x 3.4 and a diagonal, base point at its corner
+_RECTANG
+_non
+0,-40
+_non
+6.2,-36.6
+(setq tg-b1 (entlast))
+_LINE
+_non
+0,-40
+_non
+6.2,-36.6
+
+(setq tg-b2 (entlast))
+_-BLOCK
+ARR-BLK
+_non
+0,-40
+!tg-b1
+!tg-b2
+
+;=== y 0: rectangular arrays
+;--- R1: 3 rows x 4 columns, distances 9.3 and 14.7
+_PLINE
+_non
+8.3,6.4
+_non
+14.9,6.4
+_non
+14.9,10.1
+
+_-ARRAY
+_L
+
+_R
+3
+4
+9.3
+14.7
+;--- R2: 3 rows x 4 columns, distances -8.6 and -13.4
+_PLINE
+_non
+130.6,40.2
+_non
+137.2,40.2
+_non
+137.2,43.9
+
+_-ARRAY
+_L
+
+_R
+3
+4
+-8.6
+-13.4
+;--- R3: 1 row x 5 columns, distance 11.6
+_LINE
+_non
+158.4,7.3
+_non
+164.8,13.9
+
+_-ARRAY
+_L
+
+_R
+1
+5
+11.6
+;--- R4: 1 row x 1 column
+_CIRCLE
+_non
+232.7,12.6
+4.3
+_-ARRAY
+_L
+
+_R
+1
+1
+;--- R5: 2 rows x 3 columns, unit cell from 258.3,9.2 to 271.9,20.6
+_CIRCLE
+_non
+258.3,9.2
+3.7
+_-ARRAY
+_L
+
+_R
+2
+3
+_non
+258.3,9.2
+_non
+271.9,20.6
+;--- R6: a line and a circle together, 2 rows x 3 columns, distances 12.3 and 15.8
+_LINE
+_non
+312.4,6.8
+_non
+318.9,11.2
+
+(setq tg-r1 (entlast))
+_CIRCLE
+_non
+315.6,14.9
+1.9
+(setq tg-r2 (entlast))
+_-ARRAY
+!tg-r1
+!tg-r2
+
+_R
+2
+3
+12.3
+15.8
+;=== y 80: polar arrays
+;--- P1: line, center 36.4,118.7, 5 items, 360, rotated
+_LINE
+_non
+48.6,118.7
+_non
+59.3,122.4
+
+_-ARRAY
+_L
+
+_P
+_non
+36.4,118.7
+5
+360
+_Y
+;--- P2: line, center 106.8,118.3, 5 items, 360, not rotated
+_LINE
+_non
+119.2,118.3
+_non
+129.7,121.9
+
+_-ARRAY
+_L
+
+_P
+_non
+106.8,118.3
+5
+360
+_N
+;--- P3: circle, center 176.3,117.9, 4 items, 137, rotated
+_CIRCLE
+_non
+193.6,117.9
+4.6
+_-ARRAY
+_L
+
+_P
+_non
+176.3,117.9
+4
+137
+_Y
+;--- P4: text, center 246.2,119.4, 4 items, -90, rotated
+_TEXT
+_non
+259.7,119.4
+2.6
+0
+Ab
+_-ARRAY
+_L
+
+_P
+_non
+246.2,119.4
+4
+-90
+_Y
+;--- P5: text, center 316.5,119.1, 4 items, -90, not rotated
+_TEXT
+_non
+330.2,119.1
+2.6
+0
+Cd
+_-ARRAY
+_L
+
+_P
+_non
+316.5,119.1
+4
+-90
+_N
+;=== y 180: polar arrays
+;--- P6: insert, center 36.8,218.6, Enter for the number, fill 150, between 37.5, rotated
+_-INSERT
+ARR-BLK
+_non
+51.4,218.6
+1
+
+0
+_-ARRAY
+_L
+
+_P
+_non
+36.8,218.6
+
+150
+37.5
+_Y
+;--- P7: insert, center 106.3,218.2, 3 items, 120, not rotated
+_-INSERT
+ARR-BLK
+_non
+121.6,218.2
+1
+
+0
+_-ARRAY
+_L
+
+_P
+_non
+106.3,218.2
+3
+120
+_N
+;--- P8: polyline, center 176.9,218.8, 4 items, 137, rotated
+_PLINE
+_non
+190.4,218.8
+_non
+197.2,218.8
+_non
+197.2,222.9
+
+_-ARRAY
+_L
+
+_P
+_non
+176.9,218.8
+4
+137
+_Y
+;--- P9: polyline, Base point 267.5,223.1, center 246.7,218.5, 4 items, 137, not rotated
+_PLINE
+_non
+260.3,219.2
+_non
+267.5,219.2
+_non
+267.5,223.1
+
+_-ARRAY
+_L
+
+_P
+_B
+_non
+267.5,223.1
+_non
+246.7,218.5
+4
+137
+_N
+;--- P10: linear dimension, center 316.2,218.9, 3 items, 200, rotated
+_DIMLINEAR
+_non
+329.4,216.3
+_non
+341.8,216.3
+_non
+335.6,222.7
+_-ARRAY
+_L
+
+_P
+_non
+316.2,218.9
+3
+200
+_Y
+;--- P11: linear dimension, center 386.4,218.4, 3 items, 200, not rotated
+_DIMLINEAR
+_non
+399.7,216.1
+_non
+412.3,216.1
+_non
+406,222.4
+_-ARRAY
+_L
+
+_P
+_non
+386.4,218.4
+3
+200
+_N
+;=== y 290: more elements than MAXARRAY
+;--- M1: 317 rows x 317 columns, more than MaxArray
+_CIRCLE
+_non
+12.6,290.3
+0.9
+_-ARRAY
+_L
+
+_R
+317
+317
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
