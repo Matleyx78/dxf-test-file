@@ -1,0 +1,179 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG") (getvar "HPISLANDDETECTION")))
+("ANGLE" 1.0 0.0 1)
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+40.3,30.6
+Specify endpoint of axis: _non
+65.0,30.6
+Specify distance to other axis or [Rotation]: 11.8
+Specify start angle or [Parameter]: 0
+Specify end angle or [Parameter/Included angle]: 180
+Command: _LINE
+Specify first point: _non
+15.6,30.6
+Specify next point or [Undo]: _non
+65.0,30.6
+Specify next point or [Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+110.4,30.2
+Specify next point: _non
+125.7,48.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+145.2,40.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+160.8,52.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+175.3,30.2
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _LINE
+Specify first point: _non
+175.3,30.2
+Specify next point or [Undo]: _non
+175.3,15.4
+Specify next point or [Undo]: _non
+110.4,15.4
+Specify next point or [Close/Undo]: _non
+110.4,30.2
+Specify next point or [Close/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _non
+222.4,32.6
+Specify next point: _non
+240.3,44.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+277.2,19.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+295.6,31.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+277.9,45.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+240.6,19.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+330.6,31.4
+Specify next point: _non
+345.2,47.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+368.7,44.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+374.1,24.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+352.8,15.2
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _LINE
+Specify first point: _non
+351.3,8.4
+Specify next point or [Undo]: _non
+359.6,54.7
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _LINE
+Specify first point: _non
+63.4,52.7
+Specify next point or [Undo]: _nea
+to 52.65,40.82
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+128.6,58.9
+Specify next point or [Undo]: _nea
+to 135.4,45.6
+Specify next point or [Undo]:
+Command: (setvar "HPISLANDDETECTION" 0)
+0
+Command: (setvar "HPNAME" "ANSI31")
+"ANSI31"
+Command: (setvar "HPSCALE" 1.0)
+1.0
+Command: (setvar "HPANG" 0.0)
+0.0
+Command: _-HATCH
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _non
+40.3,36.2
+Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+Analyzing internal islands...
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPNAME" "ANSI37")
+"ANSI37"
+Command: (setvar "HPSCALE" 0.8)
+0.8
+Command: _-HATCH
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _non
+142.7,26.3
+Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+Analyzing internal islands...
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPNAME" "ANSI31")
+"ANSI31"
+Command: (setvar "HPSCALE" 1.5)
+1.5
+Command: (setvar "HPANG" (/ (* 15 pi) 180))
+0.261799
+Command: _-HATCH
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _non
+236.4,32.3
+Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+Analyzing internal islands...
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPNAME" "NET")
+"NET"
+Command: (setvar "HPSCALE" 1.0)
+1.0
+Command: (setvar "HPANG" 0.0)
+0.0
+Command: _-HATCH
+Current hatch pattern:  NET
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _non
+282.6,32.4
+Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+Analyzing internal islands...
+Current hatch pattern:  NET
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPNAME" "ANSI32")
+"ANSI32"
+Command: (setvar "HPSCALE" 1.2)
+1.2
+Command: _-HATCH
+Current hatch pattern:  ANSI32
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _non
+341.2,32.7
+Selecting everything...
+Selecting everything visible...
+Analyzing the selected data...
+Analyzing internal islands...
+Current hatch pattern:  ANSI32
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPNAME" (nth 0 tg-hp))
+"ANGLE"
+Command: (setvar "HPSCALE" (nth 1 tg-hp))
+1.0
+Command: (setvar "HPANG" (nth 2 tg-hp))
+0.0
+Command: (setvar "HPISLANDDETECTION" (nth 3 tg-hp))
+1
