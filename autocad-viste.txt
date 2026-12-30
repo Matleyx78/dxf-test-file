@@ -1,0 +1,259 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (defun tg-view () (princ (strcat "VIEWCTR " (rtos (car (getvar "VIEWCTR")) 2 6) "," (rtos (cadr (getvar "VIEWCTR")) 2 6) "  VIEWSIZE " (rtos (getvar "VIEWSIZE") 2 6))) (princ))
+TG-VIEW
+Command: (setq tg-lim (list (getvar "LIMMIN") (getvar "LIMMAX")))
+((0.0 0.0) (420.0 297.0))
+Command: (princ (getvar "SCREENSIZE"))
+(942.0 534.0)(942.0 534.0)
+Command: (princ (getvar "LIMMIN"))
+(0.0 0.0)(0.0 0.0)
+Command: (princ (getvar "LIMMAX"))
+(420.0 297.0)(420.0 297.0)
+Command: (princ (getvar "EXTMIN"))
+(1.0e+20 1.0e+20 1.0e+20)(1.0e+20 1.0e+20 1.0e+20)
+Command: (princ (getvar "EXTMAX"))
+(-1.0e+20 -1.0e+20 -1.0e+20)(-1.0e+20 -1.0e+20 -1.0e+20)
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Regenerating model.
+Command: (tg-view)
+VIEWCTR 210,148.5  VIEWSIZE 300.337079
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _A
+Regenerating model.
+Command: (tg-view)
+VIEWCTR 210,148.5  VIEWSIZE 300.337079
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+Command: (tg-view)
+VIEWCTR 210,148.5  VIEWSIZE 300.337079
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+No previous view saved.
+Command: '_RESUME
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _LINE
+Specify first point: _non
+23.7,18.4
+Specify next point or [Undo]: _non
+141.3,96.2
+Specify next point or [Undo]:
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+187.6,52.9
+Specify radius of circle or [Diameter]: 21.3
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+31.4,71.8
+Specify height <2.5000>: 4.3
+Specify rotation angle of text <0>: 0
+Enter text: View
+Command: (princ (getvar "EXTMIN"))
+(23.7 18.4 0.0)(23.7 18.4 0.0)
+Command: (princ (getvar "EXTMAX"))
+(208.9 96.2 0.0)(208.9 96.2 0.0)
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _non
+12.6,9.3
+Specify opposite corner: _non
+98.4,61.7
+Command: (tg-view)
+VIEWCTR 55.5,35.5  VIEWSIZE 52.4
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+151.2,22.8
+Specify opposite corner: _non
+223.9,84.1
+Command: (tg-view)
+VIEWCTR 187.55,53.45  VIEWSIZE 61.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (tg-view)
+VIEWCTR 116.304933,57.296311  VIEWSIZE 105.574733
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+Command: (tg-view)
+VIEWCTR 187.55,53.45  VIEWSIZE 61.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+Command: (tg-view)
+VIEWCTR 55.5,35.5  VIEWSIZE 52.4
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _P
+No previous view saved.
+Command: '_RESUME
+Command: (tg-view)
+VIEWCTR 570.289916,350.284247  VIEWSIZE 623.682862
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _A
+Command: (tg-view)
+VIEWCTR 210,148.5  VIEWSIZE 300.337079
+Command: _LIMITS
+Reset Model space limits:
+Specify lower left corner or [ON/OFF] <0.0000,0.0000>: _non
+-52.7,-31.9
+Specify upper right corner <420.0000,297.0000>: _non
+463.8,318.6
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _A
+Command: (tg-view)
+VIEWCTR 205.55,143.35  VIEWSIZE 354.438202
+Command: _LIMITS
+Reset Model space limits:
+Specify lower left corner or [ON/OFF] <-52.7000,-31.9000>: _non
+61.3,33.6
+Specify upper right corner <463.8000,318.6000>: _non
+118.7,74.2
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _A
+Command: (tg-view)
+VIEWCTR 116.304933,57.296311  VIEWSIZE 105.574733
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _C
+Specify center point: _non
+84.6,57.3
+Enter magnification or height <105.5747>: 47.3
+Command: (tg-view)
+VIEWCTR 84.6,57.3  VIEWSIZE 47.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _O
+Select objects: _non
+82.5,57.3
+1 found
+Select objects:
+Regenerating model.
+Command: (tg-view)
+VIEWCTR 82.497731,57.302248  VIEWSIZE 78.679131
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _C
+Specify center point: _non
+187.6,52.9
+Enter magnification or height <78.6791>: 2X
+Command: (tg-view)
+VIEWCTR 187.6,52.9  VIEWSIZE 39.339565
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: 0.5
+Command: (tg-view)
+VIEWCTR 187.6,52.9  VIEWSIZE 81.2
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: 0.5X
+Command: (tg-view)
+VIEWCTR 187.6,52.9  VIEWSIZE 162.4
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: 0
+Value must be positive and nonzero.
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: '_RESUME
+Resuming ZOOM command.
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (tg-view)
+VIEWCTR 116.297868,57.302248  VIEWSIZE 105.573122
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: -1
+Value must be positive and nonzero.
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: '_RESUME
+Resuming ZOOM command.
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (tg-view)
+VIEWCTR 116.297868,57.302248  VIEWSIZE 105.573122
+Command: _-PAN
+Specify base point or displacement: _non
+41.7,26.3
+ Specify second point: _non
+97.2,58.9
+Command: (tg-view)
+VIEWCTR 60.797868,24.702248  VIEWSIZE 105.573122
+Command: _-PAN
+Specify base point or displacement: _non
+-33.4,17.6
+ Specify second point:
+Command: (tg-view)
+VIEWCTR 94.197868,7.102248  VIEWSIZE 105.573122
+Command: _REGEN
+Regenerating model.
+Command: (tg-view)
+VIEWCTR 94.197868,7.102248  VIEWSIZE 105.573122
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+73.9,121.4
+Specify through point: _non
+112.6,137.8
+Specify through point:
+Command: _RAY
+Specify start point: _non
+161.3,118.7
+Specify through point: _non
+204.8,133.2
+Specify through point:
+Command: (princ (getvar "EXTMIN"))
+(23.6937 18.3998 -3.49182e-08)(23.6937 18.3998 -3.49182e-08)
+Command: (princ (getvar "EXTMAX"))
+(208.902 96.2047 8.14936e-08)(208.902 96.2047 8.14936e-08)
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (tg-view)
+VIEWCTR 116.297868,57.302248  VIEWSIZE 105.573122
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _A
+Command: (tg-view)
+VIEWCTR 116.297868,57.302248  VIEWSIZE 105.573122
+Command: _REGEN
+Regenerating model.
+Command: (princ (getvar "EXTMIN"))
+(23.6937 18.3998 -3.49182e-08)(23.6937 18.3998 -3.49182e-08)
+Command: (princ (getvar "EXTMAX"))
+(208.902 96.2047 8.14936e-08)(208.902 96.2047 8.14936e-08)
+Command: (setvar "LIMMIN" (car tg-lim))
+(0.0 0.0)
+Command: (setvar "LIMMAX" (cadr tg-lim))
+(420.0 297.0)
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (tg-view)
+VIEWCTR 116.297868,57.302248  VIEWSIZE 105.573122

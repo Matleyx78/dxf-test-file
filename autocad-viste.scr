@@ -1,0 +1,198 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-viste
+;ZOOM, -PAN and REGEN (PT7), command line versions of AutoCAD 2021
+;(accoreconsole, no window: SCREENSIZE is 942 x 534). Millimetres.
+;(tg-view) prints VIEWCTR and VIEWSIZE after every command; SCREENSIZE, the
+;limits and the extents are printed first.
+;Empty drawing: ZOOM Extents, All, then Previous three times (the third
+;finds no view: the script stops, '_RESUME typed at the keyboard).
+;Objects: a line 23.7,18.4 - 141.3,96.2, a circle 187.6,52.9 radius 21.3, a
+;text at 31.4,71.8.
+;ZOOM with two points; Window; Extents; Previous three times and one more
+;(no view left); All with the limits of the template (0,0 - 420,297), with
+;limits larger than the drawing (-52.7,-31.9 - 463.8,318.6) and smaller
+;(61.3,33.6 - 118.7,74.2); Center with height 47.3; Object on the line;
+;Center with 2X; scale 0.5 and 0.5X; scale 0 and -1 (refused, then Extents).
+;-PAN from 41.7,26.3 to 97.2,58.9 and with the displacement -33.4,17.6; REGEN.
+;Then an XLINE and a RAY above the objects (y 118 to 138): ZOOM Extents and
+;All again, REGEN, the extents printed.
+;LIMMIN, LIMMAX and TEXTSIZE go back to the values of the template.
+CMDECHO
+1
+(defun tg-view () (princ (strcat "VIEWCTR " (rtos (car (getvar "VIEWCTR")) 2 6) "," (rtos (cadr (getvar "VIEWCTR")) 2 6) "  VIEWSIZE " (rtos (getvar "VIEWSIZE") 2 6))) (princ))
+(setq tg-lim (list (getvar "LIMMIN") (getvar "LIMMAX")))
+(princ (getvar "SCREENSIZE"))
+(princ (getvar "LIMMIN"))
+(princ (getvar "LIMMAX"))
+(princ (getvar "EXTMIN"))
+(princ (getvar "EXTMAX"))
+(tg-view)
+;=== empty drawing
+_ZOOM
+_E
+(tg-view)
+_ZOOM
+_A
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+;=== objects
+_LINE
+_non
+23.7,18.4
+_non
+141.3,96.2
+
+_CIRCLE
+_non
+187.6,52.9
+21.3
+_TEXT
+_non
+31.4,71.8
+4.3
+0
+View
+(princ (getvar "EXTMIN"))
+(princ (getvar "EXTMAX"))
+(tg-view)
+;--- two points
+_ZOOM
+_non
+12.6,9.3
+_non
+98.4,61.7
+(tg-view)
+;--- Window
+_ZOOM
+_W
+_non
+151.2,22.8
+_non
+223.9,84.1
+(tg-view)
+;--- Extents
+_ZOOM
+_E
+(tg-view)
+;--- Previous three times and one more
+_ZOOM
+_P
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+_ZOOM
+_P
+(tg-view)
+;--- All, limits of the template
+_ZOOM
+_A
+(tg-view)
+;--- All, limits larger than the drawing
+_LIMITS
+_non
+-52.7,-31.9
+_non
+463.8,318.6
+_ZOOM
+_A
+(tg-view)
+;--- All, limits smaller than the drawing
+_LIMITS
+_non
+61.3,33.6
+_non
+118.7,74.2
+_ZOOM
+_A
+(tg-view)
+;--- Center with a height
+_ZOOM
+_C
+_non
+84.6,57.3
+47.3
+(tg-view)
+;--- Object: the line, picked at its middle
+_ZOOM
+_O
+_non
+82.5,57.3
+
+(tg-view)
+;--- Center with 2X
+_ZOOM
+_C
+_non
+187.6,52.9
+2X
+(tg-view)
+;--- scale factors
+_ZOOM
+0.5
+(tg-view)
+_ZOOM
+0.5X
+(tg-view)
+_ZOOM
+0
+_E
+(tg-view)
+_ZOOM
+-1
+_E
+(tg-view)
+;--- -PAN
+_-PAN
+_non
+41.7,26.3
+_non
+97.2,58.9
+(tg-view)
+_-PAN
+_non
+-33.4,17.6
+
+(tg-view)
+_REGEN
+(tg-view)
+;=== with an XLINE and a RAY
+_XLINE
+_non
+73.9,121.4
+_non
+112.6,137.8
+
+_RAY
+_non
+161.3,118.7
+_non
+204.8,133.2
+
+(princ (getvar "EXTMIN"))
+(princ (getvar "EXTMAX"))
+_ZOOM
+_E
+(tg-view)
+_ZOOM
+_A
+(tg-view)
+_REGEN
+(princ (getvar "EXTMIN"))
+(princ (getvar "EXTMAX"))
+(setvar "LIMMIN" (car tg-lim))
+(setvar "LIMMAX" (cadr tg-lim))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
+(tg-view)
