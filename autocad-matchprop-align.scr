@@ -1,0 +1,729 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-matchprop-align
+;MATCHPROP and ALIGN (PT10, PT11), command line versions of AutoCAD 2021
+;(accoreconsole). Millimetres.
+;Every object that is changed is drawn twice: the one the command works on,
+;and its twin 237.5 higher, left untouched. The sources of MATCHPROP are
+;drawn once. Every object is picked with a point on it.
+;y 0: S1 line on layer MP-SRC with color 30, linetype DASHED, linetype scale
+;  0.37, lineweight 0.35, thickness 2.6 -> D1 circle, D2 text, D3 linear
+;  dimension (one command, three destinations).
+;y 45: S2 text (style MP-A, height 3.6, rotation 12, color 1) -> D4 text and
+;  D5 MTEXT; S3 MTEXT (style MP-B, height 3.1, color 3) -> D6 text.
+;y 90: S4 linear dimension with overrides DIMCLRT 5 and DIMTXT 3.35 -> D7
+;  linear dimension; S6 polyline of width 1.4, color 5 -> D9 polyline of
+;  width 0; S7 line on the locked layer MP-LOCK -> D10 circle on layer 0;
+;  S1 -> D11 circle on the locked layer MP-LOCK.
+;y 135: hatches. H1 ANSI31 scale 1.3, color 4 -> H2 SOLID; H3 SOLID, color 6
+;  -> H4 ANSI37 scale 0.9.
+;y 190: ALIGN of a closed polyline 18.4 x 11.7. AL1 one pair of points; AL2
+;  two pairs, no scale; AL3 two pairs, scale; AL4 three pairs; AL5 the second
+;  source point equal to the first (refused, then another point); AL6 the
+;  second destination point equal to the first (refused, then another point).
+;In the console MATCHPROP is not there until its module is loaded:
+;(arxload "acmatch.crx"), a file of AutoCAD.
+;CLAYER, CECOLOR, CELTYPE, CELTSCALE, CELWEIGHT, THICKNESS, TEXTSTYLE,
+;TEXTSIZE, PLINEWID, the dimension style and HPNAME, HPSCALE, HPANG go back
+;to the values they had before the recipe.
+CMDECHO
+1
+(setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG")))
+_-LINETYPE
+_L
+DASHED
+acadiso.lin
+
+_-LAYER
+_N
+MP-SRC,MP-LOCK
+_C
+71
+MP-SRC
+_C
+2
+MP-LOCK
+
+_-STYLE
+MP-A
+arial.ttf
+0
+0.85
+10
+_N
+_N
+_-STYLE
+MP-B
+times.ttf
+0
+1.1
+0
+_N
+_N
+TEXTSTYLE
+Standard
+;=== y 0: S1 line with its own properties; D1 circle, D2 text, D3 linear dimension
+(setvar "CLAYER" "MP-SRC")
+(setvar "CECOLOR" "30")
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 0.37)
+(setvar "CELWEIGHT" 35)
+(setvar "THICKNESS" 2.6)
+_LINE
+_non
+8.6,7.4
+_non
+34.9,21.8
+
+(setvar "CLAYER" "0")
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -1)
+(setvar "THICKNESS" 0.0)
+_CIRCLE
+_non
+58.3,15.2
+8.4
+_CIRCLE
+_non
+58.3,252.7
+8.4
+_TEXT
+_non
+78.6,9.3
+2.7
+0
+Dest text
+_TEXT
+_non
+78.6,246.8
+2.7
+0
+Dest text
+_DIMLINEAR
+_non
+112.4,8.6
+_non
+141.7,8.6
+_non
+127.1,19.4
+_DIMLINEAR
+_non
+112.4,246.1
+_non
+141.7,246.1
+_non
+127.1,256.9
+;=== y 45: S2 text; D4 text, D5 MTEXT; S3 MTEXT; D6 text
+(setvar "CLAYER" "MP-SRC")
+(setvar "CECOLOR" "1")
+_TEXT
+_S
+MP-A
+_non
+9.2,56.3
+3.6
+12
+Source
+(setvar "CECOLOR" "3")
+_-MTEXT
+_non
+148.6,69.3
+_S
+MP-B
+_H
+3.1
+_W
+41.3
+Source paragraph
+
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CLAYER" "0")
+TEXTSTYLE
+Standard
+_TEXT
+_non
+52.7,55.8
+2.4
+0
+Dest text 2
+_TEXT
+_non
+52.7,293.3
+2.4
+0
+Dest text 2
+_-MTEXT
+_non
+92.4,68.7
+_H
+2.2
+_W
+36.8
+Dest paragraph
+
+_-MTEXT
+_non
+92.4,306.2
+_H
+2.2
+_W
+36.8
+Dest paragraph
+
+_TEXT
+_non
+201.3,56.9
+2.5
+0
+Dest text 3
+_TEXT
+_non
+201.3,294.4
+2.5
+0
+Dest text 3
+;=== y 90: S4 dimension with overrides; D7 dimension; S6 wide polyline; D9 polyline; locked layer
+DIMCLRT
+5
+DIMTXT
+3.35
+_DIMLINEAR
+_non
+9.7,96.3
+_non
+38.4,96.3
+_non
+24.1,108.2
+_-DIMSTYLE
+_R
+ISO-25
+_DIMLINEAR
+_non
+58.9,96.8
+_non
+91.6,96.8
+_non
+75.3,107.4
+_DIMLINEAR
+_non
+58.9,334.3
+_non
+91.6,334.3
+_non
+75.3,344.9
+(setvar "CECOLOR" "5")
+_PLINE
+_non
+118.3,97.4
+_W
+1.4
+1.4
+_non
+141.6,97.4
+_non
+141.6,114.8
+
+(setvar "PLINEWID" 0.0)
+(setvar "CECOLOR" "BYLAYER")
+_PLINE
+_non
+162.7,97.9
+_non
+186.2,97.9
+_non
+186.2,115.3
+
+_PLINE
+_non
+162.7,335.4
+_non
+186.2,335.4
+_non
+186.2,352.8
+
+(setvar "CLAYER" "MP-LOCK")
+_LINE
+_non
+212.4,97.2
+_non
+238.9,111.6
+
+_CIRCLE
+_non
+284.7,104.9
+7.6
+_CIRCLE
+_non
+284.7,342.4
+7.6
+(setvar "CLAYER" "0")
+_CIRCLE
+_non
+258.4,104.6
+7.3
+_CIRCLE
+_non
+258.4,342.1
+7.3
+_-LAYER
+_LO
+MP-LOCK
+
+;=== y 135: hatches and their boundaries
+_PLINE
+_non
+8.4,138.6
+_non
+34.7,138.6
+_non
+34.7,160.2
+_non
+8.4,160.2
+_C
+(setvar "CECOLOR" "4")
+_-HATCH
+_P
+ANSI31
+1.3
+0
+_S
+_L
+
+
+(setvar "CECOLOR" "BYLAYER")
+_PLINE
+_non
+52.3,138.9
+_non
+78.9,138.9
+_non
+78.9,160.7
+_non
+52.3,160.7
+_C
+_-HATCH
+_P
+_S
+_S
+_L
+
+
+_PLINE
+_non
+52.3,376.4
+_non
+78.9,376.4
+_non
+78.9,398.2
+_non
+52.3,398.2
+_C
+_-HATCH
+_P
+_S
+_S
+_L
+
+
+_PLINE
+_non
+98.6,139.3
+_non
+124.8,139.3
+_non
+124.8,161.1
+_non
+98.6,161.1
+_C
+(setvar "CECOLOR" "6")
+_-HATCH
+_P
+_S
+_S
+_L
+
+
+(setvar "CECOLOR" "BYLAYER")
+_PLINE
+_non
+144.2,138.4
+_non
+170.9,138.4
+_non
+170.9,160.5
+_non
+144.2,160.5
+_C
+_-HATCH
+_P
+ANSI37
+0.9
+0
+_S
+_L
+
+
+_PLINE
+_non
+144.2,375.9
+_non
+170.9,375.9
+_non
+170.9,398
+_non
+144.2,398
+_C
+_-HATCH
+_P
+ANSI37
+0.9
+0
+_S
+_L
+
+
+;=== y 190: closed polylines for ALIGN
+_PLINE
+_non
+9.3,192.6
+_non
+27.7,192.6
+_non
+27.7,198.8
+_non
+14.6,198.8
+_non
+14.6,204.3
+_non
+9.3,204.3
+_C
+_PLINE
+_non
+9.3,430.1
+_non
+27.7,430.1
+_non
+27.7,436.3
+_non
+14.6,436.3
+_non
+14.6,441.8
+_non
+9.3,441.8
+_C
+_PLINE
+_non
+58.4,193.2
+_non
+76.8,193.2
+_non
+76.8,199.4
+_non
+63.7,199.4
+_non
+63.7,204.9
+_non
+58.4,204.9
+_C
+_PLINE
+_non
+58.4,430.7
+_non
+76.8,430.7
+_non
+76.8,436.9
+_non
+63.7,436.9
+_non
+63.7,442.4
+_non
+58.4,442.4
+_C
+_PLINE
+_non
+118.7,192.9
+_non
+137.1,192.9
+_non
+137.1,199.1
+_non
+124,199.1
+_non
+124,204.6
+_non
+118.7,204.6
+_C
+_PLINE
+_non
+118.7,430.4
+_non
+137.1,430.4
+_non
+137.1,436.6
+_non
+124,436.6
+_non
+124,442.1
+_non
+118.7,442.1
+_C
+_PLINE
+_non
+178.2,193.4
+_non
+196.6,193.4
+_non
+196.6,199.6
+_non
+183.5,199.6
+_non
+183.5,205.1
+_non
+178.2,205.1
+_C
+_PLINE
+_non
+178.2,430.9
+_non
+196.6,430.9
+_non
+196.6,437.1
+_non
+183.5,437.1
+_non
+183.5,442.6
+_non
+178.2,442.6
+_C
+_PLINE
+_non
+238.6,192.8
+_non
+257,192.8
+_non
+257,199
+_non
+243.9,199
+_non
+243.9,204.5
+_non
+238.6,204.5
+_C
+_PLINE
+_non
+238.6,430.3
+_non
+257,430.3
+_non
+257,436.5
+_non
+243.9,436.5
+_non
+243.9,442
+_non
+238.6,442
+_C
+_PLINE
+_non
+298.3,193.1
+_non
+316.7,193.1
+_non
+316.7,199.3
+_non
+303.6,199.3
+_non
+303.6,204.8
+_non
+298.3,204.8
+_C
+_PLINE
+_non
+298.3,430.6
+_non
+316.7,430.6
+_non
+316.7,436.8
+_non
+303.6,436.8
+_non
+303.6,442.3
+_non
+298.3,442.3
+_C
+_ZOOM
+_E
+;=== MATCHPROP (in the console the command comes with its module acmatch.crx)
+(arxload "acmatch.crx")
+;--- S1 line -> D1 circle, D2 text, D3 dimension
+_MATCHPROP
+_non
+21.75,14.6
+_non
+66.7,15.2
+_non
+79.4,10.2
+_non
+127.1,19.4
+
+;--- S2 text -> D4 text, D5 MTEXT
+_MATCHPROP
+_non
+10.2,57.6
+_non
+53.5,56.7
+_non
+93.2,67.5
+
+;--- S3 MTEXT -> D6 text
+_MATCHPROP
+_non
+149.6,67.6
+_non
+202.1,57.8
+
+;--- S4 dimension with overrides -> D7 dimension
+_MATCHPROP
+_non
+24.1,108.2
+_non
+75.3,107.4
+
+;--- S6 wide polyline -> D9 polyline
+_MATCHPROP
+_non
+129.95,97.4
+_non
+174.45,97.9
+
+;--- S7 line on a locked layer -> D10 circle
+_MATCHPROP
+_non
+225.65,104.4
+_non
+265.7,104.6
+
+;--- S1 line -> D11 circle on a locked layer
+_MATCHPROP
+_non
+21.75,14.6
+_non
+292.3,104.9
+
+;--- H1 ANSI31 -> H2 SOLID
+_MATCHPROP
+_non
+21,149.4177
+_non
+65.6,149.8
+
+;--- H3 SOLID -> H4 ANSI37
+_MATCHPROP
+_non
+111.7,150.2
+_non
+157.5,149.4178
+
+;=== ALIGN
+;--- AL1: one pair
+_ALIGN
+_non
+18.5,192.6
+
+_non
+9.3,192.6
+_non
+16.8,214.7
+
+;--- AL2: two pairs, no scale
+_ALIGN
+_non
+67.6,193.2
+
+_non
+58.4,193.2
+_non
+63.9,216.3
+_non
+76.8,193.2
+_non
+88.6,229.4
+
+_N
+;--- AL3: two pairs, scale
+_ALIGN
+_non
+127.9,192.9
+
+_non
+118.7,192.9
+_non
+124.6,215.8
+_non
+137.1,192.9
+_non
+149.3,228.7
+
+_Y
+;--- AL4: three pairs
+_ALIGN
+_non
+187.4,193.4
+
+_non
+178.2,193.4
+_non
+184.9,216.1
+_non
+196.6,193.4
+_non
+203.7,226.9
+_non
+178.2,205.1
+_non
+176.2,231.4
+;--- AL5: the second source point equal to the first (refused), then 257,192.8
+_ALIGN
+_non
+247.8,192.8
+
+_non
+238.6,192.8
+_non
+244.3,215.9
+_non
+238.6,192.8
+_non
+257,192.8
+_non
+262.7,224.8
+
+_N
+;--- AL6: the second destination point equal to the first (refused), then 322.9,229.6
+_ALIGN
+_non
+307.5,193.1
+
+_non
+298.3,193.1
+_non
+304.8,216.4
+_non
+316.7,193.1
+_non
+304.8,216.4
+_non
+322.9,229.6
+
+_N
+;=== back to the values before the recipe
+_-LAYER
+_U
+MP-LOCK
+
+(setvar "HPNAME" (nth 0 tg-hp))
+(setvar "HPSCALE" (nth 1 tg-hp))
+(setvar "HPANG" (nth 2 tg-hp))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
