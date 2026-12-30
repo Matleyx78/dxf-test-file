@@ -1,0 +1,557 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-misure
+;ID, DIST, AREA and LIST (PT5, PT6), command line versions of AutoCAD 2021
+;(accoreconsole). Millimetres. Nothing is modified: the commands only measure.
+;y 0, objects measured by AREA Object: O1 circle, O2 ellipse, O3 closed
+;  polyline with an arc, O4 open polyline, O5 polyline shaped as an eight,
+;  O6 open spline from fit points, O7 closed spline, O8 hatch between a
+;  rectangle and a circle (the pick is on a hatch line), O9 line, O10 arc,
+;  O11 text.
+;y 45, objects for LIST: L1 elliptical arc, L2 polyline with an arc and
+;  widths, L3 spline by control vertices (PLINE, PEDIT Spline, SPLINE Object),
+;  L4 MTEXT, L5 attribute definition, L6 block MIS-BLK with two attributes,
+;  inserted at scale 1.3 and rotation 12.5 (drawn at 0,150, base 0,150),
+;  L7 linear, L8 angular, L9 radius dimension, L10 SOLID, L11 POINT.
+;y 85: L12 XLINE, L13 RAY, L14 line with its own color 30, linetype DASHED,
+;  linetype scale 0.37, lineweight 0.35 and thickness 2.6.
+;LIST follows each object, selected with Last; at the end LIST of two
+;objects together (O9 and O1), picked after ZOOM Extents.
+;y 105, points only, nothing is drawn: ID of two points (one with Z) and of
+;  the end of O9 with _end; DIST between two oblique points, between two equal
+;  points, Multiple points with three points and Total; AREA from four points
+;  clockwise, the same counterclockwise, from two points (Enter is refused:
+;  the script is suspended, '_RESUME typed at the keyboard, then a third
+;  point).
+;AREA Object on O1..O8, then O9, O10 and O11 in one command (refused, the
+;prompt repeats; Enter ends). AREA Add with O3, Subtract with O1 and with
+;three points, Add with three points. AREA cancelled (Esc) after three
+;points: from AutoLISP, (command) with no argument cancels.
+;HPNAME, HPSCALE, HPANG, PLINEWID, TEXTSIZE, CECOLOR, CELTYPE, CELTSCALE,
+;CELWEIGHT and THICKNESS go back to the values of the template.
+CMDECHO
+1
+(setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG")))
+_-LINETYPE
+_L
+DASHED
+acadiso.lin
+
+;=== y 0: objects measured by AREA Object
+;--- O1: circle
+_CIRCLE
+_non
+18.3,14.6
+8.7
+_LIST
+_L
+
+;--- O2: ellipse
+_ELLIPSE
+_C
+_non
+52.4,14.2
+_non
+66.9,14.2
+6.3
+_LIST
+_L
+
+;--- O3: closed polyline with an arc
+_PLINE
+_non
+81.3,5.4
+_non
+108.6,5.4
+_A
+_non
+108.6,24.8
+_L
+_non
+81.3,24.8
+_C
+;--- O4: open polyline
+_PLINE
+_non
+124.2,5.8
+_non
+146.7,5.8
+_non
+146.7,23.9
+
+;--- O5: polyline shaped as an eight
+_PLINE
+_non
+160.4,5.2
+_non
+189.8,24.6
+_non
+189.8,5.2
+_non
+160.4,24.6
+_C
+;--- O6: open spline from fit points
+_SPLINE
+_non
+203.1,6.3
+_non
+213.7,22.9
+_non
+226.4,8.8
+_non
+239.2,23.5
+
+
+
+_LIST
+_L
+
+;--- O7: closed spline
+_SPLINE
+_non
+252.3,7.1
+_non
+266.8,24.3
+_non
+281.4,9.6
+_C
+
+;--- O8: rectangle with a circle inside, hatched between the two (ANSI31, scale 1.3)
+_PLINE
+_non
+296.2,5.3
+_non
+323.7,5.3
+_non
+323.7,24.9
+_non
+296.2,24.9
+_C
+(setq tg-h1 (entlast))
+_CIRCLE
+_non
+309.95,15.1
+5.6
+(setq tg-h2 (entlast))
+_-HATCH
+_P
+ANSI31
+1.3
+0
+_S
+!tg-h1
+!tg-h2
+
+
+_LIST
+_L
+
+;--- O9: line
+_LINE
+_non
+338.4,6.7
+_non
+369.1,21.3
+
+_LIST
+_L
+
+;--- O10: arc
+_ARC
+_non
+381.2,8.4
+_non
+394.6,21.7
+_non
+408.3,9.9
+_LIST
+_L
+
+;--- O11: text
+_TEXT
+_non
+421.5,10.3
+3.2
+0
+Area of a text
+_LIST
+_L
+
+;=== y 45: objects for LIST
+;--- L1: elliptical arc
+_ELLIPSE
+_A
+_C
+_non
+19.6,58.3
+_non
+36.8,58.3
+7.4
+25
+290
+_LIST
+_L
+
+;--- L2: polyline with an arc and widths
+_PLINE
+_non
+52.7,49.6
+_W
+0.7
+1.9
+_non
+71.3,49.6
+_A
+_non
+71.3,66.2
+_L
+_W
+1.9
+0.4
+_non
+52.7,66.2
+
+(setvar "PLINEWID" 0.0)
+_LIST
+_L
+
+;--- L3: spline by control vertices
+_PLINE
+_non
+86.4,50.2
+_non
+95.8,67.4
+_non
+108.3,48.9
+_non
+119.7,66.8
+
+_PEDIT
+_L
+_S
+
+_SPLINE
+_O
+_L
+
+_LIST
+_L
+
+;--- L4: MTEXT
+_-MTEXT
+_non
+133.2,66.5
+_H
+2.9
+_W
+38.6
+Measure {\C1;red} words
+second paragraph
+
+_LIST
+_L
+
+;--- L5: attribute definition
+_-ATTDEF
+
+QUOTA
+Level
+12.7
+_non
+181.4,52.6
+2.6
+0
+_LIST
+_L
+
+;--- L6: block MIS-BLK with two attributes, inserted
+_RECTANG
+_non
+0,150
+_non
+21.4,162.6
+(setq tg-b1 (entlast))
+_-ATTDEF
+
+CODE
+Code
+M-41
+_non
+1.8,157.3
+2.3
+0
+(setq tg-b2 (entlast))
+_-ATTDEF
+
+NOTE
+Note
+none
+_non
+1.8,152.4
+1.9
+0
+(setq tg-b3 (entlast))
+_-BLOCK
+MIS-BLK
+_non
+0,150
+!tg-b1
+!tg-b2
+!tg-b3
+
+_-INSERT
+MIS-BLK
+_non
+203.6,49.8
+1.3
+
+12.5
+M-58
+checked
+_LIST
+_L
+
+;--- L7: linear dimension
+_DIMLINEAR
+_non
+241.3,50.4
+_non
+268.9,50.4
+_non
+255.1,44.2
+_LIST
+_L
+
+;--- L8: angular dimension from three points
+_DIMANGULAR
+
+_non
+283.6,50.7
+_non
+309.4,50.7
+_non
+302.8,67.3
+_non
+300.2,58.9
+_LIST
+_L
+
+;--- L9: circle and its radius dimension
+_CIRCLE
+_non
+334.8,58.6
+9.4
+_DIMRADIUS
+_non
+344.2,58.6
+_non
+347.9,66.3
+_LIST
+_L
+
+;--- L10: SOLID
+_SOLID
+_non
+361.2,49.3
+_non
+378.6,50.1
+_non
+362.4,66.7
+_non
+379.9,64.8
+
+_LIST
+_L
+
+;--- L11: POINT
+_POINT
+_non
+394.3,57.6
+_LIST
+_L
+
+;--- L12: XLINE
+_XLINE
+_non
+12.4,84.6
+_non
+41.7,93.2
+
+_LIST
+_L
+
+;--- L13: RAY
+_RAY
+_non
+58.3,85.1
+_non
+83.9,96.4
+
+_LIST
+_L
+
+;--- L14: line with its own color, linetype, linetype scale, lineweight, thickness
+(setvar "CECOLOR" "30")
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 0.37)
+(setvar "CELWEIGHT" 35)
+(setvar "THICKNESS" 2.6)
+_LINE
+_non
+101.6,84.3
+_non
+139.2,97.8
+
+(setvar "CECOLOR" "BYLAYER")
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+(setvar "CELWEIGHT" -1)
+(setvar "THICKNESS" 0.0)
+_LIST
+_L
+
+_ZOOM
+_E
+;--- two objects together: O9 and O1
+_LIST
+_non
+353.75,14.0
+_non
+27.0,14.6
+
+;=== ID
+_ID
+_non
+17.3,112.6
+_ID
+_non
+5.6,7.8,9.1
+_ID
+_end
+368.5,21.0
+;=== DIST
+_DIST
+_non
+23.4,108.7
+_non
+61.9,131.2
+_DIST
+_non
+47.3,119.6
+_non
+47.3,119.6
+_DIST
+_non
+72.6,107.3
+_M
+_non
+98.4,107.3
+_non
+98.4,126.9
+_T
+;=== AREA from points
+_AREA
+_non
+112.3,106.4
+_non
+112.3,128.7
+_non
+149.8,128.7
+_non
+149.8,106.4
+
+_AREA
+_non
+112.3,106.4
+_non
+149.8,106.4
+_non
+149.8,128.7
+_non
+112.3,128.7
+
+_AREA
+_non
+161.7,107.2
+_non
+184.3,107.2
+
+_non
+184.3,124.6
+
+;=== AREA Object
+_AREA
+_O
+_non
+27.0,14.6
+_AREA
+_O
+_non
+66.9,14.2
+_AREA
+_O
+_non
+94.9,5.4
+_AREA
+_O
+_non
+135.4,5.8
+_AREA
+_O
+_non
+189.8,14.9
+_AREA
+_O
+_non
+203.1,6.3
+_AREA
+_O
+_non
+252.3,7.1
+_AREA
+_O
+_non
+303.0,11.1415
+_AREA
+_O
+_non
+353.75,14.0
+_non
+394.6,21.7
+_non
+422.4,11.2
+
+;=== AREA Add and Subtract
+_AREA
+_A
+_O
+_non
+94.9,5.4
+
+_S
+_O
+_non
+27.0,14.6
+
+_non
+83.6,8.2
+_non
+92.4,8.2
+_non
+92.4,15.7
+
+_A
+_non
+196.3,107.8
+_non
+221.9,107.8
+_non
+221.9,126.4
+
+
+;=== AREA cancelled after three points
+(progn (command "_AREA" "_non" "233.6,108.1" "_non" "258.2,108.1" "_non" "258.2,125.3") (command) (princ))
+(setvar "HPNAME" (nth 0 tg-hp))
+(setvar "HPSCALE" (nth 1 tg-hp))
+(setvar "HPANG" (nth 2 tg-hp))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
