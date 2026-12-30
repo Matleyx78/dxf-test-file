@@ -1,0 +1,918 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG")))
+("ANGLE" 1.0 0.0)
+Command: _-LINETYPE
+Current line type:  "ByLayer"
+Enter an option [?/Create/Load/Set]: _L
+Enter linetype(s) to load: DASHED
+Enter name of linetype file to search <acadiso.lin>: acadiso.lin
+Linetype "DASHED" loaded.
+Enter an option [?/Create/Load/Set]:
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+18.3,14.6
+Specify radius of circle or [Diameter]: 8.7
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  CIRCLE    Layer: "0"
+                            Space: Model space
+                   Handle = 8d
+            center point, X=  18.3000  Y=  14.6000  Z=   0.0000
+            radius    8.7000
+     circumference   54.6637
+              area  237.7871
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+52.4,14.2
+Specify endpoint of axis: _non
+66.9,14.2
+Specify distance to other axis or [Rotation]: 6.3
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  ELLIPSE   Layer: "0"
+                            Space: Model space
+                   Handle = 8e
+                             Area: 286.9845
+                    Circumference: 67.9098
+                           Center: X = 52.4000  , Y = 14.2000  , Z = 0.0000
+                       Major Axis: X = 14.5000  , Y = 0.0000   , Z = 0.0000
+                       Minor Axis: X = 0.0000   , Y = 6.3000   , Z = 0.0000
+                     Radius Ratio: 0.4345
+Command: _PLINE
+Specify start point: _non
+81.3,5.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+108.6,5.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+108.6,24.8
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+81.3,24.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+124.2,5.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+146.7,5.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+146.7,23.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+160.4,5.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+189.8,24.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+189.8,5.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+160.4,24.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _SPLINE
+Specify first point or [Object]: _non
+203.1,6.3
+Specify next point: _non
+213.7,22.9
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+226.4,8.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+239.2,23.5
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  SPLINE    Layer: "0"
+                            Space: Model space
+                   Handle = 92
+                           Length: 60.8707
+                            Order: 4
+                       Properties: Planar, Non-Rational, Non-Periodic
+                 Parametric Range: Start   0.0000
+                                     End  58.1638
+         Number of control points: 6
+                   Control Points: X = 203.1000 , Y = 6.3000   , Z = 0.0000
+                                   X = 206.3946 , Y = 15.3126  , Z = 0.0000
+                                   X = 212.8634 , Y = 33.0085  , Z = 0.0000
+                                   X = 226.7459 , Y = -0.8980  , Z = 0.0000
+                                   X = 235.0117 , Y = 15.2950  , Z = 0.0000
+                                   X = 239.2000 , Y = 23.5000  , Z = 0.0000
+             Number of fit points: 4
+                        User Data: Fit Points
+                                   X = 203.1000 , Y = 6.3000   , Z = 0.0000
+                                   X = 213.7000 , Y = 22.9000  , Z = 0.0000
+                                   X = 226.4000 , Y = 8.8000   , Z = 0.0000
+                                   X = 239.2000 , Y = 23.5000  , Z = 0.0000
+              Fit point tolerance: 1.0000E-10
+Command: _SPLINE
+Specify first point or [Object]: _non
+252.3,7.1
+Specify next point: _non
+266.8,24.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+281.4,9.6
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _PLINE
+Specify start point: _non
+296.2,5.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+323.7,5.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+323.7,24.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+296.2,24.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: (setq tg-h1 (entlast))
+<Entity name: 2c03f54e9c0>
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+309.95,15.1
+Specify radius of circle or [Diameter] <8.7000>: 5.6
+Command: (setq tg-h2 (entlast))
+<Entity name: 2c03f54e9d0>
+Command: _-HATCH
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANGLE>: ANSI31
+Specify a scale for the pattern <1.0000>: 1.3
+Specify an angle for the pattern <0>: 0
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: !tg-h1
+<Entity name: 2c03f54e9c0>
+1 found
+Select objects: !tg-h2
+<Entity name: 2c03f54e9d0>
+1 found, 2 total
+Select objects:
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  HATCH     Layer: "0"
+                            Space: Model space
+                   Handle = 98
+                 Hatch pattern ANSI31
+                 Annotative: No
+                 Hatch scale    1.3000
+                 Hatch angle      0
+                 Associative
+                 Area      440.4797
+                 Origin    X=   0.0000  Y=   0.0000  Z=   0.0000
+Command: _LINE
+Specify first point: _non
+338.4,6.7
+Specify next point or [Undo]: _non
+369.1,21.3
+Specify next point or [Undo]:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  LINE      Layer: "0"
+                            Space: Model space
+                   Handle = 9b
+              from point, X= 338.4000  Y=   6.7000  Z=   0.0000
+                to point, X= 369.1000  Y=  21.3000  Z=   0.0000
+          Length =  33.9949,  Angle in XY Plane =     25
+                  Delta X =  30.7000, Delta Y =   14.6000, Delta Z =   0.0000
+Command: _ARC
+Specify start point of arc or [Center]: _non
+381.2,8.4
+Specify second point of arc or [Center/End]: _non
+394.6,21.7
+Specify end point of arc: _non
+408.3,9.9
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  ARC       Layer: "0"
+                            Space: Model space
+                   Handle = 9c
+            center point, X= 394.8087  Y=   8.0893  Z=   0.0000
+            radius   13.6123
+             start angle      8
+               end angle    179
+            length   40.6374
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+421.5,10.3
+Specify height <2.5000>: 3.2
+Specify rotation angle of text <0>: 0
+Enter text: Area of a text
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  TEXT      Layer: "0"
+                            Space: Model space
+                   Handle = 9d
+             Style = "Standard"
+        Annotative: No
+             Font file = txt
+             start point, X= 421.5000  Y=  10.3000  Z=   0.0000
+            height    3.2000
+              text Area of a text
+          rotation angle      0
+             width scale factor    1.0000
+         obliquing angle      0
+        generation normal
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+19.6,58.3
+Specify endpoint of axis: _non
+36.8,58.3
+Specify distance to other axis or [Rotation]: 7.4
+Specify start angle or [Parameter]: 25
+Specify end angle or [Parameter/Included angle]: 290
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  ELLIPSE   Layer: "0"
+                            Space: Model space
+                   Handle = 9e
+                           Length: 54.7470
+                           Center: X = 19.6000  , Y = 58.3000  , Z = 0.0000
+                       Major Axis: X = 17.2000  , Y = 0.0000   , Z = 0.0000
+                       Minor Axis: X = 0.0000   , Y = 7.4000   , Z = 0.0000
+                      Start Point: X = 31.2634  , Y = 63.7387  , Z = 0.0000
+                        End Point: X = 22.2610  , Y = 50.9891  , Z = 0.0000
+                      Start Angle: 25
+                        End Angle: 290
+                     Radius Ratio: 0.4302
+Command: _PLINE
+Specify start point: _non
+52.7,49.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <0.0000>: 0.7
+Specify ending width <0.7000>: 1.9
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+71.3,49.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+71.3,66.2
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <1.9000>: 1.9
+Specify ending width <1.9000>: 0.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+52.7,66.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: (setvar "PLINEWID" 0.0)
+0.0
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  LWPOLYLINE  Layer: "0"
+                            Space: Model space
+                   Handle = 9f
+              Open
+              area   416.9722
+            length   63.2752
+          at point  X=  52.7000  Y=  49.6000  Z=   0.0000
+    starting width    0.7000
+      ending width    1.9000
+          at point  X=  71.3000  Y=  49.6000  Z=   0.0000
+    starting width    1.9000
+      ending width    1.9000
+             bulge    1.0000
+            center  X=  71.3000  Y=  57.9000  Z=   0.0000
+            radius    8.3000
+       start angle       270
+         end angle        90
+          at point  X=  71.3000  Y=  66.2000  Z=   0.0000
+    starting width    1.9000
+      ending width    0.4000
+          at point  X=  52.7000  Y=  66.2000  Z=   0.0000
+Command: _PLINE
+Specify start point: _non
+86.4,50.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+95.8,67.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+108.3,48.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+119.7,66.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  SPLINE    Layer: "0"
+                            Space: Model space
+                   Handle = af
+                           Length: 39.8605
+                            Order: 4
+                       Properties: Planar, Non-Rational, Non-Periodic
+                 Parametric Range: Start   0.0000
+                                     End   1.0000
+         Number of control points: 4
+                   Control Points: X = 86.4000  , Y = 50.2000  , Z = 0.0000
+                                   X = 95.8000  , Y = 67.4000  , Z = 0.0000
+                                   X = 108.3000 , Y = 48.9000  , Z = 0.0000
+                                   X = 119.7000 , Y = 66.8000  , Z = 0.0000
+Command: _-MTEXT
+Current text style:  "Standard"  Text height:  3.2  Annotative:  No
+Specify first corner: _non
+133.2,66.5
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _H
+Specify height <3.2>: 2.9
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _W
+Specify width: 38.6
+MText: Measure {\C1;red} words
+MText: second paragraph
+MText:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+CoreHeartBeat
+                  MTEXT     Layer: "0"
+                            Space: Model space
+                   Handle = b0
+             Style = "Standard"
+        Annotative: No
+Location:        X= 133.2000  Y=  66.5000  Z=   0.0000
+Width:             38.6000
+Normal:          X=   0.0000  Y=   0.0000  Z=   1.0000
+Rotation:                0
+Text height:        2.9000
+Line spacing:    Multiple (1x =    4.8333)
+Attachment:      TopLeft
+Flow direction:  ByStyle
+Contents:        Measure {\C1;red} words\Psecond paragraph
+Command: _-ATTDEF
+Current attribute modes:
+Invisible=N  Constant=N  Verify=N  Preset=N  Lock position=Y  Annotative=N  Multiple line=N
+Enter an option to change [Invisible/Constant/Verify/Preset/Lock position/Annotative/Multiple lines] <done>:
+Enter attribute tag name: QUOTA
+Enter attribute prompt: Level
+Enter default attribute value: 12.7
+Current text style:  "Standard"  Text height:  2.9000  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+181.4,52.6
+Specify height <2.9000>: 2.6
+Specify rotation angle of text <0>: 0
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  ATTRIBUTE DEFINITION  Layer: "0"
+                            Space: Model space
+                   Handle = b1
+             Style = "Standard"
+        Annotative: No
+             Font file = txt
+             start point, X= 181.4000  Y=  52.6000  Z=   0.0000
+            height    2.6000
+           default 12.7
+            prompt Level
+               tag QUOTA
+          rotation angle      0
+             width scale factor    1.0000
+         obliquing angle      0
+             flags normal
+        generation normal
+Command: _RECTANG
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: _non
+0,150
+Specify other corner point or [Area/Dimensions/Rotation]: _non
+21.4,162.6
+Command: (setq tg-b1 (entlast))
+<Entity name: 2c03f54eba0>
+Command: _-ATTDEF
+Current attribute modes:
+Invisible=N  Constant=N  Verify=N  Preset=N  Lock position=Y  Annotative=N  Multiple line=N
+Enter an option to change [Invisible/Constant/Verify/Preset/Lock position/Annotative/Multiple lines] <done>:
+Enter attribute tag name: CODE
+Enter attribute prompt: Code
+Enter default attribute value: M-41
+Current text style:  "Standard"  Text height:  2.6000  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+1.8,157.3
+Specify height <2.6000>: 2.3
+Specify rotation angle of text <0>: 0
+Command: (setq tg-b2 (entlast))
+<Entity name: 2c03f54ebb0>
+Command: _-ATTDEF
+Current attribute modes:
+Invisible=N  Constant=N  Verify=N  Preset=N  Lock position=Y  Annotative=N  Multiple line=N
+Enter an option to change [Invisible/Constant/Verify/Preset/Lock position/Annotative/Multiple lines] <done>:
+Enter attribute tag name: NOTE
+Enter attribute prompt: Note
+Enter default attribute value: none
+Current text style:  "Standard"  Text height:  2.3000  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+1.8,152.4
+Specify height <2.3000>: 1.9
+Specify rotation angle of text <0>: 0
+Command: (setq tg-b3 (entlast))
+<Entity name: 2c03f54ebc0>
+Command: _-BLOCK
+Enter block name or [?]: MIS-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,150
+Select objects: !tg-b1
+<Entity name: 2c03f54eba0>
+1 found
+Select objects: !tg-b2
+<Entity name: 2c03f54ebb0>
+1 found, 2 total
+Select objects: !tg-b3
+<Entity name: 2c03f54ebc0>
+1 found, 3 total
+Select objects:
+Command: _-INSERT
+Enter block name or [?]: MIS-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+203.6,49.8
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1.3
+Enter Y scale factor <use X scale factor>:
+Specify rotation angle <0>: 12.5
+Enter attribute values
+Code <M-41>: M-58
+Note <none>: checked
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  BLOCK REFERENCE  Layer: "0"
+                            Space: Model space
+                   Handle = bb
+       Block Name: "MIS-BLK"
+                at point, X= 203.6000  Y=  49.8000  Z=   0.0000
+   X scale factor:    1.3000
+   Y scale factor:    1.3000
+   rotation angle:     13
+   Z scale factor:    1.3000
+         InsUnits: Millimeters
+  Unit conversion:    1.0000
+  Scale uniformly: No
+  Allow exploding: Yes
+                  ATTRIBUTE  Layer: "0"
+                            Space: Model space
+                   Handle = bd
+             Style = "Standard"
+        Annotative: No
+             Font file = txt
+             start point, X= 203.8305  Y=  59.5715  Z=   0.0000
+            height    2.9900
+             value M-58
+               tag CODE
+          rotation angle     13
+             width scale factor    1.0000
+         obliquing angle      0
+             flags normal
+        generation normal
+                  ATTRIBUTE  Layer: "0"
+                            Space: Model space
+                   Handle = be
+             Style = "Standard"
+        Annotative: No
+             Font file = txt
+             start point, X= 205.2092  Y=  53.3525  Z=   0.0000
+            height    2.4700
+             value checked
+               tag NOTE
+          rotation angle     13
+             width scale factor    1.0000
+         obliquing angle      0
+             flags normal
+        generation normal
+                  END SEQUENCE  Layer: "0"
+                            Space: Model space
+                   Handle = bc
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+241.3,50.4
+Specify second extension line origin: _non
+268.9,50.4
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+255.1,44.2
+Dimension text = 27.6
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  DIMENSION  Layer: "0"
+                            Space: Model space
+                   Handle = bf
+associative: no
+type: horizontal
+1st extension  defining point: X= 241.3000  Y=  50.4000  Z=   0.0000
+2nd extension  defining point: X= 268.9000  Y=  50.4000  Z=   0.0000
+dimension line defining point: X= 268.9000  Y=  44.2000  Z=   0.0000
+default text position: X= 255.1000  Y=  46.2833  Z=   0.0000
+default text
+dimension style: "ISO-25"
+Annotative: No
+Command: _DIMANGULAR
+Select arc, circle, line, or <specify vertex>:
+Specify angle vertex: _non
+283.6,50.7
+Specify first angle endpoint: _non
+309.4,50.7
+Specify second angle endpoint: _non
+302.8,67.3
+Non-associative dimension created.
+Specify dimension arc line location or [Mtext/Text/Angle/Quadrant]: _non
+300.2,58.9
+Dimension text = 41
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  DIMENSION  Layer: "0"
+                            Space: Model space
+                   Handle = cd
+associative: no
+type: arc
+1st extension defining point: X= 309.4000  Y=  50.7000  Z=   0.0000
+2nd extension defining point: X= 302.8000  Y=  67.3000  Z=   0.0000
+arc center    defining point: X= 283.6000  Y=  50.7000  Z=   0.0000
+dimension arc defining point: X= 301.5946  Y=  55.0585  Z=   0.0000
+default text position: X= 302.7082  Y=  57.8150  Z=   0.0000
+default text
+dimension style: "ISO-25"
+Annotative: No
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+334.8,58.6
+Specify radius of circle or [Diameter] <5.6000>: 9.4
+Command: _DIMRADIUS
+Select arc or circle: _non
+344.2,58.6
+Dimension text = 9.4
+Specify dimension line location or [Mtext/Text/Angle]: _non
+347.9,66.3
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  DIMENSION  Layer: "0"
+                            Space: Model space
+                   Handle = dd
+associative: yes
+type: radial
+center defining point: X= 334.8000  Y=  58.6000  Z=   0.0000
+defining point:        X= 342.9038  Y=  63.3633  Z=   0.0000
+default text position: X= 350.1099  Y=  70.0155  Z=   0.0000
+default text
+dimension style: "ISO-25"
+dimension style overrides:
+ DIMUPT      On
+Annotative: No
+Command: _SOLID
+Specify first point: _non
+361.2,49.3
+Specify second point: _non
+378.6,50.1
+Specify third point: _non
+362.4,66.7
+Specify fourth point or <exit>: _non
+379.9,64.8
+Specify third point:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  SOLID     Layer: "0"
+                            Space: Model space
+                   Handle = ef
+              from point, X= 361.2000  Y=  49.3000  Z=   0.0000
+               and point, X= 378.6000  Y=  50.1000  Z=   0.0000
+                to point, X= 362.4000  Y=  66.7000  Z=   0.0000
+               and point, X= 379.9000  Y=  64.8000  Z=   0.0000
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+394.3,57.6
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  POINT     Layer: "0"
+                            Space: Model space
+                   Handle = f0
+                at point, X= 394.3000  Y=  57.6000  Z=   0.0000
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+12.4,84.6
+Specify through point: _non
+41.7,93.2
+Specify through point:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  XLINE     Layer: "0"
+                            Space: Model space
+                   Handle = f1
+                   base point, X=  12.4000  Y=  84.6000  Z=   0.0000
+                   unit direction, X=   0.9595  Y=   0.2816  Z=   0.0000
+                   angle in XY plane =        16
+Command: _RAY
+Specify start point: _non
+58.3,85.1
+Specify through point: _non
+83.9,96.4
+Specify through point:
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  RAY       Layer: "0"
+                            Space: Model space
+                   Handle = f2
+                   base point, X=  58.3000  Y=  85.1000  Z=   0.0000
+                   unit direction, X=   0.9148  Y=   0.4038  Z=   0.0000
+                   angle in XY plane =        24
+Command: (setvar "CECOLOR" "30")
+"30"
+Command: (setvar "CELTYPE" "DASHED")
+"DASHED"
+Command: (setvar "CELTSCALE" 0.37)
+0.37
+Command: (setvar "CELWEIGHT" 35)
+35
+Command: (setvar "THICKNESS" 2.6)
+2.6
+Command: _LINE
+Specify first point: _non
+101.6,84.3
+Specify next point or [Undo]: _non
+139.2,97.8
+Specify next point or [Undo]:
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: (setvar "CELTYPE" "ByLayer")
+"ByLayer"
+Command: (setvar "CELTSCALE" 1.0)
+1.0
+Command: (setvar "CELWEIGHT" -1)
+-1
+Command: (setvar "THICKNESS" 0.0)
+0.0
+Command: _LIST
+Select objects: _L
+1 found
+Select objects:
+                  LINE      Layer: "0"
+                            Space: Model space
+                   Color: 30    Linetype: "DASHED"
+                   LineWeight: 0.35 mm
+Linetype scaling =    0.3700
+                   Thickness =    2.6000
+                   Handle = f3
+              from point, X= 101.6000  Y=  84.3000  Z=   0.0000
+                to point, X= 139.2000  Y=  97.8000  Z=   0.0000
+          Length =  39.9501,  Angle in XY Plane =     20
+                  Delta X =  37.6000, Delta Y =   13.5000, Delta Z =   0.0000
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _LIST
+Select objects: _non
+353.75,14.0
+1 found
+Select objects: _non
+27.0,14.6
+1 found, 2 total
+Select objects:
+                  LINE      Layer: "0"
+                            Space: Model space
+                   Handle = 9b
+              from point, X= 338.4000  Y=   6.7000  Z=   0.0000
+                to point, X= 369.1000  Y=  21.3000  Z=   0.0000
+          Length =  33.9949,  Angle in XY Plane =     25
+                  Delta X =  30.7000, Delta Y =   14.6000, Delta Z =   0.0000
+                  CIRCLE    Layer: "0"
+                            Space: Model space
+                   Handle = 8d
+            center point, X=  18.3000  Y=  14.6000  Z=   0.0000
+            radius    8.7000
+     circumference   54.6637
+              area  237.7871
+Command: _ID
+Specify point: _non
+17.3,112.6
+ X = 17.3000     Y = 112.6000     Z = 0.0000
+Command: _ID
+Specify point: _non
+5.6,7.8,9.1
+ X = 5.6000     Y = 7.8000     Z = 9.1000
+Command: _ID
+Specify point: _end
+of 368.5,21.0
+ X = 369.1000     Y = 21.3000     Z = 0.0000
+Command: _DIST
+Specify first point: _non
+23.4,108.7
+Specify second point or [Multiple points]: _non
+61.9,131.2
+Distance = 44.5926,  Angle in XY Plane = 30,  Angle from XY Plane = 0
+Delta X = 38.5000,  Delta Y = 22.5000,   Delta Z = 0.0000
+Command: _DIST
+Specify first point: _non
+47.3,119.6
+Specify second point or [Multiple points]: _non
+47.3,119.6
+Distance = 0.0000,  Angle in XY Plane = 0,  Angle from XY Plane = 0
+Delta X = 0.0000,  Delta Y = 0.0000,   Delta Z = 0.0000
+Command: _DIST
+Specify first point: _non
+72.6,107.3
+Specify second point or [Multiple points]: _M
+Specify next point or [Arc/Length/Undo/Total] <Total>: _non
+98.4,107.3
+Distance = 25.8000
+Specify next point or [Arc/Close/Length/Undo/Total] <Total>: _non
+98.4,126.9
+Distance = 45.4000
+Specify next point or [Arc/Close/Length/Undo/Total] <Total>: _T
+Distance = 45.4000
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _non
+112.3,106.4
+Specify next point or [Arc/Length/Undo]: _non
+112.3,128.7
+Specify next point or [Arc/Length/Undo]: _non
+149.8,128.7
+Specify next point or [Arc/Length/Undo/Total] <Total>: _non
+149.8,106.4
+Specify next point or [Arc/Length/Undo/Total] <Total>:
+Area = 836.2500, Perimeter = 119.6000
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _non
+112.3,106.4
+Specify next point or [Arc/Length/Undo]: _non
+149.8,106.4
+Specify next point or [Arc/Length/Undo]: _non
+149.8,128.7
+Specify next point or [Arc/Length/Undo/Total] <Total>: _non
+112.3,128.7
+Specify next point or [Arc/Length/Undo/Total] <Total>:
+Area = 836.2500, Perimeter = 119.6000
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _non
+161.7,107.2
+Specify next point or [Arc/Length/Undo]: _non
+184.3,107.2
+Specify next point or [Arc/Length/Undo]:
+Point or option keyword required.
+Specify next point or [Arc/Length/Undo]: '_RESUME
+Resuming AREA command.
+Specify next point or [Arc/Length/Undo]: _non
+184.3,124.6
+Specify next point or [Arc/Length/Undo/Total] <Total>:
+Area = 196.6200, Perimeter = 68.5223
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+27.0,14.6
+Area = 237.7871, Circumference = 54.6637
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+66.9,14.2
+Area = 286.9845, Perimeter = 67.9098
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+94.9,5.4
+Area = 677.4162, Perimeter = 104.4734
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+135.4,5.8
+Area = 203.6250, Length = 40.6000
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+189.8,14.9
+Area = 285.1800, Perimeter = 109.2477
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+203.1,6.3
+Area = 251.5595, Length = 60.8707
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+252.3,7.1
+Area = 512.1516, Perimeter = 82.4953
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+303.0,11.1415
+Area = 440.4797, Perimeter = 129.3858
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _O
+Select objects: _non
+353.75,14.0
+Selected object does not have an area
+Select objects: _non
+394.6,21.7
+Selected object does not have an area
+Select objects: _non
+422.4,11.2
+Selected object does not have an area
+Select objects:
+Command: _AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _A
+Specify first corner point or [Object/Subtract area]: _O
+(ADD mode) Select objects: _non
+94.9,5.4
+Area = 677.4162, Perimeter = 104.4734
+Total area = 677.4162
+(ADD mode) Select objects:
+Area = 677.4162, Perimeter = 104.4734
+Total area = 677.4162
+Specify first corner point or [Object/Subtract area]: _S
+Specify first corner point or [Object/Add area]: _O
+(SUBTRACT mode) Select objects: _non
+27.0,14.6
+Area = 237.7871, Circumference = 54.6637
+Total area = 439.6291
+(SUBTRACT mode) Select objects:
+Area = 237.7871, Circumference = 54.6637
+Total area = 439.6291
+Specify first corner point or [Object/Add area]: _non
+83.6,8.2
+ (SUBTRACT mode)Specify next point or [Arc/Length/Undo]: _non
+92.4,8.2
+ (SUBTRACT mode)Specify next point or [Arc/Length/Undo]: _non
+92.4,15.7
+ (SUBTRACT mode)Specify next point or [Arc/Length/Undo/Total] <Total>:
+Area = 33.0000, Perimeter = 27.8624
+Total area = 406.6291
+Specify first corner point or [Object/Add area]: _A
+Specify first corner point or [Object/Subtract area]: _non
+196.3,107.8
+ (ADD mode)Specify next point or [Arc/Length/Undo]: _non
+221.9,107.8
+ (ADD mode)Specify next point or [Arc/Length/Undo]: _non
+221.9,126.4
+ (ADD mode)Specify next point or [Arc/Length/Undo/Total] <Total>:
+Area = 238.0800, Perimeter = 75.8436
+Total area = 644.7091
+Specify first corner point or [Object/Subtract area]:
+Total area = 644.7091
+Command: (progn (command "_AREA" "_non" "233.6,108.1" "_non" "258.2,108.1" "_non" "258.2,125.3") (command) (princ))
+_AREA
+Specify first corner point or [Object/Add area/Subtract area] <Object>: _non 233.6,108.1
+Specify next point or [Arc/Length/Undo]: _non 258.2,108.1
+Specify next point or [Arc/Length/Undo]: _non 258.2,125.3
+Specify next point or [Arc/Length/Undo/Total] <Total>:
+Command:
+Command: (setvar "HPNAME" (nth 0 tg-hp))
+"ANGLE"
+Command: (setvar "HPSCALE" (nth 1 tg-hp))
+1.0
+Command: (setvar "HPANG" (nth 2 tg-hp))
+0.0
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
