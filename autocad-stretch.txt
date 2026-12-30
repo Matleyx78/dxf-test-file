@@ -1,0 +1,1107 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG") (getvar "HPASSOC")))
+("ANGLE" 1.0 0.0 1)
+Command: _RECTANG
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: _non
+0,-60
+Specify other corner point or [Area/Dimensions/Rotation]: _non
+18.6,-49.6
+Command: (setq tg-b1 (entlast))
+<Entity name: 1ee3775a140>
+Command: _-ATTDEF
+Current attribute modes:
+Invisible=N  Constant=N  Verify=N  Preset=N  Lock position=Y  Annotative=N  Multiple line=N
+Enter an option to change [Invisible/Constant/Verify/Preset/Lock position/Annotative/Multiple lines] <done>:
+Enter attribute tag name: REF
+Enter attribute prompt: Reference
+Enter default attribute value: S-07
+Current text style:  "Standard"  Text height:  2.5000  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+1.6,-56.8
+Specify height <2.5000>: 2.4
+Specify rotation angle of text <0>: 0
+Command: (setq tg-b2 (entlast))
+<Entity name: 1ee3775a150>
+Command: _-BLOCK
+Enter block name or [?]: STR-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,-60
+Select objects: !tg-b1
+<Entity name: 1ee3775a140>
+1 found
+Select objects: !tg-b2
+<Entity name: 1ee3775a150>
+1 found, 2 total
+Select objects:
+Command: _LINE
+Specify first point: _non
+8.4,6.3
+Specify next point or [Undo]: _non
+31.7,24.9
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+58.6,7.1
+Specify next point or [Undo]: _non
+79.3,22.8
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+108.2,5.8
+Specify next point or [Undo]: _non
+139.6,29.3
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+163.4,8.2
+Specify next point or [Undo]: _non
+188.9,21.7
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+212.6,9.4
+Specify next point or [Undo]: _non
+236.3,20.7
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+12.7,58.3
+Specify second point of arc or [Center/End]: _non
+27.4,71.6
+Specify end point of arc: _non
+41.2,57.9
+Command: _ARC
+Specify start point of arc or [Center]: _non
+62.3,58.6
+Specify second point of arc or [Center/End]: _non
+76.8,72.1
+Specify end point of arc: _non
+91.4,59.2
+Command: _ARC
+Specify start point of arc or [Center]: _non
+112.8,59.1
+Specify second point of arc or [Center/End]: _non
+127.3,74.6
+Specify end point of arc: _non
+141.9,58.7
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+181.3,64.2
+Specify endpoint of axis: _non
+199.6,64.2
+Specify distance to other axis or [Rotation]: 8.7
+Specify start angle or [Parameter]: 20
+Specify end angle or [Parameter/Included angle]: 250
+Command: _SPLINE
+Specify first point or [Object]: _non
+224.6,57.4
+Specify next point: _non
+236.2,73.8
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+249.7,60.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+262.1,74.9
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _PLINE
+Specify start point: _non
+284.3,58.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+293.9,75.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+307.4,56.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+319.6,74.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PEDIT
+Select polyline or [Multiple]: _L
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]: _S
+Enter an option [Close/Join/Width/Edit vertex/Fit/Spline/Decurve/Ltype gen/Reverse/Undo]:
+Command: _SPLINE
+Specify first point or [Object]: _O
+Select objects to convert to splines ..
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+9.6,106.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+31.8,106.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+31.8,127.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.2,133.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+58.3,107.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+81.6,107.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+81.6,129.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+60.9,129.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+108.7,106.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+134.2,106.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+134.2,130.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+108.7,130.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+158.4,107.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+183.9,107.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+183.9,131.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+158.4,131.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+208.6,108.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <0.0000>: 0.6
+Specify ending width <0.6000>: 1.7
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+229.4,108.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+229.4,128.9
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <1.7000>: 1.7
+Specify ending width <1.7000>: 0.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+211.3,128.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: (setvar "PLINEWID" 0.0)
+0.0
+Command: _PLINE
+Specify start point: _non
+258.2,107.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+281.7,107.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+281.7,130.3
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+258.2,130.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+18.6,168.4
+Specify radius of circle or [Diameter]: 9.3
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+58.7,168.9
+Specify radius of circle or [Diameter] <9.3000>: 9.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+104.3,168.2
+Specify endpoint of axis: _non
+119.8,168.2
+Specify distance to other axis or [Rotation]: 6.4
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+152.6,168.7
+Specify endpoint of axis: _non
+167.9,168.7
+Specify distance to other axis or [Rotation]: 6.7
+Command: _SOLID
+Specify first point: _non
+188.4,159.3
+Specify second point: _non
+206.7,160.2
+Specify third point: _non
+189.6,177.8
+Specify fourth point or <exit>: _non
+207.9,176.1
+Specify third point:
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.4000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+226.3,163.7
+Specify height <2.4000>: 3.4
+Specify rotation angle of text <0>: 0
+Enter text: Stretch
+Command: _TEXT
+Current text style:  "Standard"  Text height:  3.4000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _J
+Enter an option [Left/Center/Right/Align/Middle/Fit/TL/TC/TR/ML/MC/MR/BL/BC/BR]: _F
+Specify first endpoint of text baseline: _non
+252.4,163.2
+Specify second endpoint of text baseline: _non
+283.7,163.2
+Specify height <3.4000>: 3.1
+Enter text: Fit text
+Command: _-MTEXT
+Current text style:  "Standard"  Text height:  3.1  Annotative:  No
+Specify first corner: _non
+302.6,178.4
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _H
+Specify height <3.1>: 2.8
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _W
+Specify width: 31.4
+MText: Stretch of a paragraph text
+MText:
+Command: _-INSERT
+Enter block name or [?]: STR-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+346.8,161.3
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1
+Enter Y scale factor <use X scale factor>:
+Specify rotation angle <0>: 0
+Enter attribute values
+Reference <S-07>: S-19
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+384.2,168.6
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+12.3,206.7
+Specify second extension line origin: _non
+41.8,206.7
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+27.1,217.4
+Dimension text = 29.5
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+62.7,206.2
+Specify second extension line origin: _non
+98.4,206.2
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+80.6,218.9
+Dimension text = 35.7
+Command: _DIMALIGNED
+Specify first extension line origin or <select object>: _non
+118.6,205.9
+Specify second extension line origin: _non
+149.3,221.4
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle]: _non
+128.2,222.6
+Dimension text = 34.39
+Command: _DIMANGULAR
+Select arc, circle, line, or <specify vertex>:
+Specify angle vertex: _non
+178.4,206.3
+Specify first angle endpoint: _non
+209.6,206.3
+Specify second angle endpoint: _non
+201.7,229.8
+Non-associative dimension created.
+Specify dimension arc line location or [Mtext/Text/Angle/Quadrant]: _non
+203.9,216.2
+Dimension text = 45
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+246.7,218.4
+Specify radius of circle or [Diameter] <9.6000>: 10.8
+Command: _DIMRADIUS
+Select arc or circle: _non
+257.5,218.4
+Dimension text = 10.8
+Specify dimension line location or [Mtext/Text/Angle]: _non
+262.9,227.6
+Command: _DIMALIGNED
+Specify first extension line origin or <select object>: _non
+289.3,206.4
+Specify second extension line origin: _non
+321.6,219.8
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle]: _non
+298.4,223.1
+Dimension text = 34.97
+Command: _PLINE
+Specify start point: _non
+12.8,258.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+44.6,258.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+44.6,283.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+12.8,283.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: (setvar "HPASSOC" 1)
+1
+Command: _-HATCH
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANGLE>: ANSI31
+Specify a scale for the pattern <1.0000>: 0.9
+Specify an angle for the pattern <0>: 0
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _PLINE
+Specify start point: _non
+68.4,258.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+99.7,258.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+99.7,284.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+68.4,284.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: (setvar "HPASSOC" 0)
+0
+Command: _-HATCH
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "HPASSOC" (nth 3 tg-hp))
+1
+Command: _LINE
+Specify first point: _non
+9.3,314.6
+Specify next point or [Undo]: _non
+48.7,331.2
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+72.4,315.3
+Specify next point or [Undo]: _non
+104.9,329.7
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+118.3,314.8
+Specify next point or [Undo]: _non
+149.6,330.4
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+172.6,313.8
+Specify next point or [Undo]: _non
+203.4,319.4
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+172.6,329.6
+Specify next point or [Undo]: _non
+203.4,335.2
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+232.7,319.4
+Specify next point or [Undo]: _non
+251.3,328.8
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+244.6,311.3
+Specify next point or [Undo]: _non
+281.9,336.6
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+304.2,315.7
+Specify next point or [Undo]: _non
+336.8,330.3
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: _COPY
+Select objects: _ALL
+46 found
+Select objects:
+Specify base point or [Displacement/Multiple] <Displacement>: _non
+0,347.5
+Specify second point or [Array] <use first point as displacement>:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+512.3,14.6
+Specify through point: _non
+518.9,87.2
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+602.3,14.6
+Specify through point: _non
+608.9,87.2
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+543.7,21.4
+Specify through point: _non
+549.2,93.8
+Specify through point:
+Command: _XLINE
+Specify a point or [Hor/Ver/Ang/Bisect/Offset]: _non
+633.7,21.4
+Specify through point: _non
+639.2,93.8
+Specify through point:
+Command: _RAY
+Specify start point: _non
+570.4,22.7
+Specify through point: _non
+574.1,71.9
+Specify through point:
+Command: _RAY
+Specify start point: _non
+660.4,22.7
+Specify through point: _non
+664.1,71.9
+Specify through point:
+Command: _RAY
+Specify start point: _non
+685.3,24.9
+Specify through point: _non
+689.7,76.2
+Specify through point:
+Command: _RAY
+Specify start point: _non
+775.3,24.9
+Specify through point: _non
+779.7,76.2
+Specify through point:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,335.5
+Specify opposite corner: _non
+440,392.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+26.2,367.1
+Specify opposite corner: _non
+37.3,377.9
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+53.1,350.4
+Specify opposite corner: _non
+84.8,374.9
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+118.4,357.7
+Specify opposite corner: _non
+129.7,372.1
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+179.3,362
+Specify opposite corner: _non
+188.9,375.3
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+207.4,352.3
+Specify opposite corner: _non
+218.1,361.7
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,387.5
+Specify opposite corner: _non
+440,444.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+7.3,400.6
+Specify opposite corner: _non
+17.9,410.9
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+86.2,401.8
+Specify opposite corner: _non
+96.7,412
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+107.2,401.1
+Specify opposite corner: _non
+147.4,412.3
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+190.6,412.7
+Specify opposite corner: _non
+200.9,421.8
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+256.8,417.1
+Specify opposite corner: _non
+267.4,427.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+279.1,400.9
+Specify opposite corner: _non
+289.2,410.6
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,439.5
+Specify opposite corner: _non
+440,496.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+8.9,476.1
+Specify opposite corner: _non
+19.4,486.7
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+76.4,450.1
+Specify opposite corner: _non
+87.1,482.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+129.3,472.9
+Specify opposite corner: _non
+139.6,483.3
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+178.6,449.9
+Specify opposite corner: _non
+189.3,484
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+224.1,471.2
+Specify opposite corner: _non
+234.8,481.7
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+276.4,449.8
+Specify opposite corner: _non
+297.6,483.1
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,490.5
+Specify opposite corner: _non
+440,547.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+13.2,510.6
+Specify opposite corner: _non
+31.4,521.1
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+63.4,508.7
+Specify opposite corner: _non
+73.8,524
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+99.1,510.9
+Specify opposite corner: _non
+124.6,520.7
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+158.3,507.9
+Specify opposite corner: _non
+172.5,524.4
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+201.4,502.6
+Specify opposite corner: _non
+212.3,513.1
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+221.2,506.4
+Specify opposite corner: _non
+232.6,516.8
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+278.2,505.9
+Specify opposite corner: _non
+289.1,516.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+297.3,520.1
+Specify opposite corner: _non
+308.4,531
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+341.4,503.7
+Specify opposite corner: _non
+352.7,514.3
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+379.1,510.9
+Specify opposite corner: _non
+389.6,521.4
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,540.5
+Specify opposite corner: _non
+440,597.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+36.4,549.3
+Specify opposite corner: _non
+47.2,558.8
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+74.3,563.7
+Specify opposite corner: _non
+86.8,573.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+144.1,563.8
+Specify opposite corner: _non
+154.8,574.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+196.2,572.1
+Specify opposite corner: _non
+207.3,582.6
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+252.3,567.9
+Specify opposite corner: _non
+268.4,580.2
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Dimension disassociated.
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+295.6,567.8
+Specify opposite corner: _non
+306.4,577.7
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,594.5
+Specify opposite corner: _non
+440,651.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+39.2,600.9
+Specify opposite corner: _non
+50.3,636.4
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+94.3,601.2
+Specify opposite corner: _non
+105.4,637.1
+2 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,647.5
+Specify opposite corner: _non
+440,704.5
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+4.1,656.9
+Specify opposite corner: _non
+14.6,667.3
+1 found
+Select objects: _C
+Specify first corner: _non
+43.4,673.6
+Specify opposite corner: _non
+53.9,683.9
+1 found (1 duplicate), 1 total
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+144.3,672.7
+Specify opposite corner: _non
+154.8,683.1
+1 found
+Select objects: _non
+88.65,670
+1 found, 2 total
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+198.2,656.6
+Specify opposite corner: _non
+208.7,687.4
+2 found
+Select objects: _R
+Remove objects: _non
+188,679.9
+1 found, 1 removed, 1 total
+Remove objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _non
+228.1,661.7
+Specify opposite corner: _non
+256.8,680.9
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: (sssetfirst nil (ssget "_C" (list 331.4 672.6) (list 342.2 683.1)))
+(nil <Selection set: 2a>)
+Command: _STRETCH
+1 found
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+590,-5
+Specify opposite corner: _non
+800,115
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+597.1,9.4
+Specify opposite corner: _non
+607.6,19.8
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+631.2,54.7
+Specify opposite corner: _non
+642.1,65.3
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+655.2,17.5
+Specify opposite corner: _non
+665.8,27.9
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: _STRETCH
+Select objects to stretch by crossing-window or crossing-polygon...
+Select objects: _C
+Specify first corner: _non
+773.1,54.6
+Specify opposite corner: _non
+783.9,65.2
+1 found
+Select objects:
+Specify base point or [Displacement]: _non
+23.7,11.3
+Specify second point or <use first point as displacement>:
+Command: (setvar "HPNAME" (nth 0 tg-hp))
+"ANGLE"
+Command: (setvar "HPSCALE" (nth 1 tg-hp))
+1.0
+Command: (setvar "HPANG" (nth 2 tg-hp))
+0.0
+Command: (setvar "HPASSOC" (nth 3 tg-hp))
+1
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
