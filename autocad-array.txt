@@ -1,0 +1,350 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (princ (getenv "MaxArray"))
+100000"100000"
+Command: _RECTANG
+Specify first corner point or [Chamfer/Elevation/Fillet/Thickness/Width]: _non
+0,-40
+Specify other corner point or [Area/Dimensions/Rotation]: _non
+6.2,-36.6
+Command: (setq tg-b1 (entlast))
+<Entity name: 15d881d8940>
+Command: _LINE
+Specify first point: _non
+0,-40
+Specify next point or [Undo]: _non
+6.2,-36.6
+Specify next point or [Undo]:
+Command: (setq tg-b2 (entlast))
+<Entity name: 15d881d8950>
+Command: _-BLOCK
+Enter block name or [?]: ARR-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,-40
+Select objects: !tg-b1
+<Entity name: 15d881d8940>
+1 found
+Select objects: !tg-b2
+<Entity name: 15d881d8950>
+1 found, 2 total
+Select objects:
+Command: _PLINE
+Specify start point: _non
+8.3,6.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+14.9,6.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.9,10.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 3
+Enter the number of columns (|||) <1> 4
+Enter the distance between rows or specify unit cell (---): 9.3
+Specify the distance between columns (|||): 14.7
+Command: _PLINE
+Specify start point: _non
+130.6,40.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+137.2,40.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+137.2,43.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 3
+Enter the number of columns (|||) <1> 4
+Enter the distance between rows or specify unit cell (---): -8.6
+Specify the distance between columns (|||): -13.4
+Command: _LINE
+Specify first point: _non
+158.4,7.3
+Specify next point or [Undo]: _non
+164.8,13.9
+Specify next point or [Undo]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 1
+Enter the number of columns (|||) <1> 5
+Specify the distance between columns (|||): 11.6
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+232.7,12.6
+Specify radius of circle or [Diameter]: 4.3
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 1
+Enter the number of columns (|||) <1> 1
+One-element array, nothing to do.
+Command: '_RESUME
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+258.3,9.2
+Specify radius of circle or [Diameter] <4.3000>: 3.7
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 2
+Enter the number of columns (|||) <1> 3
+Enter the distance between rows or specify unit cell (---): _non
+258.3,9.2
+Specify opposite corner: _non
+271.9,20.6
+Command: _LINE
+Specify first point: _non
+312.4,6.8
+Specify next point or [Undo]: _non
+318.9,11.2
+Specify next point or [Undo]:
+Command: (setq tg-r1 (entlast))
+<Entity name: 15d881d8bf0>
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+315.6,14.9
+Specify radius of circle or [Diameter] <3.7000>: 1.9
+Command: (setq tg-r2 (entlast))
+<Entity name: 15d881d8c00>
+Command: _-ARRAY
+Select objects: !tg-r1
+<Entity name: 15d881d8bf0>
+1 found
+Select objects: !tg-r2
+<Entity name: 15d881d8c00>
+1 found, 2 total
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _R
+Enter the number of rows (---) <1>: 2
+Enter the number of columns (|||) <1> 3
+Enter the distance between rows or specify unit cell (---): 12.3
+Specify the distance between columns (|||): 15.8
+Command: _LINE
+Specify first point: _non
+48.6,118.7
+Specify next point or [Undo]: _non
+59.3,122.4
+Specify next point or [Undo]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <R>: _P
+Specify center point of array or [Base]: _non
+36.4,118.7
+Enter the number of items in the array: 5
+Specify the angle to fill (+=ccw, -=cw) <360>: 360
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+Command: _LINE
+Specify first point: _non
+119.2,118.3
+Specify next point or [Undo]: _non
+129.7,121.9
+Specify next point or [Undo]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+106.8,118.3
+Enter the number of items in the array: 5
+Specify the angle to fill (+=ccw, -=cw) <360>: 360
+Rotate arrayed objects? [Yes/No] <Y>: _N
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+193.6,117.9
+Specify radius of circle or [Diameter] <1.9000>: 4.6
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+176.3,117.9
+Enter the number of items in the array: 4
+Specify the angle to fill (+=ccw, -=cw) <360>: 137
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+259.7,119.4
+Specify height <2.5000>: 2.6
+Specify rotation angle of text <0>: 0
+Enter text: Ab
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+246.2,119.4
+Enter the number of items in the array: 4
+Specify the angle to fill (+=ccw, -=cw) <360>: -90
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.6000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+330.2,119.1
+Specify height <2.6000>: 2.6
+Specify rotation angle of text <0>: 0
+Enter text: Cd
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+316.5,119.1
+Enter the number of items in the array: 4
+Specify the angle to fill (+=ccw, -=cw) <360>: -90
+Rotate arrayed objects? [Yes/No] <Y>: _N
+Command: _-INSERT
+Enter block name or [?]: ARR-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+51.4,218.6
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1
+Enter Y scale factor <use X scale factor>:
+Specify rotation angle <0>: 0
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+36.8,218.6
+Enter the number of items in the array:
+Specify the angle to fill (+=ccw, -=cw) <360>: 150
+Angle between items: 37.5
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+Command: _-INSERT
+Enter block name or [?] <ARR-BLK>: ARR-BLK
+Units: Millimeters   Conversion:    1.0000
+Specify insertion point or [Basepoint/Scale/X/Y/Z/Rotate/Explode/REpeat]: _non
+121.6,218.2
+Enter X scale factor, specify opposite corner, or [Corner/XYZ] <1>: 1
+Enter Y scale factor <use X scale factor>:
+Specify rotation angle <0>: 0
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+106.3,218.2
+Enter the number of items in the array: 3
+Specify the angle to fill (+=ccw, -=cw) <360>: 120
+Rotate arrayed objects? [Yes/No] <Y>: _N
+Command: _PLINE
+Specify start point: _non
+190.4,218.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+197.2,218.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+197.2,222.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+176.9,218.8
+Enter the number of items in the array: 4
+Specify the angle to fill (+=ccw, -=cw) <360>: 137
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+Command: _PLINE
+Specify start point: _non
+260.3,219.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+267.5,219.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+267.5,223.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _B
+Specify the base point of objects: _non
+267.5,223.1
+Specify center point of array: _non
+246.7,218.5
+Enter the number of items in the array: 4
+Specify the angle to fill (+=ccw, -=cw) <360>: 137
+Rotate arrayed objects? [Yes/No] <Y>: _N
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+329.4,216.3
+Specify second extension line origin: _non
+341.8,216.3
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+335.6,222.7
+Dimension text = 12.4
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+316.2,218.9
+Enter the number of items in the array: 3
+Specify the angle to fill (+=ccw, -=cw) <360>: 200
+Rotate arrayed objects? [Yes/No] <Y>: _Y
+CoreHeartBeat
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+399.7,216.1
+Specify second extension line origin: _non
+412.3,216.1
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+406,222.4
+Dimension text = 12.6
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _P
+Specify center point of array or [Base]: _non
+386.4,218.4
+Enter the number of items in the array: 3
+Specify the angle to fill (+=ccw, -=cw) <360>: 200
+Rotate arrayed objects? [Yes/No] <Y>: _N
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+12.6,290.3
+Specify radius of circle or [Diameter] <4.6000>: 0.9
+Command: _-ARRAY
+Select objects: _L
+1 found
+Select objects:
+Enter the type of array [Rectangular/Polar] <P>: _R
+Enter the number of rows (---) <1>: 317
+Enter the number of columns (|||) <1> 317
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
