@@ -1,0 +1,303 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-ciambelle-nuvole
+;DONUT and REVCLOUD (PT12), wide polylines (PT21), command line versions of
+;AutoCAD 2021 (accoreconsole). Millimetres.
+;y 0, DONUT (inside/outside diameter): N1 5/10; N2 0/8; N3 10/5; N4 6/6; N5
+;  3.4/7.2 with three centers in one command; N6 inside -4 (refused: the
+;  script is suspended, '_RESUME typed at the keyboard), then 2.6, outside -9
+;  (refused), then 6.8.
+;y 40, REVCLOUD Object; the object becomes the cloud, its twin 60 higher is
+;  left untouched. Arc length 7 (minimum and maximum): C1 circle, Reverse
+;  direction No; C2 circle, Yes; C3 closed polyline, No; C4 open polyline,
+;  Yes. Arc length 20: C5 circle, No; C6 closed polyline, Yes.
+;  REVCLOUD of the console has no Rectangular and no Polygonal option (type
+;  Freehand only): those cases are not here.
+;y 170, polylines for PT21: W1 constant width 2.4 with a right angle, an
+;  acute angle and a 180 degrees turn; W2 a different width on every segment;
+;  W3 width 1.8 with two arcs; W4 width 1.5 with linetype DASHED, linetype
+;  scale 0.5; W5 an arrow (width 0.9, then 3.8 to 0).
+;REVCLOUD saves its arc lengths and its type in the registry: REVCLOUDMINARCLENGTH,
+;REVCLOUDMAXARCLENGTH and REVCLOUDCREATEMODE go back to the values they had
+;before the recipe; so do PLINEWID, CELTYPE and CELTSCALE.
+CMDECHO
+1
+(setq tg-rc (list (getvar "REVCLOUDMINARCLENGTH") (getvar "REVCLOUDMAXARCLENGTH") (getvar "REVCLOUDCREATEMODE")))
+_-LINETYPE
+_L
+DASHED
+acadiso.lin
+
+;=== y 0: DONUT
+;--- N1: 5/10
+_DONUT
+5
+10
+_non
+12.4,14.7
+
+;--- N2: 0/8
+_DONUT
+0
+8
+_non
+38.6,13.9
+
+;--- N3: 10/5
+_DONUT
+10
+5
+_non
+64.3,14.2
+
+;--- N4: 6/6
+_DONUT
+6
+6
+_non
+91.7,13.6
+
+;--- N5: 3.4/7.2, three centers
+_DONUT
+3.4
+7.2
+_non
+118.3,12.8
+_non
+131.9,15.6
+_non
+146.2,11.7
+
+;--- N6: inside -4 then 2.6, outside -9 then 6.8
+_DONUT
+-4
+2.6
+-9
+6.8
+_non
+172.4,14.1
+
+;=== y 40: REVCLOUD Object; each object is drawn twice, the twin first (60 higher), then the one taken with Last
+;--- C1: circle, arc length 7, Reverse direction No
+_CIRCLE
+_non
+22.6,117.4
+12.3
+_CIRCLE
+_non
+22.6,57.4
+12.3
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;--- C2: circle, arc length 7, Reverse direction Yes
+_CIRCLE
+_non
+58.9,117.1
+12.6
+_CIRCLE
+_non
+58.9,57.1
+12.6
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_Y
+;--- C3: closed polyline, arc length 7, No
+_PLINE
+_non
+84.3,105.2
+_non
+116.9,105.2
+_non
+116.9,129.4
+_non
+84.3,129.4
+_C
+_PLINE
+_non
+84.3,45.2
+_non
+116.9,45.2
+_non
+116.9,69.4
+_non
+84.3,69.4
+_C
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;--- C4: open polyline, arc length 7, Yes
+_PLINE
+_non
+128.4,105.6
+_non
+158.7,105.6
+_non
+158.7,129.8
+
+_PLINE
+_non
+128.4,45.6
+_non
+158.7,45.6
+_non
+158.7,69.8
+
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_Y
+;--- C5: circle, arc length 20, No
+_CIRCLE
+_non
+196.3,121.8
+22.4
+_CIRCLE
+_non
+196.3,61.8
+22.4
+_REVCLOUD
+_A
+20
+20
+_O
+_L
+_N
+;--- C6: closed polyline, arc length 20, Yes
+_PLINE
+_non
+232.6,104.1
+_non
+289.4,104.1
+_non
+289.4,143.7
+_non
+232.6,143.7
+_C
+_PLINE
+_non
+232.6,44.1
+_non
+289.4,44.1
+_non
+289.4,83.7
+_non
+232.6,83.7
+_C
+_REVCLOUD
+_A
+20
+20
+_O
+_L
+_Y
+;=== y 170: wide polylines
+;--- W1: width 2.4, right angle, acute angle, 180 degrees turn
+_PLINE
+_non
+9.4,176.3
+_W
+2.4
+2.4
+_non
+41.7,176.3
+_non
+41.7,198.6
+_non
+22.3,184.9
+_non
+32,191.75
+
+;--- W2: a width on every segment: 0.5 to 3.6, 3.6 to 1.2, 1.2 to 0
+_PLINE
+_non
+62.6,177.4
+_W
+0.5
+3.6
+_non
+88.3,177.4
+_W
+3.6
+1.2
+_non
+88.3,197.8
+_W
+1.2
+0
+_non
+66.9,190.3
+
+;--- W3: width 1.8, line, arc, line, arc
+_PLINE
+_non
+108.4,178.1
+_W
+1.8
+1.8
+_non
+128.7,178.1
+_A
+_non
+128.7,196.4
+_L
+_non
+112.2,196.4
+_A
+_non
+112.2,186.3
+
+;--- W4: width 1.5, linetype DASHED, linetype scale 0.5
+(setvar "CELTYPE" "DASHED")
+(setvar "CELTSCALE" 0.5)
+_PLINE
+_non
+150.3,177.6
+_W
+1.5
+1.5
+_non
+181.9,177.6
+_non
+181.9,197.2
+_non
+158.6,188.7
+
+(setvar "CELTYPE" "ByLayer")
+(setvar "CELTSCALE" 1.0)
+;--- W5: arrow, width 0.9, then 3.8 to 0
+_PLINE
+_non
+201.4,187.3
+_W
+0.9
+0.9
+_non
+226.8,187.3
+_W
+3.8
+0
+_non
+237.4,187.3
+
+;=== back to the values before the recipe
+(setvar "PLINEWID" 0.0)
+(setvar "REVCLOUDMINARCLENGTH" (min (nth 0 tg-rc) (getvar "REVCLOUDMAXARCLENGTH")))
+(setvar "REVCLOUDMAXARCLENGTH" (nth 1 tg-rc))
+(setvar "REVCLOUDMINARCLENGTH" (nth 0 tg-rc))
+(setvar "REVCLOUDCREATEMODE" (nth 2 tg-rc))
+_ZOOM
+_E
