@@ -1,0 +1,819 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-hp (list (getvar "HPNAME") (getvar "HPSCALE") (getvar "HPANG")))
+("ANGLE" 1.0 0.0)
+Command: _-LINETYPE
+Current line type:  "ByLayer"
+Enter an option [?/Create/Load/Set]: _L
+Enter linetype(s) to load: DASHED
+Enter name of linetype file to search <acadiso.lin>: acadiso.lin
+Linetype "DASHED" loaded.
+Enter an option [?/Create/Load/Set]:
+Command: _-LAYER
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: _N
+Enter name list for new layer(s): MP-SRC,MP-LOCK
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: _C
+New color [Truecolor/COlorbook] : 71
+Enter name list of layer(s) for color 71 <0>: MP-SRC
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: _C
+New color [Truecolor/COlorbook] : 2
+Enter name list of layer(s) for color 2 (yellow) <0>: MP-LOCK
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]:
+Command: _-STYLE
+Enter name of text style or [?] <Standard>: MP-A
+New style.
+Specify font name or font filename (for SHX) <txt>: arial.ttf
+Specify height of text or [Annotative] <0.0000>: 0
+Specify width factor <1.0000>: 0.85
+Specify obliquing angle <0>: 10
+Display text backwards? [Yes/No] <No>: _N
+Display text upside-down? [Yes/No] <No>: _N
+"MP-A" is now the current text style.
+Command: _-STYLE
+Enter name of text style or [?] <MP-A>: MP-B
+New style.
+Specify font name or font filename (for SHX) <txt>: times.ttf
+Specify height of text or [Annotative] <0.0000>: 0
+Specify width factor <1.0000>: 1.1
+Specify obliquing angle <0>: 0
+Display text backwards? [Yes/No] <No>: _N
+Display text upside-down? [Yes/No] <No>: _N
+"MP-B" is now the current text style.
+Command: TEXTSTYLE
+Enter new value for TEXTSTYLE <"MP-B">: Standard
+Command: (setvar "CLAYER" "MP-SRC")
+"MP-SRC"
+Command: (setvar "CECOLOR" "30")
+"30"
+Command: (setvar "CELTYPE" "DASHED")
+"DASHED"
+Command: (setvar "CELTSCALE" 0.37)
+0.37
+Command: (setvar "CELWEIGHT" 35)
+35
+Command: (setvar "THICKNESS" 2.6)
+2.6
+Command: _LINE
+Specify first point: _non
+8.6,7.4
+Specify next point or [Undo]: _non
+34.9,21.8
+Specify next point or [Undo]:
+Command: (setvar "CLAYER" "0")
+"0"
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: (setvar "CELTYPE" "ByLayer")
+"ByLayer"
+Command: (setvar "CELTSCALE" 1.0)
+1.0
+Command: (setvar "CELWEIGHT" -1)
+-1
+Command: (setvar "THICKNESS" 0.0)
+0.0
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+58.3,15.2
+Specify radius of circle or [Diameter]: 8.4
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+58.3,252.7
+Specify radius of circle or [Diameter] <8.4000>: 8.4
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+78.6,9.3
+Specify height <2.5000>: 2.7
+Specify rotation angle of text <0>: 0
+Enter text: Dest text
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.7000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+78.6,246.8
+Specify height <2.7000>: 2.7
+Specify rotation angle of text <0>: 0
+Enter text: Dest text
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+112.4,8.6
+Specify second extension line origin: _non
+141.7,8.6
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+127.1,19.4
+Dimension text = 29.3
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+112.4,246.1
+Specify second extension line origin: _non
+141.7,246.1
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+127.1,256.9
+Dimension text = 29.3
+Command: (setvar "CLAYER" "MP-SRC")
+"MP-SRC"
+Command: (setvar "CECOLOR" "1")
+"1"
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.7000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _S
+Enter style name or [?] <Standard>: MP-A
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+9.2,56.3
+Specify height <2.5000>: 3.6
+Specify rotation angle of text <0>: 12
+Enter text: Source
+Command: (setvar "CECOLOR" "3")
+"3"
+Command: _-MTEXT
+Current text style:  "MP-A"  Text height:  3.6  Annotative:  No
+Specify first corner: _non
+148.6,69.3
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _S
+Enter style name or [?] <MP-A>: MP-B
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _H
+Specify height <3.6>: 3.1
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _W
+Specify width: 41.3
+MText: Source paragraph
+MText:
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: (setvar "CLAYER" "0")
+"0"
+Command: TEXTSTYLE
+Enter new value for TEXTSTYLE <"MP-B">: Standard
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.7000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+52.7,55.8
+Specify height <2.7000>: 2.4
+Specify rotation angle of text <12>: 0
+Enter text: Dest text 2
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.4000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+52.7,293.3
+Specify height <2.4000>: 2.4
+Specify rotation angle of text <0>: 0
+Enter text: Dest text 2
+Command: _-MTEXT
+Current text style:  "Standard"  Text height:  2.4  Annotative:  No
+Specify first corner: _non
+92.4,68.7
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _H
+Specify height <2.4>: 2.2
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _W
+Specify width: 36.8
+MText: Dest paragraph
+MText:
+Command: _-MTEXT
+Current text style:  "Standard"  Text height:  2.2  Annotative:  No
+Specify first corner: _non
+92.4,306.2
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _H
+Specify height <2.2>: 2.2
+Specify opposite corner or [Height/Justify/Line spacing/Rotation/Style/Width/Columns]: _W
+Specify width: 36.8
+MText: Dest paragraph
+MText:
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.2000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+201.3,56.9
+Specify height <2.2000>: 2.5
+Specify rotation angle of text <0>: 0
+Enter text: Dest text 3
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+201.3,294.4
+Specify height <2.5000>: 2.5
+Specify rotation angle of text <0>: 0
+Enter text: Dest text 3
+Command: DIMCLRT
+Enter new value for DIMCLRT <0>: 5
+Command: DIMTXT
+Enter new value for DIMTXT <2.5000>: 3.35
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+9.7,96.3
+Specify second extension line origin: _non
+38.4,96.3
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+24.1,108.2
+Dimension text = 28.7
+Command: _-DIMSTYLE
+Current dimension style: ISO-25   Annotative: No
+Current dimension overrides:
+ DIMCLRT     5 (blue)
+ DIMTXT      3.3500
+Enter a dimension style option
+[ANnotative/Save/Restore/STatus/Variables/Apply/?] <Restore>: _R
+Enter a dimension style name, [?] or <select dimension>: ISO-25
+Current dimension style: ISO-25   Annotative: No
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+58.9,96.8
+Specify second extension line origin: _non
+91.6,96.8
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+75.3,107.4
+Dimension text = 32.7
+Command: _DIMLINEAR
+Specify first extension line origin or <select object>: _non
+58.9,334.3
+Specify second extension line origin: _non
+91.6,334.3
+Non-associative dimension created.
+Specify dimension line location or
+[Mtext/Text/Angle/Horizontal/Vertical/Rotated]: _non
+75.3,344.9
+Dimension text = 32.7
+Command: (setvar "CECOLOR" "5")
+"5"
+Command: _PLINE
+Specify start point: _non
+118.3,97.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _W
+Specify starting width <0.0000>: 1.4
+Specify ending width <1.4000>: 1.4
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+141.6,97.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+141.6,114.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: (setvar "PLINEWID" 0.0)
+0.0
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: _PLINE
+Specify start point: _non
+162.7,97.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+186.2,97.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+186.2,115.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+162.7,335.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+186.2,335.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+186.2,352.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: (setvar "CLAYER" "MP-LOCK")
+"MP-LOCK"
+Command: _LINE
+Specify first point: _non
+212.4,97.2
+Specify next point or [Undo]: _non
+238.9,111.6
+Specify next point or [Undo]:
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+284.7,104.9
+Specify radius of circle or [Diameter] <8.4000>: 7.6
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+284.7,342.4
+Specify radius of circle or [Diameter] <7.6000>: 7.6
+Command: (setvar "CLAYER" "0")
+"0"
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+258.4,104.6
+Specify radius of circle or [Diameter] <7.6000>: 7.3
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+258.4,342.1
+Specify radius of circle or [Diameter] <7.3000>: 7.3
+Command: _-LAYER
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: _LO
+Enter name list of layer(s) to lock or <select objects>: MP-LOCK
+CoreHeartBeat
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]:
+Command: _PLINE
+Specify start point: _non
+8.4,138.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+34.7,138.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+34.7,160.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+8.4,160.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: (setvar "CECOLOR" "4")
+"4"
+Command: _-HATCH
+Current hatch pattern:  ANGLE
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANGLE>: ANSI31
+Specify a scale for the pattern <1.0000>: 1.3
+Specify an angle for the pattern <0>: 0
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: _PLINE
+Specify start point: _non
+52.3,138.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+78.9,138.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+78.9,160.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+52.3,160.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _-HATCH
+Current hatch pattern:  ANSI31
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI31>: _S
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _PLINE
+Specify start point: _non
+52.3,376.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+78.9,376.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+78.9,398.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+52.3,398.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _-HATCH
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <Solid>: _S
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _PLINE
+Specify start point: _non
+98.6,139.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+124.8,139.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124.8,161.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+98.6,161.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: (setvar "CECOLOR" "6")
+"6"
+Command: _-HATCH
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <Solid>: _S
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: (setvar "CECOLOR" "BYLAYER")
+"BYLAYER"
+Command: _PLINE
+Specify start point: _non
+144.2,138.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+170.9,138.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+170.9,160.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+144.2,160.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _-HATCH
+Current hatch pattern:  _SOLID
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <Solid>: ANSI37
+Specify a scale for the pattern <1.3000>: 0.9
+Specify an angle for the pattern <0>: 0
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _PLINE
+Specify start point: _non
+144.2,375.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+170.9,375.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+170.9,398
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+144.2,398
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _-HATCH
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _P
+Enter a pattern name or [?/Solid/User defined/Gradient] <ANSI37>: ANSI37
+Specify a scale for the pattern <0.9000>: 0.9
+Specify an angle for the pattern <0>: 0
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]: _S
+Select objects: _L
+1 found
+Select objects:
+Current hatch pattern:  ANSI37
+Specify internal point or [Properties/Select objects/draW boundary/remove Boundaries/Advanced/DRaw order/Origin/ANnotative/hatch COlor/LAyer/Transparency]:
+Command: _PLINE
+Specify start point: _non
+9.3,192.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+27.7,192.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+27.7,198.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.6,198.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.6,204.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+9.3,204.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+9.3,430.1
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+27.7,430.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+27.7,436.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.6,436.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+14.6,441.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+9.3,441.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+58.4,193.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+76.8,193.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+76.8,199.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+63.7,199.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+63.7,204.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+58.4,204.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+58.4,430.7
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+76.8,430.7
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+76.8,436.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+63.7,436.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+63.7,442.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+58.4,442.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+118.7,192.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+137.1,192.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+137.1,199.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124,199.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124,204.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+118.7,204.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+118.7,430.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+137.1,430.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+137.1,436.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124,436.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+124,442.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+118.7,442.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+178.2,193.4
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+196.6,193.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+196.6,199.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+183.5,199.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+183.5,205.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+178.2,205.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+178.2,430.9
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+196.6,430.9
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+196.6,437.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+183.5,437.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+183.5,442.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+178.2,442.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+238.6,192.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+257,192.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+257,199
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+243.9,199
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+243.9,204.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+238.6,204.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+238.6,430.3
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+257,430.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+257,436.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+243.9,436.5
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+243.9,442
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+238.6,442
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+298.3,193.1
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+316.7,193.1
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+316.7,199.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+303.6,199.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+303.6,204.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+298.3,204.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+298.3,430.6
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+316.7,430.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+316.7,436.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+303.6,436.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+303.6,442.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+298.3,442.3
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
+Command: (arxload "acmatch.crx")
+"acmatch.crx"
+Command: _MATCHPROP
+Select source object: _non
+21.75,14.6
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+66.7,15.2
+Select destination object(s) or [Settings]: _non
+79.4,10.2
+Select destination object(s) or [Settings]: _non
+127.1,19.4
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+10.2,57.6
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+53.5,56.7
+Select destination object(s) or [Settings]: _non
+93.2,67.5
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+149.6,67.6
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+202.1,57.8
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+24.1,108.2
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+75.3,107.4
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+129.95,97.4
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+174.45,97.9
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+225.65,104.4
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+265.7,104.6
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+21.75,14.6
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+292.3,104.9
+Destination object on a locked layer. Cannot be updated.
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+21,149.4177
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+65.6,149.8
+Select destination object(s) or [Settings]:
+Command: _MATCHPROP
+Select source object: _non
+111.7,150.2
+Current active settings:  Color Layer Ltype Ltscale Lineweight Transparency Thickness PlotStyle Dim Text Hatch Polyline Viewport Table Material Multileader Center object
+Select destination object(s) or [Settings]: _non
+157.5,149.4178
+Select destination object(s) or [Settings]:
+Command: _ALIGN
+Select objects: _non
+18.5,192.6
+1 found
+Select objects:
+Specify first source point: _non
+9.3,192.6
+Specify first destination point: _non
+16.8,214.7
+Specify second source point:
+Command: _ALIGN
+Select objects: _non
+67.6,193.2
+1 found
+Select objects:
+Specify first source point: _non
+58.4,193.2
+Specify first destination point: _non
+63.9,216.3
+Specify second source point: _non
+76.8,193.2
+Specify second destination point: _non
+88.6,229.4
+Specify third source point or <continue>:
+Scale objects based on alignment points? [Yes/No] <N>: _N
+Command: _ALIGN
+Select objects: _non
+127.9,192.9
+1 found
+Select objects:
+Specify first source point: _non
+118.7,192.9
+Specify first destination point: _non
+124.6,215.8
+Specify second source point: _non
+137.1,192.9
+Specify second destination point: _non
+149.3,228.7
+Specify third source point or <continue>:
+Scale objects based on alignment points? [Yes/No] <N>: _Y
+Command: _ALIGN
+Select objects: _non
+187.4,193.4
+1 found
+Select objects:
+Specify first source point: _non
+178.2,193.4
+Specify first destination point: _non
+184.9,216.1
+Specify second source point: _non
+196.6,193.4
+Specify second destination point: _non
+203.7,226.9
+Specify third source point or <continue>: _non
+178.2,205.1
+Specify third destination point: _non
+176.2,231.4
+Command: _ALIGN
+Select objects: _non
+247.8,192.8
+1 found
+Select objects:
+Specify first source point: _non
+238.6,192.8
+Specify first destination point: _non
+244.3,215.9
+Specify second source point: _non
+238.6,192.8
+The first and second source points coincide.
+Specify second source point: _non
+257,192.8
+Specify second destination point: _non
+262.7,224.8
+Specify third source point or <continue>:
+Scale objects based on alignment points? [Yes/No] <N>: _N
+Command: _ALIGN
+Select objects: _non
+307.5,193.1
+1 found
+Select objects:
+Specify first source point: _non
+298.3,193.1
+Specify first destination point: _non
+304.8,216.4
+Specify second source point: _non
+316.7,193.1
+Specify second destination point: _non
+304.8,216.4
+The first and second destination points coincide.
+Specify second destination point: _non
+322.9,229.6
+Specify third source point or <continue>:
+Scale objects based on alignment points? [Yes/No] <N>: _N
+Command: _-LAYER
+Current layer:  "0"
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]: _U
+Enter name list of layer(s) to unlock or <select objects>: MP-LOCK
+Enter an option [?/Make/Set/New/Rename/ON/OFF/Color/Ltype/LWeight/TRansparency/MATerial/Plot/Freeze/Thaw/LOck/Unlock/stAte/Description/rEconcile/Xref]:
+Command: (setvar "HPNAME" (nth 0 tg-hp))
+"ANGLE"
+Command: (setvar "HPSCALE" (nth 1 tg-hp))
+1.0
+Command: (setvar "HPANG" (nth 2 tg-hp))
+0.0
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
