@@ -1,0 +1,744 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-pd (list (getvar "PDMODE") (getvar "PDSIZE")))
+(0 0.0)
+Command: (princ tg-pd)
+(0 0.0)(0 0.0)
+Command: _PLINE
+Specify start point: _non
+0,-30
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+3.6,-28.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+0,-27.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _-BLOCK
+Enter block name or [?]: PT-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,-28.8
+Select objects: _L
+1 found
+Select objects:
+Command: PDSIZE
+Enter new value for PDSIZE <0.0000>: 3.5
+Command: PDSIZE
+Enter new value for PDSIZE <3.5000>: -7
+Command: PDSIZE
+Enter new value for PDSIZE <-7.0000>: 0
+Command: PDMODE
+Enter new value for PDMODE <0>: 0
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+10.3,8.6
+Command: PDMODE
+Enter new value for PDMODE <0>: 1
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=1  PDSIZE=0.0000
+Specify a point: _non
+27.7,8.6
+Command: PDMODE
+Enter new value for PDMODE <1>: 2
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=2  PDSIZE=0.0000
+Specify a point: _non
+45.1,8.6
+Command: PDMODE
+Enter new value for PDMODE <2>: 3
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=3  PDSIZE=0.0000
+Specify a point: _non
+62.5,8.6
+Command: PDMODE
+Enter new value for PDMODE <3>: 4
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=4  PDSIZE=0.0000
+Specify a point: _non
+79.9,8.6
+Command: PDMODE
+Enter new value for PDMODE <4>: 32
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=32  PDSIZE=0.0000
+Specify a point: _non
+97.3,8.6
+Command: PDMODE
+Enter new value for PDMODE <32>: 33
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=33  PDSIZE=0.0000
+Specify a point: _non
+114.7,8.6
+Command: PDMODE
+Enter new value for PDMODE <33>: 34
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=34  PDSIZE=0.0000
+Specify a point: _non
+132.1,8.6
+Command: PDMODE
+Enter new value for PDMODE <34>: 35
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=35  PDSIZE=0.0000
+Specify a point: _non
+149.5,8.6
+Command: PDMODE
+Enter new value for PDMODE <35>: 36
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=36  PDSIZE=0.0000
+Specify a point: _non
+166.9,8.6
+Command: PDMODE
+Enter new value for PDMODE <36>: 64
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=64  PDSIZE=0.0000
+Specify a point: _non
+184.3,8.6
+Command: PDMODE
+Enter new value for PDMODE <64>: 65
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=65  PDSIZE=0.0000
+Specify a point: _non
+201.7,8.6
+Command: PDMODE
+Enter new value for PDMODE <65>: 66
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=66  PDSIZE=0.0000
+Specify a point: _non
+219.1,8.6
+Command: PDMODE
+Enter new value for PDMODE <66>: 67
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=67  PDSIZE=0.0000
+Specify a point: _non
+236.5,8.6
+Command: PDMODE
+Enter new value for PDMODE <67>: 68
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=68  PDSIZE=0.0000
+Specify a point: _non
+253.9,8.6
+Command: PDMODE
+Enter new value for PDMODE <68>: 96
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=96  PDSIZE=0.0000
+Specify a point: _non
+271.3,8.6
+Command: PDMODE
+Enter new value for PDMODE <96>: 97
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=97  PDSIZE=0.0000
+Specify a point: _non
+288.7,8.6
+Command: PDMODE
+Enter new value for PDMODE <97>: 98
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=98  PDSIZE=0.0000
+Specify a point: _non
+306.1,8.6
+Command: PDMODE
+Enter new value for PDMODE <98>: 99
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=99  PDSIZE=0.0000
+Specify a point: _non
+323.5,8.6
+Command: PDMODE
+Enter new value for PDMODE <99>: 100
+Regenerating model.
+Command: _POINT
+Current point modes:  PDMODE=100  PDSIZE=0.0000
+Specify a point: _non
+340.9,8.6
+Command: PDMODE
+Enter new value for PDMODE <100>: 5
+Cannot set PDMODE to that value.
+*Invalid*
+Command: '_RESUME
+Command: PDMODE
+Enter new value for PDMODE <100>: 101
+Requires an integer between 0 and 100.
+Enter new value for PDMODE <100>: '_RESUME
+Resuming SETVAR command.
+Enter new value for PDMODE <100>: 3
+Regenerating model.
+Command: _UCS
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _Z
+Specify rotation angle about Z axis <90>: 30
+Command: _POINT
+Current point modes:  PDMODE=3  PDSIZE=0.0000
+Specify a point: _non
+20.7,31.4
+Command: _UCS
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _W
+Command: (setvar "THICKNESS" 2.6)
+2.6
+Command: _POINT
+Current point modes:  PDMODE=3  PDSIZE=0.0000
+Specify a point: _non
+48.3,38.6
+Command: (setvar "THICKNESS" 0.0)
+0.0
+Command: _POINT
+Current point modes:  PDMODE=3  PDSIZE=0.0000
+Specify a point: _non
+78.4,34.2
+Command: _POINT
+Current point modes:  PDMODE=3  PDSIZE=0.0000
+Specify a point: _non
+128.6,34.8
+Command: _LINE
+Specify first point: _non
+128.6,34.8
+Specify next point or [Undo]: _non
+151.3,33.1
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+8.6,76.4
+Specify next point or [Undo]: _non
+41.3,89.7
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+56.2,77.3
+Specify second point of arc or [Center/End]: _non
+71.4,91.8
+Specify end point of arc: _non
+86.9,78.1
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+112.4,84.6
+Specify radius of circle or [Diameter]: 9.8
+Command: _PLINE
+Specify start point: _non
+133.7,76.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+158.2,76.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+158.2,92.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+141.6,92.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+176.3,77.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+199.8,77.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+199.8,92.6
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+176.3,92.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _CL
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+238.4,84.9
+Specify endpoint of axis: _non
+254.7,84.9
+Specify distance to other axis or [Rotation]: 7.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+283.6,84.3
+Specify endpoint of axis: _non
+299.2,84.3
+Specify distance to other axis or [Rotation]: 7.2
+Specify start angle or [Parameter]: 25
+Specify end angle or [Parameter/Included angle]: 290
+Command: _SPLINE
+Specify first point or [Object]: _non
+318.4,76.9
+Specify next point: _non
+329.7,92.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+343.2,78.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+356.8,91.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+374.6,78.3
+Specify next point: _non
+389.2,93.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+404.7,80.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _LINE
+Specify first point: _non
+8.6,136.4
+Specify next point or [Undo]: _non
+41.3,149.7
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+56.2,137.3
+Specify second point of arc or [Center/End]: _non
+71.4,151.8
+Specify end point of arc: _non
+86.9,138.1
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+112.4,144.6
+Specify radius of circle or [Diameter] <9.8000>: 9.8
+Command: _PLINE
+Specify start point: _non
+133.7,136.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+158.2,136.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+158.2,152.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+141.6,152.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+176.3,137.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+199.8,137.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+199.8,152.6
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+176.3,152.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _CL
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+238.4,144.9
+Specify endpoint of axis: _non
+254.7,144.9
+Specify distance to other axis or [Rotation]: 7.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+283.6,144.3
+Specify endpoint of axis: _non
+299.2,144.3
+Specify distance to other axis or [Rotation]: 7.2
+Specify start angle or [Parameter]: 25
+Specify end angle or [Parameter/Included angle]: 290
+Command: _SPLINE
+Specify first point or [Object]: _non
+318.4,136.9
+Specify next point: _non
+329.7,152.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+343.2,138.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+356.8,151.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+374.6,138.3
+Specify next point: _non
+389.2,153.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+404.7,140.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _LINE
+Specify first point: _non
+8.6,196.4
+Specify next point or [Undo]: _non
+41.3,209.7
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+56.2,197.3
+Specify second point of arc or [Center/End]: _non
+71.4,211.8
+Specify end point of arc: _non
+86.9,198.1
+Command: _CIRCLE
+Specify center point for circle or [3P/2P/Ttr (tan tan radius)]: _non
+112.4,204.6
+Specify radius of circle or [Diameter] <9.8000>: 9.8
+Command: _PLINE
+Specify start point: _non
+133.7,196.8
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+158.2,196.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+158.2,212.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+141.6,212.4
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _PLINE
+Specify start point: _non
+176.3,197.2
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+199.8,197.2
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _non
+199.8,212.6
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _L
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+176.3,212.6
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _A
+Specify endpoint of arc (hold Ctrl to switch direction) or
+[Angle/CEnter/CLose/Direction/Halfwidth/Line/Radius/Second pt/Undo/Width]: _CL
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _C
+Specify center of ellipse: _non
+238.4,204.9
+Specify endpoint of axis: _non
+254.7,204.9
+Specify distance to other axis or [Rotation]: 7.6
+Command: _ELLIPSE
+Specify axis endpoint of ellipse or [Arc/Center]: _A
+Specify axis endpoint of elliptical arc or [Center]: _C
+Specify center of elliptical arc: _non
+283.6,204.3
+Specify endpoint of axis: _non
+299.2,204.3
+Specify distance to other axis or [Rotation]: 7.2
+Specify start angle or [Parameter]: 25
+Specify end angle or [Parameter/Included angle]: 290
+Command: _SPLINE
+Specify first point or [Object]: _non
+318.4,196.9
+Specify next point: _non
+329.7,212.3
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+343.2,198.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+356.8,211.7
+Specify next point or [Close/Fit tolerance] <start tangent>:
+Specify start tangent:
+Specify end tangent:
+Command: _SPLINE
+Specify first point or [Object]: _non
+374.6,198.3
+Specify next point: _non
+389.2,213.4
+Specify next point or [Close/Fit tolerance] <start tangent>: _non
+404.7,200.1
+Specify next point or [Close/Fit tolerance] <start tangent>: _C
+Specify tangent:
+Command: _LINE
+Specify first point: _non
+8.6,246.4
+Specify next point or [Undo]: _non
+41.3,259.7
+Specify next point or [Undo]:
+Command: _TEXT
+Current text style:  "Standard"  Text height:  2.5000  Annotative:  No  Justify:  Left
+Specify start point of text or [Justify/Style]: _non
+60.4,248.2
+Specify height <2.5000>: 3.2
+Specify rotation angle of text <0>: 0
+Enter text: Divide
+Command: _LINE
+Specify first point: _non
+88.6,246.9
+Specify next point or [Undo]: _non
+121.3,260.2
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+140.4,247.3
+Specify next point or [Undo]: _non
+170.4,247.3
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _non
+188.3,247.8
+Specify next point or [Undo]: _non
+207.9,256.4
+Specify next point or [Undo]:
+Command: _ARC
+Specify start point of arc or [Center]: _non
+8.4,287.3
+Specify second point of arc or [Center/End]: _non
+24.6,301.8
+Specify end point of arc: _non
+40.9,288.1
+Command: _ARC
+Specify start point of arc or [Center]: _non
+60.4,287.3
+Specify second point of arc or [Center/End]: _non
+76.6,301.8
+Specify end point of arc: _non
+92.9,288.1
+Command: _ARC
+Specify start point of arc or [Center]: _non
+112.4,287.3
+Specify second point of arc or [Center/End]: _non
+128.6,301.8
+Specify end point of arc: _non
+144.9,288.1
+Command: _ARC
+Specify start point of arc or [Center]: _non
+164.4,287.3
+Specify second point of arc or [Center/End]: _non
+180.6,301.8
+Specify end point of arc: _non
+196.9,288.1
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,-5
+Specify opposite corner: _non
+430,60
+Command: _LINE
+Specify first point: _nod
+of 78.9,34.6
+Specify next point or [Undo]: _non
+104.7,46.3
+Specify next point or [Undo]:
+Command: _LINE
+Specify first point: _nod,_end
+of 128.9,35.1
+Specify next point or [Undo]: _non
+139.4,52.7
+Specify next point or [Undo]:
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,62
+Specify opposite corner: _non
+430,102
+Command: _DIVIDE
+Select object to divide: _non
+11.87,77.73
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+56.2,77.3
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+122.2,84.6
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+133.7,76.8
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+176.3,77.2
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+254.7,84.9
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+294.574,89.4173
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+318.4,76.9
+Enter the number of segments or [Block]: 5
+Command: _DIVIDE
+Select object to divide: _non
+374.6,78.3
+Enter the number of segments or [Block]: 5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,122
+Specify opposite corner: _non
+430,162
+Command: _MEASURE
+Select object to measure: _non
+11.87,137.73
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+56.2,137.3
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+122.2,144.6
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+133.7,136.8
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+176.3,137.2
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+254.7,144.9
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+294.574,149.4173
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+318.4,136.9
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+374.6,138.3
+Specify length of segment or [Block]: 7.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,182
+Specify opposite corner: _non
+430,222
+Command: _MEASURE
+Select object to measure: _non
+38.03,208.37
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+86.9,198.1
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+102.6,204.6
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+141.6,212.4
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+199.8,212.6
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+222.1,204.9
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+286.1844,197.1995
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+356.8,211.7
+Specify length of segment or [Block]: 7.3
+Command: _MEASURE
+Select object to measure: _non
+404.7,200.1
+Specify length of segment or [Block]: 7.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,238
+Specify opposite corner: _non
+430,310
+Command: _DIVIDE
+Select object to divide: _non
+24.95,253.05
+Enter the number of segments or [Block]: 1
+Requires an integer between 2 and 32767, or option keyword.
+Enter the number of segments or [Block]: '_RESUME
+Resuming DIVIDE command.
+Enter the number of segments or [Block]: 32768
+Requires an integer between 2 and 32767, or option keyword.
+Enter the number of segments or [Block]: '_RESUME
+Resuming DIVIDE command.
+Enter the number of segments or [Block]: 3
+Command: _DIVIDE
+Select object to divide: _non
+61.3,249.1
+Cannot divide that object.*Invalid*
+Command: '_RESUME
+Command: _DIVIDE
+Select object to divide: _non
+104.95,253.55
+Enter the number of segments or [Block]: 4
+Command: _MEASURE
+Select object to measure: _non
+143.4,247.3
+Specify length of segment or [Block]: 10
+Command: _MEASURE
+Select object to measure: _non
+190.26,248.66
+Specify length of segment or [Block]: 25.6
+Object isn't that long.
+Command: _DIVIDE
+Select object to divide: _non
+24.6,301.8
+Enter the number of segments or [Block]: _B
+Enter name of block to insert: PT-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Enter the number of segments: 5
+Command: _DIVIDE
+Select object to divide: _non
+76.6,301.8
+Enter the number of segments or [Block]: _B
+Enter name of block to insert: PT-BLK
+Align block with object? [Yes/No] <Y>: _N
+Enter the number of segments: 5
+Command: _MEASURE
+Select object to measure: _non
+112.4,287.3
+Specify length of segment or [Block]: _B
+Enter name of block to insert: PT-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Specify length of segment: 7.3
+Command: _MEASURE
+Select object to measure: _non
+164.4,287.3
+Specify length of segment or [Block]: _B
+Enter name of block to insert: PT-BLK
+Align block with object? [Yes/No] <Y>: _N
+Specify length of segment: 7.3
+Command: (setvar "PDMODE" (car tg-pd))
+Regenerating model.
+0
+Command: (setvar "PDSIZE" (cadr tg-pd))
+0.0
+Command: (setvar "TEXTSIZE" 2.5)
+2.5
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E

@@ -1,0 +1,738 @@
+;Tecnigrafo 0.8.6 (PR #1353, docs/tappe/0.8.6/dxf-di-prova.md) - autocad-punti
+;POINT, PDMODE, PDSIZE, the Node snap, DIVIDE and MEASURE (PT13, PT14, PT17),
+;command line versions of AutoCAD 2021 (accoreconsole). Millimetres.
+;y 8.6: twenty points 17.4 apart from x 10.3, one after each accepted value
+;  of PDMODE (0-4, 32-36, 64-68, 96-100); PDMODE 5 and 101 refused; PDSIZE 0,
+;  3.5 and -7.
+;y 30: U1 a point drawn at 20.7,31.4 of a UCS rotated 30 degrees about Z
+;  (group 50); T1 a point with thickness 2.6; N1 a point and a LINE that
+;  starts from it with _nod; N2 a point on the start of a line and a LINE
+;  that starts there with _nod,_end.
+;Nine objects, drawn three times: line, arc, circle, open polyline, closed
+;polyline with arcs, ellipse, elliptical arc, open spline, closed spline.
+;  y 70: DIVIDE in 5.
+;  y 130: MEASURE 7.3, each object picked at (or near) its start.
+;  y 190: MEASURE 7.3, each object picked at (or near) its end.
+;y 245: X1 line, DIVIDE in 1 and in 32768 (refused), then in 3; X2 a text
+;  picked for DIVIDE (refused); X3 line, DIVIDE in 4; X4 line 30 long,
+;  MEASURE 10; X5 line 21.4 long, MEASURE 25.6 (longer than the object).
+;y 285, four arcs and the block PT-BLK (a triangle pointing to +X): B1 DIVIDE
+;  in 5 with the block aligned; B2 not aligned; B3 MEASURE 7.3 with the block
+;  aligned; B4 not aligned.
+;Every object is picked with a point on it, after ZOOM Window on its row.
+;PDMODE, PDSIZE, THICKNESS, TEXTSIZE and the UCS go back to the values of
+;the template.
+CMDECHO
+1
+(setq tg-pd (list (getvar "PDMODE") (getvar "PDSIZE")))
+(princ tg-pd)
+;=== block PT-BLK: a triangle pointing to +X, base point in the middle of its back side
+_PLINE
+_non
+0,-30
+_non
+3.6,-28.8
+_non
+0,-27.6
+_C
+_-BLOCK
+PT-BLK
+_non
+0,-28.8
+_L
+
+;=== y 8.6: PDSIZE, then a point after every value of PDMODE
+PDSIZE
+3.5
+PDSIZE
+-7
+PDSIZE
+0
+PDMODE
+0
+_POINT
+_non
+10.3,8.6
+PDMODE
+1
+_POINT
+_non
+27.7,8.6
+PDMODE
+2
+_POINT
+_non
+45.1,8.6
+PDMODE
+3
+_POINT
+_non
+62.5,8.6
+PDMODE
+4
+_POINT
+_non
+79.9,8.6
+PDMODE
+32
+_POINT
+_non
+97.3,8.6
+PDMODE
+33
+_POINT
+_non
+114.7,8.6
+PDMODE
+34
+_POINT
+_non
+132.1,8.6
+PDMODE
+35
+_POINT
+_non
+149.5,8.6
+PDMODE
+36
+_POINT
+_non
+166.9,8.6
+PDMODE
+64
+_POINT
+_non
+184.3,8.6
+PDMODE
+65
+_POINT
+_non
+201.7,8.6
+PDMODE
+66
+_POINT
+_non
+219.1,8.6
+PDMODE
+67
+_POINT
+_non
+236.5,8.6
+PDMODE
+68
+_POINT
+_non
+253.9,8.6
+PDMODE
+96
+_POINT
+_non
+271.3,8.6
+PDMODE
+97
+_POINT
+_non
+288.7,8.6
+PDMODE
+98
+_POINT
+_non
+306.1,8.6
+PDMODE
+99
+_POINT
+_non
+323.5,8.6
+PDMODE
+100
+_POINT
+_non
+340.9,8.6
+;--- PDMODE 5: refused, the command ends and the script stops ('_RESUME at the keyboard)
+PDMODE
+5
+;--- PDMODE 101: refused, the prompt repeats ('_RESUME), then 3
+PDMODE
+101
+3
+;=== y 30: UCS, thickness, sources for the Node snap
+;--- U1: UCS rotated 30 degrees about Z, a point at 20.7,31.4 of that UCS, then UCS World
+_UCS
+_Z
+30
+_POINT
+_non
+20.7,31.4
+_UCS
+_W
+;--- T1: a point with thickness 2.6
+(setvar "THICKNESS" 2.6)
+_POINT
+_non
+48.3,38.6
+(setvar "THICKNESS" 0.0)
+;--- N1: a point
+_POINT
+_non
+78.4,34.2
+;--- N2: a point on the start of a line
+_POINT
+_non
+128.6,34.8
+_LINE
+_non
+128.6,34.8
+_non
+151.3,33.1
+
+;=== y 70: nine objects for DIVIDE
+_LINE
+_non
+8.6,76.4
+_non
+41.3,89.7
+
+_ARC
+_non
+56.2,77.3
+_non
+71.4,91.8
+_non
+86.9,78.1
+_CIRCLE
+_non
+112.4,84.6
+9.8
+_PLINE
+_non
+133.7,76.8
+_non
+158.2,76.8
+_non
+158.2,92.4
+_non
+141.6,92.4
+
+_PLINE
+_non
+176.3,77.2
+_non
+199.8,77.2
+_A
+_non
+199.8,92.6
+_L
+_non
+176.3,92.6
+_A
+_CL
+_ELLIPSE
+_C
+_non
+238.4,84.9
+_non
+254.7,84.9
+7.6
+_ELLIPSE
+_A
+_C
+_non
+283.6,84.3
+_non
+299.2,84.3
+7.2
+25
+290
+_SPLINE
+_non
+318.4,76.9
+_non
+329.7,92.3
+_non
+343.2,78.4
+_non
+356.8,91.7
+
+
+
+_SPLINE
+_non
+374.6,78.3
+_non
+389.2,93.4
+_non
+404.7,80.1
+_C
+
+;=== y 130: nine objects for MEASURE from the start
+_LINE
+_non
+8.6,136.4
+_non
+41.3,149.7
+
+_ARC
+_non
+56.2,137.3
+_non
+71.4,151.8
+_non
+86.9,138.1
+_CIRCLE
+_non
+112.4,144.6
+9.8
+_PLINE
+_non
+133.7,136.8
+_non
+158.2,136.8
+_non
+158.2,152.4
+_non
+141.6,152.4
+
+_PLINE
+_non
+176.3,137.2
+_non
+199.8,137.2
+_A
+_non
+199.8,152.6
+_L
+_non
+176.3,152.6
+_A
+_CL
+_ELLIPSE
+_C
+_non
+238.4,144.9
+_non
+254.7,144.9
+7.6
+_ELLIPSE
+_A
+_C
+_non
+283.6,144.3
+_non
+299.2,144.3
+7.2
+25
+290
+_SPLINE
+_non
+318.4,136.9
+_non
+329.7,152.3
+_non
+343.2,138.4
+_non
+356.8,151.7
+
+
+
+_SPLINE
+_non
+374.6,138.3
+_non
+389.2,153.4
+_non
+404.7,140.1
+_C
+
+;=== y 190: nine objects for MEASURE from the end
+_LINE
+_non
+8.6,196.4
+_non
+41.3,209.7
+
+_ARC
+_non
+56.2,197.3
+_non
+71.4,211.8
+_non
+86.9,198.1
+_CIRCLE
+_non
+112.4,204.6
+9.8
+_PLINE
+_non
+133.7,196.8
+_non
+158.2,196.8
+_non
+158.2,212.4
+_non
+141.6,212.4
+
+_PLINE
+_non
+176.3,197.2
+_non
+199.8,197.2
+_A
+_non
+199.8,212.6
+_L
+_non
+176.3,212.6
+_A
+_CL
+_ELLIPSE
+_C
+_non
+238.4,204.9
+_non
+254.7,204.9
+7.6
+_ELLIPSE
+_A
+_C
+_non
+283.6,204.3
+_non
+299.2,204.3
+7.2
+25
+290
+_SPLINE
+_non
+318.4,196.9
+_non
+329.7,212.3
+_non
+343.2,198.4
+_non
+356.8,211.7
+
+
+
+_SPLINE
+_non
+374.6,198.3
+_non
+389.2,213.4
+_non
+404.7,200.1
+_C
+
+;=== y 245: refused answers and lengths that fit
+;--- X1: line
+_LINE
+_non
+8.6,246.4
+_non
+41.3,259.7
+
+;--- X2: text
+_TEXT
+_non
+60.4,248.2
+3.2
+0
+Divide
+;--- X3: line
+_LINE
+_non
+88.6,246.9
+_non
+121.3,260.2
+
+;--- X4: line 30 long
+_LINE
+_non
+140.4,247.3
+_non
+170.4,247.3
+
+;--- X5: line 21.4 long
+_LINE
+_non
+188.3,247.8
+_non
+207.9,256.4
+
+;=== y 285: four arcs for the Block option
+_ARC
+_non
+8.4,287.3
+_non
+24.6,301.8
+_non
+40.9,288.1
+_ARC
+_non
+60.4,287.3
+_non
+76.6,301.8
+_non
+92.9,288.1
+_ARC
+_non
+112.4,287.3
+_non
+128.6,301.8
+_non
+144.9,288.1
+_ARC
+_non
+164.4,287.3
+_non
+180.6,301.8
+_non
+196.9,288.1
+;=== the Node snap
+_ZOOM
+_W
+_non
+-10,-5
+_non
+430,60
+;--- N1: LINE from the point with _nod
+_LINE
+_nod
+78.9,34.6
+_non
+104.7,46.3
+
+;--- N2: LINE from the point and the end of the line with _nod,_end
+_LINE
+_nod,_end
+128.9,35.1
+_non
+139.4,52.7
+
+;=== DIVIDE in 5
+_ZOOM
+_W
+_non
+-10,62
+_non
+430,102
+;--- line
+_DIVIDE
+_non
+11.87,77.73
+5
+;--- arc
+_DIVIDE
+_non
+56.2,77.3
+5
+;--- circle
+_DIVIDE
+_non
+122.2,84.6
+5
+;--- open polyline
+_DIVIDE
+_non
+133.7,76.8
+5
+;--- closed polyline with arcs
+_DIVIDE
+_non
+176.3,77.2
+5
+;--- ellipse
+_DIVIDE
+_non
+254.7,84.9
+5
+;--- elliptical arc
+_DIVIDE
+_non
+294.574,89.4173
+5
+;--- open spline
+_DIVIDE
+_non
+318.4,76.9
+5
+;--- closed spline
+_DIVIDE
+_non
+374.6,78.3
+5
+;=== MEASURE 7.3 from the start
+_ZOOM
+_W
+_non
+-10,122
+_non
+430,162
+;--- line
+_MEASURE
+_non
+11.87,137.73
+7.3
+;--- arc
+_MEASURE
+_non
+56.2,137.3
+7.3
+;--- circle
+_MEASURE
+_non
+122.2,144.6
+7.3
+;--- open polyline
+_MEASURE
+_non
+133.7,136.8
+7.3
+;--- closed polyline with arcs
+_MEASURE
+_non
+176.3,137.2
+7.3
+;--- ellipse
+_MEASURE
+_non
+254.7,144.9
+7.3
+;--- elliptical arc
+_MEASURE
+_non
+294.574,149.4173
+7.3
+;--- open spline
+_MEASURE
+_non
+318.4,136.9
+7.3
+;--- closed spline
+_MEASURE
+_non
+374.6,138.3
+7.3
+;=== MEASURE 7.3 from the end
+_ZOOM
+_W
+_non
+-10,182
+_non
+430,222
+;--- line
+_MEASURE
+_non
+38.03,208.37
+7.3
+;--- arc
+_MEASURE
+_non
+86.9,198.1
+7.3
+;--- circle
+_MEASURE
+_non
+102.6,204.6
+7.3
+;--- open polyline
+_MEASURE
+_non
+141.6,212.4
+7.3
+;--- closed polyline with arcs
+_MEASURE
+_non
+199.8,212.6
+7.3
+;--- ellipse
+_MEASURE
+_non
+222.1,204.9
+7.3
+;--- elliptical arc
+_MEASURE
+_non
+286.1844,197.1995
+7.3
+;--- open spline
+_MEASURE
+_non
+356.8,211.7
+7.3
+;--- closed spline
+_MEASURE
+_non
+404.7,200.1
+7.3
+;=== refused answers and lengths that fit
+_ZOOM
+_W
+_non
+-10,238
+_non
+430,310
+;--- X1: DIVIDE in 1, in 32768, then in 3
+_DIVIDE
+_non
+24.95,253.05
+1
+32768
+3
+;--- X2: DIVIDE of a text (refused, the command ends)
+_DIVIDE
+_non
+61.3,249.1
+;--- X3: DIVIDE in 4
+_DIVIDE
+_non
+104.95,253.55
+4
+;--- X4: MEASURE 10 on a line 30 long, picked near its start
+_MEASURE
+_non
+143.4,247.3
+10
+;--- X5: MEASURE 25.6 on a line 21.4 long
+_MEASURE
+_non
+190.26,248.66
+25.6
+;=== Block
+;--- B1: DIVIDE in 5, block aligned
+_DIVIDE
+_non
+24.6,301.8
+_B
+PT-BLK
+_Y
+5
+;--- B2: DIVIDE in 5, block not aligned
+_DIVIDE
+_non
+76.6,301.8
+_B
+PT-BLK
+_N
+5
+;--- B3: MEASURE 7.3, block aligned, arc picked at its first point
+_MEASURE
+_non
+112.4,287.3
+_B
+PT-BLK
+_Y
+7.3
+;--- B4: MEASURE 7.3, block not aligned, arc picked at its first point
+_MEASURE
+_non
+164.4,287.3
+_B
+PT-BLK
+_N
+7.3
+;=== back to the values of the template
+(setvar "PDMODE" (car tg-pd))
+(setvar "PDSIZE" (cadr tg-pd))
+(setvar "TEXTSIZE" 2.5)
+_ZOOM
+_E
