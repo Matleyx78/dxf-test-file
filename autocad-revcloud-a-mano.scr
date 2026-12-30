@@ -1,0 +1,26 @@
+;Tecnigrafo 0.8.6 (PR #1353) - autocad-revcloud-a-mano
+;Made BY HAND in AutoCAD 2021 (full, GUI, English), from
+;acadiso-Tecnigrafo.dwt: REVCLOUD Rectangular and Polygonal do not exist in
+;the REVCLOUD that scripts get. Millimetres. For PT12.
+;Dynamic input off (F12), object snaps off (F3). Every cloud: Arc length 7
+;(one question only, "Specify approximate length of arc"), Style Normal.
+;REVCLOUDARCVARIANCE 1 (the default): the arcs vary around the length given.
+;[by hand] R1: REVCLOUD, Arc length 7, Rectangular  10,10  42.6,34.2
+;REVCLOUDARCVARIANCE 0: the arcs are exactly 7 long along the outline.
+;[by hand] R2: REVCLOUD, Arc length 7, Rectangular  10,70  42.6,94.2
+;R3: from the opposite (upper right) corner.
+;[by hand] R3: REVCLOUD, Arc length 7, Rectangular  92.6,94.2  60,70
+;R4: from the lower right corner.
+;[by hand] R4: REVCLOUD, Arc length 7, Rectangular  42.6,130  10,154.2
+;P1: concave outline, closed with Enter.
+;[by hand] P1: REVCLOUD, Arc length 7, Polygonal
+;[by hand]   100,70  140,70  140,100  120,82  100,100  Enter
+;[by hand] REVCLOUDARCVARIANCE 1, REVCLOUDMINARCLENGTH 0.5,
+;[by hand] REVCLOUDMAXARCLENGTH 0.5, REVCLOUDAPPROXARCLEN 0 and
+;[by hand] REVCLOUDCREATEMODE 1 put back.
+;[by hand] Saved as DXF 2018; this recipe then runs on that DXF (base file
+;instead of the template) for the usual saves, cleaning and checks.
+CMDECHO
+1
+_ZOOM
+_E
