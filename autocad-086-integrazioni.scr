@@ -1,0 +1,258 @@
+;Tecnigrafo 0.8.6 (PR #1353) - autocad-086-integrazioni
+;DIVIDE and MEASURE with an aligned block on a vertex (PT17), REVCLOUD Object
+;on a closed polyline that crosses itself (PT12), command line versions of
+;AutoCAD 2021 (accoreconsole). Millimetres.
+;Block FLAG-BLK: base 0,0, long leg 3 along its X axis, then short leg 1.2
+;  along its Y axis: its rotation and its side can be read.
+;y 0, the polyline 0,0 10,0 10,10 (20 long, vertex at 10) moved along X:
+;  D1 (x 0) DIVIDE in 2; D2 (x 30) DIVIDE in 2, polyline drawn backwards;
+;  M1 (x 60) MEASURE 10, picked near its start; M2 (x 90) the same, drawn
+;  backwards, picked near its start; M3 (x 120) as M1, picked near its end;
+;  M4 (x 150) as M2, picked near its end.
+;y 60, REVCLOUD Object, arc length 7 (minimum and maximum), Reverse direction
+;  No; the twin 60 higher is left untouched: X1 (x 0) closed polyline
+;  0,0 40,30 0,30 40,0; X2 (x 60) the same drawn backwards, 0,0 40,0 0,30
+;  40,30; X3 (x 120) as X1, started in the upper lobe: 0,30 40,0 0,0 40,30;
+;  X4 (x 180) a small lobe below, where it starts, and a large one above:
+;  10,0 40,30 0,30 30,0.
+;REVCLOUD saves its arc lengths and its type in the registry: they go back to
+;the values they had before the recipe.
+CMDECHO
+1
+(setq tg-rc (list (getvar "REVCLOUDMINARCLENGTH") (getvar "REVCLOUDMAXARCLENGTH") (getvar "REVCLOUDCREATEMODE")))
+_ZOOM
+_W
+_non
+-10,-40
+_non
+230,160
+;=== block FLAG-BLK
+_PLINE
+_non
+0,-30
+_non
+3,-30
+_non
+3,-28.8
+
+_-BLOCK
+FLAG-BLK
+_non
+0,-30
+_L
+
+;--- D1: DIVIDE in 2
+_PLINE
+_non
+0,0
+_non
+10,0
+_non
+10,10
+
+_DIVIDE
+_non
+3,0
+_B
+FLAG-BLK
+_Y
+2
+;--- D2: DIVIDE in 2, drawn backwards
+_PLINE
+_non
+40,10
+_non
+40,0
+_non
+30,0
+
+_DIVIDE
+_non
+40,7
+_B
+FLAG-BLK
+_Y
+2
+;--- M1: MEASURE 10, picked near the start
+_PLINE
+_non
+60,0
+_non
+70,0
+_non
+70,10
+
+_MEASURE
+_non
+63,0
+_B
+FLAG-BLK
+_Y
+10
+;--- M2: MEASURE 10, drawn backwards, picked near the start
+_PLINE
+_non
+100,10
+_non
+100,0
+_non
+90,0
+
+_MEASURE
+_non
+100,7
+_B
+FLAG-BLK
+_Y
+10
+;--- M3: MEASURE 10, picked near the end
+_PLINE
+_non
+120,0
+_non
+130,0
+_non
+130,10
+
+_MEASURE
+_non
+130,7
+_B
+FLAG-BLK
+_Y
+10
+;--- M4: MEASURE 10, drawn backwards, picked near the end
+_PLINE
+_non
+160,10
+_non
+160,0
+_non
+150,0
+
+_MEASURE
+_non
+153,0
+_B
+FLAG-BLK
+_Y
+10
+;--- X1: closed polyline that crosses itself
+_PLINE
+_non
+0,120
+_non
+40,150
+_non
+0,150
+_non
+40,120
+_C
+_PLINE
+_non
+0,60
+_non
+40,90
+_non
+0,90
+_non
+40,60
+_C
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;--- X2: closed polyline that crosses itself, drawn backwards
+_PLINE
+_non
+60,120
+_non
+100,120
+_non
+60,150
+_non
+100,150
+_C
+_PLINE
+_non
+60,60
+_non
+100,60
+_non
+60,90
+_non
+100,90
+_C
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;--- X3: closed polyline that crosses itself, started in the upper lobe
+_PLINE
+_non
+120,150
+_non
+160,120
+_non
+120,120
+_non
+160,150
+_C
+_PLINE
+_non
+120,90
+_non
+160,60
+_non
+120,60
+_non
+160,90
+_C
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;--- X4: closed polyline that crosses itself, unequal lobes, started in the small one
+_PLINE
+_non
+190,120
+_non
+220,150
+_non
+180,150
+_non
+210,120
+_C
+_PLINE
+_non
+190,60
+_non
+220,90
+_non
+180,90
+_non
+210,60
+_C
+_REVCLOUD
+_A
+7
+7
+_O
+_L
+_N
+;=== back to the values before the recipe
+(setvar "REVCLOUDMINARCLENGTH" (min (nth 0 tg-rc) (getvar "REVCLOUDMAXARCLENGTH")))
+(setvar "REVCLOUDMAXARCLENGTH" (nth 1 tg-rc))
+(setvar "REVCLOUDMINARCLENGTH" (nth 0 tg-rc))
+(setvar "REVCLOUDCREATEMODE" (nth 2 tg-rc))
+_ZOOM
+_E

@@ -1,0 +1,258 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: (setq tg-rc (list (getvar "REVCLOUDMINARCLENGTH") (getvar "REVCLOUDMAXARCLENGTH") (getvar "REVCLOUDCREATEMODE")))
+(0.5 0.5 1)
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _W
+Specify first corner: _non
+-10,-40
+Specify opposite corner: _non
+230,160
+Command: _PLINE
+Specify start point: _non
+0,-30
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+3,-30
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+3,-28.8
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _-BLOCK
+Enter block name or [?]: FLAG-BLK
+Specify insertion base point or [Annotative/mOde]: _non
+0,-30
+Select objects: _L
+1 found
+Select objects:
+Command: _PLINE
+Specify start point: _non
+0,0
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+10,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+10,10
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _DIVIDE
+Select object to divide: _non
+3,0
+Enter the number of segments or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Enter the number of segments: 2
+Command: _PLINE
+Specify start point: _non
+40,10
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+40,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+30,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _DIVIDE
+Select object to divide: _non
+40,7
+Enter the number of segments or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Enter the number of segments: 2
+Command: _PLINE
+Specify start point: _non
+60,0
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+70,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+70,10
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _MEASURE
+Select object to measure: _non
+63,0
+Specify length of segment or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Specify length of segment: 10
+Command: _PLINE
+Specify start point: _non
+100,10
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+100,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+90,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _MEASURE
+Select object to measure: _non
+100,7
+Specify length of segment or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Specify length of segment: 10
+Command: _PLINE
+Specify start point: _non
+120,0
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+130,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+130,10
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _MEASURE
+Select object to measure: _non
+130,7
+Specify length of segment or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Specify length of segment: 10
+Command: _PLINE
+Specify start point: _non
+160,10
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+160,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+150,0
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]:
+Command: _MEASURE
+Select object to measure: _non
+153,0
+Specify length of segment or [Block]: _B
+Enter name of block to insert: FLAG-BLK
+Align block with object? [Yes/No] <Y>: _Y
+Specify length of segment: 10
+Command: _PLINE
+Specify start point: _non
+0,120
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+40,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+0,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+40,120
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+0,60
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+40,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+0,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+40,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _REVCLOUD
+Minimum arc length: 0.5   Maximum arc length: 0.5   Style: Normal   Type: Freehand
+Specify start point or [Arc length/Object/Style] <Object>: _A
+Specify minimum length of arc <0.5>: 7
+Specify maximum length of arc <7>: 7
+Specify start point or [Arc length/Object/Style] <Object>: _O
+Select object: _L
+Reverse direction [Yes/No] <No>: _N
+Revision cloud finished.
+Command: _PLINE
+Specify start point: _non
+60,120
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+100,120
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+60,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+100,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+60,60
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+100,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+60,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+100,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _REVCLOUD
+Minimum arc length: 7   Maximum arc length: 7   Style: Normal   Type: Freehand
+Specify start point or [Arc length/Object/Style] <Object>: _A
+Specify minimum length of arc <7>: 7
+Specify maximum length of arc <7>: 7
+Specify start point or [Arc length/Object/Style] <Object>: _O
+Select object: _L
+Reverse direction [Yes/No] <No>: _N
+Revision cloud finished.
+Command: _PLINE
+Specify start point: _non
+120,150
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+160,120
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+120,120
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+160,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+120,90
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+160,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+120,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+160,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _REVCLOUD
+Minimum arc length: 7   Maximum arc length: 7   Style: Normal   Type: Freehand
+Specify start point or [Arc length/Object/Style] <Object>: _A
+Specify minimum length of arc <7>: 7
+Specify maximum length of arc <7>: 7
+Specify start point or [Arc length/Object/Style] <Object>: _O
+Select object: _L
+Reverse direction [Yes/No] <No>: _N
+Revision cloud finished.
+Command: _PLINE
+Specify start point: _non
+190,120
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+220,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+180,150
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+210,120
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _PLINE
+Specify start point: _non
+190,60
+Current line-width is 0.0000
+Specify next point or [Arc/Halfwidth/Length/Undo/Width]: _non
+220,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+180,90
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _non
+210,60
+Specify next point or [Arc/Close/Halfwidth/Length/Undo/Width]: _C
+Command: _REVCLOUD
+Minimum arc length: 7   Maximum arc length: 7   Style: Normal   Type: Freehand
+Specify start point or [Arc length/Object/Style] <Object>: _A
+Specify minimum length of arc <7>: 7
+Specify maximum length of arc <7>: 7
+Specify start point or [Arc length/Object/Style] <Object>: _O
+Select object: _L
+Reverse direction [Yes/No] <No>: _N
+Revision cloud finished.
+Command: (setvar "REVCLOUDMINARCLENGTH" (min (nth 0 tg-rc) (getvar "REVCLOUDMAXARCLENGTH")))
+0.5
+Command: (setvar "REVCLOUDMAXARCLENGTH" (nth 1 tg-rc))
+0.5
+Command: (setvar "REVCLOUDMINARCLENGTH" (nth 0 tg-rc))
+0.5
+Command: (setvar "REVCLOUDCREATEMODE" (nth 2 tg-rc))
+1
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
