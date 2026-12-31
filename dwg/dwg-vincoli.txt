@@ -1,0 +1,61 @@
+Test file set: dwg-vincoli
+Built (UTC): 2026-12-31 08:07:02
+Template: acadiso-Tecnigrafo.dwt
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 3
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Login name cleared in 3 of 3 DWG (reopened, AUDIT 0 errors)
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 194
+Objects in DXF 2018: ACDBASSOC2DCONSTRAINTGROUP x1, ACDBASSOCACTION x1, ACDBASSOCARRAYACTIONBODY x1, ACDBASSOCDEPENDENCY x4, ACDBASSOCGEOMDEPENDENCY x3, ACDBASSOCNETWORK x2, ACDBASSOCVALUEDEPENDENCY x1, ACDBASSOCVARIABLE x1, ACDBASSOCVERTEXACTIONPARAM x3, ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, ASSOCDIMDEPENDENCYBODY x1, CELLSTYLEMAP x1, DICTIONARY x23, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+TABLESTYLE in DXF 2010: Standard 65 (CELLSTYLEMAP F5: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2013: Standard 65 (CELLSTYLEMAP 183: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2018: Standard 65 (CELLSTYLEMAP 1AB: _TITLE, _HEADER, _DATA)
+Handles DXF 2010 vs 2018: 192 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 192 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-vincoli-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    DIMENSION        1 ->     1
+    INSERT           1 ->     1
+    LINE             5 ->     5
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  542f1f6f400768717b14540b95ec1752bbec4552e57be377140f2e5837c51090  dwg-vincoli.scr
+  6896ca5e843609afe9a4a135be89705cf48e5091fab820efd3b152d7cff5fc15  dwg-vincoli-2010.dxf
+  2de6066e6e21e49829fcf5480690fb1a0300a4adaff267bc828eaafebd35dc1f  dwg-vincoli-2010.dwg
+  1b0b56ab233c698b26ac9a469b016e799f3aa477e32417261065cbb823b862c4  dwg-vincoli-2013.dxf
+  87918dad9273a3ad176eb53242b5c96e1f68f9eb793df2243aeea4d1548cf3ae  dwg-vincoli-2013.dwg
+  869e3e10bf6f940350f15083ddd30aa87215cc3baacb5aca743d3a5fa72b7d63  dwg-vincoli-2018.dxf
+  ad3d3ba733ea4cf830e583830d9da9c86ad35027fcc20d261726e2575730b33b  dwg-vincoli-2018.dwg
+
+RESULT: PASS
