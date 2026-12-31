@@ -1,0 +1,15098 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1015
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$INSBASE
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$EXTMIN
+ 10
+0
+ 20
+0
+ 30
+0
+  9
+$EXTMAX
+ 10
+420
+ 20
+297
+ 30
+0
+  9
+$LTSCALE
+ 40
+1
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSTYLE
+  7
+Standard
+  9
+$CLAYER
+  8
+0
+  9
+$INSUNITS
+ 70
+4
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$HANDSEED
+  5
+24E
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+2E
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+2F
+330
+2E
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0
+ 20
+0
+ 11
+1
+ 21
+1
+ 12
+210
+ 22
+148.5
+ 13
+0
+ 23
+0
+ 14
+2.5
+ 24
+2.5
+ 15
+2.5
+ 25
+2.5
+ 16
+0
+ 26
+0
+ 36
+1
+ 17
+0
+ 27
+0
+ 37
+0
+ 40
+326.7
+ 41
+1.6
+ 42
+50
+ 43
+0
+ 44
+0
+ 50
+0
+ 51
+0
+ 71
+0
+ 72
+100
+ 73
+1
+ 74
+3
+ 75
+1
+ 76
+1
+ 77
+0
+ 78
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+30
+330
+0
+100
+AcDbSymbolTable
+ 70
+7
+  0
+LTYPE
+  5
+31
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+32
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+33
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+Solid line
+ 72
+65
+ 73
+0
+ 40
+0
+  0
+LTYPE
+  5
+34
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+TG_EL_LINK
+ 70
+0
+  3
+Collegamento meccanico __ __ __
+ 72
+65
+ 73
+2
+ 40
+2.5
+ 49
+1.5
+ 74
+0
+ 49
+-1
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+TG_PILOT
+ 70
+0
+  3
+Linea di pilotaggio _ _ _
+ 72
+65
+ 73
+2
+ 40
+1.75
+ 49
+1
+ 74
+0
+ 49
+-0.75
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+TG_ENCLOSURE
+ 70
+0
+  3
+Contorno di gruppo _ . _
+ 72
+65
+ 73
+4
+ 40
+4.5
+ 49
+3
+ 74
+0
+ 49
+-0.75
+ 74
+0
+ 49
+0
+ 74
+0
+ 49
+-0.75
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+30
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+TG_FRAME
+ 70
+0
+  3
+Cornice di posizione _ . _ .
+ 72
+65
+ 73
+4
+ 40
+6.5
+ 49
+4
+ 74
+0
+ 49
+-1
+ 74
+0
+ 49
+0.5
+ 74
+0
+ 49
+-1
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+38
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+LAYER
+  5
+39
+330
+38
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+  0
+LAYER
+  5
+3A
+330
+38
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TG_PN_SYMBOLS
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+  0
+LAYER
+  5
+3B
+330
+38
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TG_PN_LINES
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+  0
+LAYER
+  5
+3C
+330
+38
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TG_PN_NOTES
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+  0
+LAYER
+  5
+3D
+330
+38
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+TG_LOCATIONS
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+3E
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+STYLE
+  5
+3F
+330
+3E
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0
+ 41
+1
+ 50
+0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+40
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+41
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+42
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+APPID
+  5
+43
+330
+42
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+44
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+100
+AcDbDimStyleTable
+ 71
+0
+  0
+DIMSTYLE
+105
+45
+330
+44
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+46
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+  0
+BLOCK_RECORD
+  5
+22
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+  0
+BLOCK_RECORD
+  5
+23
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+  0
+BLOCK_RECORD
+  5
+24
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_SHEET_A3
+  0
+BLOCK_RECORD
+  5
+25
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_CYLINDER_DOUBLE
+  0
+BLOCK_RECORD
+  5
+26
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_FLOW_CONTROL
+  0
+BLOCK_RECORD
+  5
+27
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_VALVE_52_SOLENOID
+  0
+BLOCK_RECORD
+  5
+28
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_SILENCER
+  0
+BLOCK_RECORD
+  5
+29
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_SERVICE_UNIT
+  0
+BLOCK_RECORD
+  5
+2A
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_SOURCE
+  0
+BLOCK_RECORD
+  5
+2B
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_PRESSURE_SWITCH
+  0
+BLOCK_RECORD
+  5
+2C
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_PN_GAUGE
+  0
+BLOCK_RECORD
+  5
+2D
+330
+46
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+TG_LABEL_WIRE
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+47
+330
+22
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+48
+330
+22
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+49
+330
+23
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+4A
+330
+23
+100
+AcDbEntity
+ 67
+1
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+4B
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_SHEET_A3
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_SHEET_A3
+  1
+
+  0
+LINE
+  5
+4C
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+10
+ 30
+0
+ 11
+410
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+4D
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+410
+ 20
+10
+ 30
+0
+ 11
+410
+ 21
+287
+ 31
+0
+  0
+LINE
+  5
+4E
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+410
+ 20
+287
+ 30
+0
+ 11
+20
+ 21
+287
+ 31
+0
+  0
+LINE
+  5
+4F
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+287
+ 30
+0
+ 11
+20
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+50
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+282
+ 30
+0
+ 11
+410
+ 21
+282
+ 31
+0
+  0
+TEXT
+  5
+51
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+39.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+0
+  7
+Standard
+ 72
+1
+ 11
+39.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+52
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+59
+ 20
+282
+ 30
+0
+ 11
+59
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+53
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+78.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+1
+  7
+Standard
+ 72
+1
+ 11
+78.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+54
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+98
+ 20
+282
+ 30
+0
+ 11
+98
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+55
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+117.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+2
+  7
+Standard
+ 72
+1
+ 11
+117.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+56
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+137
+ 20
+282
+ 30
+0
+ 11
+137
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+57
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+156.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+3
+  7
+Standard
+ 72
+1
+ 11
+156.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+58
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+176
+ 20
+282
+ 30
+0
+ 11
+176
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+59
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+195.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+4
+  7
+Standard
+ 72
+1
+ 11
+195.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+5A
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+215
+ 20
+282
+ 30
+0
+ 11
+215
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+5B
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+234.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+5
+  7
+Standard
+ 72
+1
+ 11
+234.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+5C
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+254
+ 20
+282
+ 30
+0
+ 11
+254
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+5D
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+273.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+6
+  7
+Standard
+ 72
+1
+ 11
+273.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+5E
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+293
+ 20
+282
+ 30
+0
+ 11
+293
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+5F
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+312.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+7
+  7
+Standard
+ 72
+1
+ 11
+312.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+60
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+332
+ 20
+282
+ 30
+0
+ 11
+332
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+61
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+351.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+8
+  7
+Standard
+ 72
+1
+ 11
+351.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+62
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+371
+ 20
+282
+ 30
+0
+ 11
+371
+ 21
+287
+ 31
+0
+  0
+TEXT
+  5
+63
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+390.5
+ 20
+283.25
+ 30
+0
+ 40
+2.5
+  1
+9
+  7
+Standard
+ 72
+1
+ 11
+390.5
+ 21
+283.25
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+64
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+34
+ 30
+0
+ 11
+410
+ 21
+34
+ 31
+0
+  0
+LINE
+  5
+65
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+90
+ 20
+10
+ 30
+0
+ 11
+90
+ 21
+34
+ 31
+0
+  0
+LINE
+  5
+66
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+190
+ 20
+10
+ 30
+0
+ 11
+190
+ 21
+34
+ 31
+0
+  0
+LINE
+  5
+67
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+300
+ 20
+10
+ 30
+0
+ 11
+300
+ 21
+34
+ 31
+0
+  0
+LINE
+  5
+68
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+365
+ 20
+10
+ 30
+0
+ 11
+365
+ 21
+34
+ 31
+0
+  0
+LINE
+  5
+69
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+18
+ 30
+0
+ 11
+190
+ 21
+18
+ 31
+0
+  0
+LINE
+  5
+6A
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+26
+ 30
+0
+ 11
+190
+ 21
+26
+ 31
+0
+  0
+LINE
+  5
+6B
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+300
+ 20
+18
+ 30
+0
+ 11
+365
+ 21
+18
+ 31
+0
+  0
+LINE
+  5
+6C
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+300
+ 20
+26
+ 30
+0
+ 11
+365
+ 21
+26
+ 31
+0
+  0
+TEXT
+  5
+6D
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+31.4
+ 30
+0
+ 40
+1.8
+  1
+Impianto (=)
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+6E
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+23.4
+ 30
+0
+ 40
+1.8
+  1
+Luogo (+)
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+6F
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+15.4
+ 30
+0
+ 40
+1.8
+  1
+Revisione
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+70
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+366
+ 20
+31.4
+ 30
+0
+ 40
+1.8
+  1
+Foglio
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+71
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+390
+ 20
+13
+ 30
+0
+ 40
+1.8
+  1
+di
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+72
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+191
+ 20
+31.4
+ 30
+0
+ 40
+1.8
+  1
+Titolo
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+73
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+31.4
+ 30
+0
+ 40
+1.8
+  1
+Committente
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+74
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+23.4
+ 30
+0
+ 40
+1.8
+  1
+Progetto
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+75
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+15.4
+ 30
+0
+ 40
+1.8
+  1
+N. disegno
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+76
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+31.4
+ 30
+0
+ 40
+1.8
+  1
+Data
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+77
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+23.4
+ 30
+0
+ 40
+1.8
+  1
+Disegnato
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+78
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+15.4
+ 30
+0
+ 40
+1.8
+  1
+Controllato
+  7
+Standard
+100
+AcDbText
+  0
+ATTDEF
+  5
+79
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+20
+ 20
+10
+ 30
+0
+ 40
+1.8
+  1
+SW
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Area, angolo in basso a sinistra
+  2
+TG_AREA1
+ 70
+3
+  0
+ATTDEF
+  5
+7A
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+410
+ 20
+287
+ 30
+0
+ 40
+1.8
+  1
+NE
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Area, angolo in alto a destra
+  2
+TG_AREA2
+ 70
+3
+  0
+ATTDEF
+  5
+7B
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+7C
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+IEC
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+7D
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+sheets
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+7E
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+sheet
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+7F
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+sheet
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+80
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+A3
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_PAPER
+  2
+TG_PAPER
+ 70
+3
+  0
+ATTDEF
+  5
+81
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+10
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_COLUMNS
+  2
+TG_COLUMNS
+ 70
+3
+  0
+ATTDEF
+  5
+82
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_FIRST_COLUMN
+  2
+TG_FIRST_COLUMN
+ 70
+3
+  0
+ATTDEF
+  5
+83
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 5457
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NORM
+  2
+TG_NORM
+ 70
+3
+  0
+ATTDEF
+  5
+84
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Foglio A3 a 10 colonne
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+85
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+A3 sheet, 10 columns
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+86
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+87
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+0
+  0
+ATTDEF
+  5
+88
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+0
+  0
+ATTDEF
+  5
+89
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Revisione
+  2
+TG_REV
+ 70
+0
+  0
+ATTDEF
+  5
+8A
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+371
+ 20
+19
+ 30
+0
+ 40
+5
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Numero del foglio
+  2
+TG_SHEET
+ 70
+0
+  0
+ATTDEF
+  5
+8B
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+395
+ 20
+13
+ 30
+0
+ 40
+2.5
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Numero totale dei fogli
+  2
+TG_SHEETS
+ 70
+0
+  0
+ATTDEF
+  5
+8C
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+193
+ 20
+23
+ 30
+0
+ 40
+3.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Titolo, riga 1
+  2
+TG_TITLE1
+ 70
+0
+  0
+ATTDEF
+  5
+8D
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+193
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Titolo, riga 2
+  2
+TG_TITLE2
+ 70
+0
+  0
+ATTDEF
+  5
+8E
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Committente
+  2
+TG_CUSTOMER
+ 70
+0
+  0
+ATTDEF
+  5
+8F
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Progetto
+  2
+TG_PROJECT
+ 70
+0
+  0
+ATTDEF
+  5
+90
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Numero del disegno
+  2
+TG_DRAWING
+ 70
+0
+  0
+ATTDEF
+  5
+91
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Data
+  2
+TG_DATE
+ 70
+0
+  0
+ATTDEF
+  5
+92
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Disegnato da
+  2
+TG_DRAWN
+ 70
+0
+  0
+ATTDEF
+  5
+93
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Controllato da
+  2
+TG_CHECKED
+ 70
+0
+  0
+ENDBLK
+  5
+94
+330
+24
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+95
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_CYLINDER_DOUBLE
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_CYLINDER_DOUBLE
+  1
+
+  0
+LINE
+  5
+96
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+2.5
+ 30
+0
+ 11
+27.5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+97
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+27.5
+ 20
+2.5
+ 30
+0
+ 11
+27.5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+98
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+27.5
+ 20
+12.5
+ 30
+0
+ 11
+-2.5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+99
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+12.5
+ 30
+0
+ 11
+-2.5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+9A
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+2.5
+ 30
+0
+ 11
+5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+9B
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5.6
+ 20
+2.5
+ 30
+0
+ 11
+5.6
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+9C
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5.6
+ 20
+7.5
+ 30
+0
+ 11
+35
+ 21
+7.5
+ 31
+0
+  0
+LINE
+  5
+9D
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+2.5
+ 30
+0
+ 11
+0
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+9E
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+25
+ 20
+2.5
+ 30
+0
+ 11
+25
+ 21
+0
+ 31
+0
+  0
+ATTDEF
+  5
+9F
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+A0
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+25
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 2
+  2
+TG_PIN2
+ 70
+3
+  0
+ATTDEF
+  5
+A1
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+A2
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+A3
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+actuators
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+A4
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+cylinder
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+A5
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+A6
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+A7
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+double
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ACTION
+  2
+TG_ACTION
+ 70
+3
+  0
+ATTDEF
+  5
+A8
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+A9
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Cilindro a doppio effetto
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+AA
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Double-acting cylinder
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+AB
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+AC
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+14
+ 30
+0
+ 40
+2.5
+  1
+1A1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ATTDEF
+  5
+AD
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+-3.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTDEF
+  5
+AE
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+-6
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTDEF
+  5
+AF
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+-8.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Descrizione
+  2
+TG_DESC
+ 70
+1
+  0
+ATTDEF
+  5
+B0
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+-11
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Costruttore
+  2
+TG_MFR
+ 70
+1
+  0
+ATTDEF
+  5
+B1
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+-13.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Codice articolo
+  2
+TG_PARTNO
+ 70
+1
+  0
+ENDBLK
+  5
+B2
+330
+25
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+B3
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_FLOW_CONTROL
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_FLOW_CONTROL
+  1
+
+  0
+LINE
+  5
+B4
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+1.25
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+B5
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+8.75
+ 20
+0
+ 30
+0
+ 11
+10
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+B6
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.25
+ 20
+-2.5
+ 30
+0
+ 11
+1.25
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+B7
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+8.75
+ 20
+-2.5
+ 30
+0
+ 11
+8.75
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+B8
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.25
+ 20
+2.5
+ 30
+0
+ 11
+8.75
+ 21
+2.5
+ 31
+0
+  0
+ARC
+  5
+B9
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+5
+ 20
+5.1
+ 30
+0
+ 40
+2
+100
+AcDbArc
+ 50
+233.130102
+ 51
+306.869898
+  0
+ARC
+  5
+BA
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+5
+ 20
+-0.1
+ 30
+0
+ 40
+2
+100
+AcDbArc
+ 50
+53.130102
+ 51
+126.869898
+  0
+LINE
+  5
+BB
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.75
+ 20
+0.25
+ 30
+0
+ 11
+6.542893
+ 21
+4.042893
+ 31
+0
+  0
+LINE
+  5
+BC
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+7.25
+ 20
+4.75
+ 30
+0
+ 11
+6.18934
+ 21
+4.396447
+ 31
+0
+  0
+LINE
+  5
+BD
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.18934
+ 20
+4.396447
+ 30
+0
+ 11
+6.896447
+ 21
+3.68934
+ 31
+0
+  0
+LINE
+  5
+BE
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.896447
+ 20
+3.68934
+ 30
+0
+ 11
+7.25
+ 21
+4.75
+ 31
+0
+  0
+SOLID
+  5
+BF
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+7.25
+ 20
+4.75
+ 30
+0
+ 11
+6.18934
+ 21
+4.396447
+ 31
+0
+ 12
+6.896447
+ 22
+3.68934
+ 32
+0
+ 13
+6.896447
+ 23
+3.68934
+ 33
+0
+  0
+LINE
+  5
+C0
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.4
+ 20
+-2.5
+ 30
+0
+ 11
+4.6
+ 21
+-1
+ 31
+0
+  0
+LINE
+  5
+C1
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.4
+ 20
+-2.5
+ 30
+0
+ 11
+4.6
+ 21
+-4
+ 31
+0
+  0
+CIRCLE
+  5
+C2
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+4.6
+ 20
+-2.5
+ 30
+0
+ 40
+0.9
+  0
+LINE
+  5
+C3
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.25
+ 20
+-2.5
+ 30
+0
+ 11
+3.7
+ 21
+-2.5
+ 31
+0
+  0
+LINE
+  5
+C4
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.4
+ 20
+-2.5
+ 30
+0
+ 11
+8.75
+ 21
+-2.5
+ 31
+0
+  0
+LINE
+  5
+C5
+330
+26
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+0.5
+ 20
+-4.5
+ 30
+0
+ 11
+9.5
+ 21
+-4.5
+ 31
+0
+  0
+LINE
+  5
+C6
+330
+26
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+9.5
+ 20
+-4.5
+ 30
+0
+ 11
+9.5
+ 21
+5.5
+ 31
+0
+  0
+LINE
+  5
+C7
+330
+26
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+9.5
+ 20
+5.5
+ 30
+0
+ 11
+0.5
+ 21
+5.5
+ 31
+0
+  0
+LINE
+  5
+C8
+330
+26
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+0.5
+ 20
+5.5
+ 30
+0
+ 11
+0.5
+ 21
+-4.5
+ 31
+0
+  0
+ATTDEF
+  5
+C9
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+W
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+CA
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+10
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+E
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 2
+  2
+TG_PIN2
+ 70
+3
+  0
+ATTDEF
+  5
+CB
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+CC
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+CD
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+flow
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+CE
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+flow_control
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+CF
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+D0
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+D1
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+D2
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Regolatore di flusso unidirezionale
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+D3
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+One-way flow control valve
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+D4
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+D5
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0.6
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 1
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTDEF
+  5
+D6
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+8.5
+ 20
+0.6
+ 30
+0
+ 40
+1.8
+  1
+2
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 2
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTDEF
+  5
+D7
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+5
+ 20
+6.8
+ 30
+0
+ 40
+2.5
+  1
+1V2
+  7
+Standard
+ 72
+1
+ 11
+5
+ 21
+6.8
+ 31
+0
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ATTDEF
+  5
+D8
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+-7
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTDEF
+  5
+D9
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+-9.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTDEF
+  5
+DA
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+-12
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Descrizione
+  2
+TG_DESC
+ 70
+1
+  0
+ATTDEF
+  5
+DB
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+-14.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Costruttore
+  2
+TG_MFR
+ 70
+1
+  0
+ATTDEF
+  5
+DC
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+-17
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Codice articolo
+  2
+TG_PARTNO
+ 70
+1
+  0
+ENDBLK
+  5
+DD
+330
+26
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+DE
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_VALVE_52_SOLENOID
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_VALVE_52_SOLENOID
+  1
+
+  0
+LINE
+  5
+DF
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-15
+ 20
+2.5
+ 30
+0
+ 11
+-5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+E0
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-5
+ 20
+2.5
+ 30
+0
+ 11
+-5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+E1
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-5
+ 20
+12.5
+ 30
+0
+ 11
+-15
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+E2
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-15
+ 20
+12.5
+ 30
+0
+ 11
+-15
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+E3
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-10
+ 20
+2.5
+ 30
+0
+ 11
+-12.16045
+ 21
+11.1418
+ 31
+0
+  0
+LINE
+  5
+E4
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-12.5
+ 20
+12.5
+ 30
+0
+ 11
+-12.645521
+ 21
+11.020533
+ 31
+0
+  0
+LINE
+  5
+E5
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-12.645521
+ 20
+11.020533
+ 30
+0
+ 11
+-11.675379
+ 21
+11.263068
+ 31
+0
+  0
+LINE
+  5
+E6
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-11.675379
+ 20
+11.263068
+ 30
+0
+ 11
+-12.5
+ 21
+12.5
+ 31
+0
+  0
+SOLID
+  5
+E7
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+-12.5
+ 20
+12.5
+ 30
+0
+ 11
+-12.645521
+ 21
+11.020533
+ 31
+0
+ 12
+-11.675379
+ 22
+11.263068
+ 32
+0
+ 13
+-11.675379
+ 23
+11.263068
+ 33
+0
+  0
+LINE
+  5
+E8
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7.5
+ 20
+12.5
+ 30
+0
+ 11
+-7.5
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+E9
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7.5
+ 20
+2.5
+ 30
+0
+ 11
+-7
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+EA
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-7
+ 20
+3.9
+ 30
+0
+ 11
+-8
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+EB
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-8
+ 20
+3.9
+ 30
+0
+ 11
+-7.5
+ 21
+2.5
+ 31
+0
+  0
+SOLID
+  5
+EC
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+-7.5
+ 20
+2.5
+ 30
+0
+ 11
+-7
+ 21
+3.9
+ 31
+0
+ 12
+-8
+ 22
+3.9
+ 32
+0
+ 13
+-8
+ 23
+3.9
+ 33
+0
+  0
+LINE
+  5
+ED
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-5
+ 20
+2.5
+ 30
+0
+ 11
+5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+EE
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+2.5
+ 30
+0
+ 11
+5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+EF
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+12.5
+ 30
+0
+ 11
+-5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+F0
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-5
+ 20
+12.5
+ 30
+0
+ 11
+-5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+F1
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+2.5
+ 30
+0
+ 11
+2.16045
+ 21
+11.1418
+ 31
+0
+  0
+LINE
+  5
+F2
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+12.5
+ 30
+0
+ 11
+1.675379
+ 21
+11.263068
+ 31
+0
+  0
+LINE
+  5
+F3
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.675379
+ 20
+11.263068
+ 30
+0
+ 11
+2.645521
+ 21
+11.020533
+ 31
+0
+  0
+LINE
+  5
+F4
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.645521
+ 20
+11.020533
+ 30
+0
+ 11
+2.5
+ 21
+12.5
+ 31
+0
+  0
+SOLID
+  5
+F5
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+2.5
+ 20
+12.5
+ 30
+0
+ 11
+1.675379
+ 21
+11.263068
+ 31
+0
+ 12
+2.645521
+ 22
+11.020533
+ 32
+0
+ 13
+2.645521
+ 23
+11.020533
+ 33
+0
+  0
+LINE
+  5
+F6
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+12.5
+ 30
+0
+ 11
+-2.5
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+F7
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+2.5
+ 30
+0
+ 11
+-2
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+F8
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2
+ 20
+3.9
+ 30
+0
+ 11
+-3
+ 21
+3.9
+ 31
+0
+  0
+LINE
+  5
+F9
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-3
+ 20
+3.9
+ 30
+0
+ 11
+-2.5
+ 21
+2.5
+ 31
+0
+  0
+SOLID
+  5
+FA
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+-2.5
+ 20
+2.5
+ 30
+0
+ 11
+-2
+ 21
+3.9
+ 31
+0
+ 12
+-3
+ 22
+3.9
+ 32
+0
+ 13
+-3
+ 23
+3.9
+ 33
+0
+  0
+LINE
+  5
+FB
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+2.5
+ 30
+0
+ 11
+0
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+FC
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+12.5
+ 30
+0
+ 11
+2.5
+ 21
+15
+ 31
+0
+  0
+LINE
+  5
+FD
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+2.5
+ 30
+0
+ 11
+2.5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+FE
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+12.5
+ 30
+0
+ 11
+-2.5
+ 21
+15
+ 31
+0
+  0
+LINE
+  5
+FF
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+2.5
+ 30
+0
+ 11
+-2.5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+100
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-17.5
+ 20
+5
+ 30
+0
+ 11
+-15
+ 21
+5
+ 31
+0
+  0
+LINE
+  5
+101
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-15
+ 20
+5
+ 30
+0
+ 11
+-15
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+102
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-15
+ 20
+10
+ 30
+0
+ 11
+-17.5
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+103
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-17.5
+ 20
+10
+ 30
+0
+ 11
+-17.5
+ 21
+5
+ 31
+0
+  0
+LINE
+  5
+104
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-17.5
+ 20
+5
+ 30
+0
+ 11
+-15
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+105
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+7.5
+ 30
+0
+ 11
+5.8
+ 21
+8.75
+ 31
+0
+  0
+LINE
+  5
+106
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5.8
+ 20
+8.75
+ 30
+0
+ 11
+6.6
+ 21
+6.25
+ 31
+0
+  0
+LINE
+  5
+107
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+6.6
+ 20
+6.25
+ 30
+0
+ 11
+7.4
+ 21
+8.75
+ 31
+0
+  0
+LINE
+  5
+108
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+7.4
+ 20
+8.75
+ 30
+0
+ 11
+8.2
+ 21
+6.25
+ 31
+0
+  0
+LINE
+  5
+109
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+8.2
+ 20
+6.25
+ 30
+0
+ 11
+9
+ 21
+7.5
+ 31
+0
+  0
+ATTDEF
+  5
+10A
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+10B
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+15
+ 30
+0
+ 40
+1.8
+  1
+N
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 2
+  2
+TG_PIN2
+ 70
+3
+  0
+ATTDEF
+  5
+10C
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 3
+  2
+TG_PIN3
+ 70
+3
+  0
+ATTDEF
+  5
+10D
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+15
+ 30
+0
+ 40
+1.8
+  1
+N
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 4
+  2
+TG_PIN4
+ 70
+3
+  0
+ATTDEF
+  5
+10E
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2.5
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 5
+  2
+TG_PIN5
+ 70
+3
+  0
+ATTDEF
+  5
+10F
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+110
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+111
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+valves
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+112
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+directional_valve
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+113
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+114
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+115
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+5/2
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_WAYS
+  2
+TG_WAYS
+ 70
+3
+  0
+ATTDEF
+  5
+116
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+solenoid
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_OPERATOR
+  2
+TG_OPERATOR
+ 70
+3
+  0
+ATTDEF
+  5
+117
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+spring
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_RETURN
+  2
+TG_RETURN
+ 70
+3
+  0
+ATTDEF
+  5
+118
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1 (5/2)
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+119
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Valvola 5/2, comando elettrico, ritorno a molla
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+11A
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+5/2 valve, solenoid, spring return
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+11B
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+11C
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0.5
+ 20
+0.3
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 1
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTDEF
+  5
+11D
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+3
+ 20
+12.9
+ 30
+0
+ 40
+1.8
+  1
+2
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 2
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTDEF
+  5
+11E
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+3
+ 20
+0.3
+ 30
+0
+ 40
+1.8
+  1
+3
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 3
+  2
+TG_TERM3
+ 70
+0
+  0
+ATTDEF
+  5
+11F
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2
+ 20
+12.9
+ 30
+0
+ 40
+1.8
+  1
+4
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 4
+  2
+TG_TERM4
+ 70
+0
+  0
+ATTDEF
+  5
+120
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-2
+ 20
+0.3
+ 30
+0
+ 40
+1.8
+  1
+5
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 5
+  2
+TG_TERM5
+ 70
+0
+  0
+ATTDEF
+  5
+121
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-16.25
+ 20
+11.1
+ 30
+0
+ 40
+1.8
+  1
+-Y1
+  7
+Standard
+ 72
+1
+ 11
+-16.25
+ 21
+11.1
+ 31
+0
+100
+AcDbAttributeDefinition
+  3
+Designazione del solenoide
+  2
+TG_SOL_A
+ 70
+0
+  0
+ATTDEF
+  5
+122
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+13.7
+ 30
+0
+ 40
+2.5
+  1
+1V1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ATTDEF
+  5
+123
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+-3.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTDEF
+  5
+124
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+-6
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTDEF
+  5
+125
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+-8.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Descrizione
+  2
+TG_DESC
+ 70
+1
+  0
+ATTDEF
+  5
+126
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+-11
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Costruttore
+  2
+TG_MFR
+ 70
+1
+  0
+ATTDEF
+  5
+127
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-14.5
+ 20
+-13.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Codice articolo
+  2
+TG_PARTNO
+ 70
+1
+  0
+ENDBLK
+  5
+128
+330
+27
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+129
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_SILENCER
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_SILENCER
+  1
+
+  0
+LINE
+  5
+12A
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+0
+ 21
+-1.25
+ 31
+0
+  0
+LINE
+  5
+12B
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.5
+ 20
+-1.25
+ 30
+0
+ 11
+1.5
+ 21
+-1.25
+ 31
+0
+  0
+LINE
+  5
+12C
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.5
+ 20
+-1.25
+ 30
+0
+ 11
+1.5
+ 21
+-5
+ 31
+0
+  0
+LINE
+  5
+12D
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.5
+ 20
+-5
+ 30
+0
+ 11
+-1.5
+ 21
+-5
+ 31
+0
+  0
+LINE
+  5
+12E
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.5
+ 20
+-5
+ 30
+0
+ 11
+-1.5
+ 21
+-1.25
+ 31
+0
+  0
+LINE
+  5
+12F
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-0.75
+ 20
+-2
+ 30
+0
+ 11
+-0.75
+ 21
+-4.25
+ 31
+0
+  0
+LINE
+  5
+130
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+-2
+ 30
+0
+ 11
+0
+ 21
+-4.25
+ 31
+0
+  0
+LINE
+  5
+131
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.75
+ 20
+-2
+ 30
+0
+ 11
+0.75
+ 21
+-4.25
+ 31
+0
+  0
+ATTDEF
+  5
+132
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+N
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+133
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+134
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+135
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+supply
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+136
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+silencer
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+137
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+138
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+139
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+13A
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Silenziatore
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+13B
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Silencer
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+13C
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ENDBLK
+  5
+13D
+330
+28
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+13E
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_SERVICE_UNIT
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_SERVICE_UNIT
+  1
+
+  0
+LINE
+  5
+13F
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+140
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+5
+ 20
+0
+ 30
+0
+ 11
+8.75
+ 21
+3.75
+ 31
+0
+  0
+LINE
+  5
+141
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+8.75
+ 20
+3.75
+ 30
+0
+ 11
+12.5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+142
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+12.5
+ 20
+0
+ 30
+0
+ 11
+8.75
+ 21
+-3.75
+ 31
+0
+  0
+LINE
+  5
+143
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+8.75
+ 20
+-3.75
+ 30
+0
+ 11
+5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+144
+330
+29
+100
+AcDbEntity
+  8
+0
+  6
+TG_PILOT
+100
+AcDbLine
+ 10
+8.75
+ 20
+-3.75
+ 30
+0
+ 11
+8.75
+ 21
+3.75
+ 31
+0
+  0
+LINE
+  5
+145
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+12.5
+ 20
+0
+ 30
+0
+ 11
+15
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+146
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+15
+ 20
+-2.5
+ 30
+0
+ 11
+25
+ 21
+-2.5
+ 31
+0
+  0
+LINE
+  5
+147
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+25
+ 20
+-2.5
+ 30
+0
+ 11
+25
+ 21
+7.5
+ 31
+0
+  0
+LINE
+  5
+148
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+25
+ 20
+7.5
+ 30
+0
+ 11
+15
+ 21
+7.5
+ 31
+0
+  0
+LINE
+  5
+149
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+15
+ 20
+7.5
+ 30
+0
+ 11
+15
+ 21
+-2.5
+ 31
+0
+  0
+LINE
+  5
+14A
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+15
+ 20
+0
+ 30
+0
+ 11
+23.6
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+14B
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+25
+ 20
+0
+ 30
+0
+ 11
+23.6
+ 21
+0.5
+ 31
+0
+  0
+LINE
+  5
+14C
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+23.6
+ 20
+0.5
+ 30
+0
+ 11
+23.6
+ 21
+-0.5
+ 31
+0
+  0
+LINE
+  5
+14D
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+23.6
+ 20
+-0.5
+ 30
+0
+ 11
+25
+ 21
+0
+ 31
+0
+  0
+SOLID
+  5
+14E
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+25
+ 20
+0
+ 30
+0
+ 11
+23.6
+ 21
+0.5
+ 31
+0
+ 12
+23.6
+ 22
+-0.5
+ 32
+0
+ 13
+23.6
+ 23
+-0.5
+ 33
+0
+  0
+LINE
+  5
+14F
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20
+ 20
+7.5
+ 30
+0
+ 11
+18.75
+ 21
+8.3
+ 31
+0
+  0
+LINE
+  5
+150
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+18.75
+ 20
+8.3
+ 30
+0
+ 11
+21.25
+ 21
+9.1
+ 31
+0
+  0
+LINE
+  5
+151
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+21.25
+ 20
+9.1
+ 30
+0
+ 11
+18.75
+ 21
+9.9
+ 31
+0
+  0
+LINE
+  5
+152
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+18.75
+ 20
+9.9
+ 30
+0
+ 11
+21.25
+ 21
+10.7
+ 31
+0
+  0
+LINE
+  5
+153
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+21.25
+ 20
+10.7
+ 30
+0
+ 11
+20
+ 21
+11.5
+ 31
+0
+  0
+LINE
+  5
+154
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+18
+ 20
+7.5
+ 30
+0
+ 11
+21.292893
+ 21
+10.792893
+ 31
+0
+  0
+LINE
+  5
+155
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+22
+ 20
+11.5
+ 30
+0
+ 11
+20.93934
+ 21
+11.146447
+ 31
+0
+  0
+LINE
+  5
+156
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+20.93934
+ 20
+11.146447
+ 30
+0
+ 11
+21.646447
+ 21
+10.43934
+ 31
+0
+  0
+LINE
+  5
+157
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+21.646447
+ 20
+10.43934
+ 30
+0
+ 11
+22
+ 21
+11.5
+ 31
+0
+  0
+SOLID
+  5
+158
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+22
+ 20
+11.5
+ 30
+0
+ 11
+20.93934
+ 21
+11.146447
+ 31
+0
+ 12
+21.646447
+ 22
+10.43934
+ 32
+0
+ 13
+21.646447
+ 23
+10.43934
+ 33
+0
+  0
+LINE
+  5
+159
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+25
+ 20
+0
+ 30
+0
+ 11
+30
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+15A
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+27.5
+ 20
+0
+ 30
+0
+ 11
+27.5
+ 21
+2.5
+ 31
+0
+  0
+CIRCLE
+  5
+15B
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+27.5
+ 20
+5
+ 30
+0
+ 40
+2.5
+  0
+LINE
+  5
+15C
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+26
+ 20
+3.5
+ 30
+0
+ 11
+28.488604
+ 21
+5.988604
+ 31
+0
+  0
+LINE
+  5
+15D
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+29.125
+ 20
+6.625
+ 30
+0
+ 11
+28.135051
+ 21
+6.342157
+ 31
+0
+  0
+LINE
+  5
+15E
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+28.135051
+ 20
+6.342157
+ 30
+0
+ 11
+28.842157
+ 21
+5.635051
+ 31
+0
+  0
+LINE
+  5
+15F
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+28.842157
+ 20
+5.635051
+ 30
+0
+ 11
+29.125
+ 21
+6.625
+ 31
+0
+  0
+SOLID
+  5
+160
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+29.125
+ 20
+6.625
+ 30
+0
+ 11
+28.135051
+ 21
+6.342157
+ 31
+0
+ 12
+28.842157
+ 22
+5.635051
+ 32
+0
+ 13
+28.842157
+ 23
+5.635051
+ 33
+0
+  0
+LINE
+  5
+161
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+30
+ 20
+0
+ 30
+0
+ 11
+33.75
+ 21
+3.75
+ 31
+0
+  0
+LINE
+  5
+162
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+33.75
+ 20
+3.75
+ 30
+0
+ 11
+37.5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+163
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+37.5
+ 20
+0
+ 30
+0
+ 11
+33.75
+ 21
+-3.75
+ 31
+0
+  0
+LINE
+  5
+164
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+33.75
+ 20
+-3.75
+ 30
+0
+ 11
+30
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+165
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+33.75
+ 20
+-2
+ 30
+0
+ 11
+33.75
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+166
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+32.95
+ 20
+1.6
+ 30
+0
+ 11
+33.75
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+167
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+33.75
+ 20
+2.5
+ 30
+0
+ 11
+34.55
+ 21
+1.6
+ 31
+0
+  0
+LINE
+  5
+168
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+37.5
+ 20
+0
+ 30
+0
+ 11
+42.5
+ 21
+0
+ 31
+0
+  0
+LINE
+  5
+169
+330
+29
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+2.5
+ 20
+-5
+ 30
+0
+ 11
+40
+ 21
+-5
+ 31
+0
+  0
+LINE
+  5
+16A
+330
+29
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+40
+ 20
+-5
+ 30
+0
+ 11
+40
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+16B
+330
+29
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+40
+ 20
+12.5
+ 30
+0
+ 11
+2.5
+ 21
+12.5
+ 31
+0
+  0
+LINE
+  5
+16C
+330
+29
+100
+AcDbEntity
+  8
+0
+  6
+TG_ENCLOSURE
+100
+AcDbLine
+ 10
+2.5
+ 20
+12.5
+ 30
+0
+ 11
+2.5
+ 21
+-5
+ 31
+0
+  0
+ATTDEF
+  5
+16D
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+W
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+16E
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+42.5
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+E
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 2
+  2
+TG_PIN2
+ 70
+3
+  0
+ATTDEF
+  5
+16F
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+170
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+171
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+supply
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+172
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+service_unit
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+173
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+174
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+175
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+176
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Gruppo di trattamento aria (filtro, regolatore, manometro, lubrificatore)
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+177
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Air service unit (filter, regulator, gauge, lubricator)
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+178
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+179
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0.6
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 1
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTDEF
+  5
+17A
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+41
+ 20
+0.6
+ 30
+0
+ 40
+1.8
+  1
+2
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Bocca del pin 2
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTDEF
+  5
+17B
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+14
+ 30
+0
+ 40
+2.5
+  1
+0Z1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ATTDEF
+  5
+17C
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+-9
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTDEF
+  5
+17D
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+-11.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTDEF
+  5
+17E
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+-14
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Descrizione
+  2
+TG_DESC
+ 70
+1
+  0
+ATTDEF
+  5
+17F
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+-16.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Costruttore
+  2
+TG_MFR
+ 70
+1
+  0
+ATTDEF
+  5
+180
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+2.5
+ 20
+-19
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Codice articolo
+  2
+TG_PARTNO
+ 70
+1
+  0
+ENDBLK
+  5
+181
+330
+29
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+182
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_SOURCE
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_SOURCE
+  1
+
+  0
+CIRCLE
+  5
+183
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+0
+ 20
+-5
+ 30
+0
+ 40
+2.5
+  0
+LINE
+  5
+184
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+-3.4
+ 30
+0
+ 11
+-1
+ 21
+-5.4
+ 31
+0
+  0
+LINE
+  5
+185
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1
+ 20
+-5.4
+ 30
+0
+ 11
+1
+ 21
+-5.4
+ 31
+0
+  0
+LINE
+  5
+186
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1
+ 20
+-5.4
+ 30
+0
+ 11
+0
+ 21
+-3.4
+ 31
+0
+  0
+LINE
+  5
+187
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+-2.5
+ 30
+0
+ 11
+0
+ 21
+0
+ 31
+0
+  0
+ATTDEF
+  5
+188
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+N
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+189
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+18A
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+18B
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+supply
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+18C
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+pressure_source
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+18D
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+18E
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+18F
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+190
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Sorgente di aria compressa
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+191
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Pneumatic pressure source
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+192
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ENDBLK
+  5
+193
+330
+2A
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+194
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_PRESSURE_SWITCH
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_PRESSURE_SWITCH
+  1
+
+  0
+LINE
+  5
+195
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+2.5
+ 30
+0
+ 11
+7.5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+196
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+7.5
+ 20
+2.5
+ 30
+0
+ 11
+7.5
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+197
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+7.5
+ 20
+10
+ 30
+0
+ 11
+-2.5
+ 21
+10
+ 31
+0
+  0
+LINE
+  5
+198
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-2.5
+ 20
+10
+ 30
+0
+ 11
+-2.5
+ 21
+2.5
+ 31
+0
+  0
+LINE
+  5
+199
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+0
+ 30
+0
+ 11
+0
+ 21
+2.5
+ 31
+0
+  0
+TEXT
+  5
+19A
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+5.5
+ 30
+0
+ 40
+1.8
+  1
+p
+  7
+Standard
+ 72
+1
+ 11
+0
+ 21
+5.5
+ 31
+0
+100
+AcDbText
+  0
+LINE
+  5
+19B
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+4
+ 30
+0
+ 11
+2.5
+ 21
+5.5
+ 31
+0
+  0
+LINE
+  5
+19C
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+5.5
+ 30
+0
+ 11
+4.5
+ 21
+8
+ 31
+0
+  0
+LINE
+  5
+19D
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+4.5
+ 20
+8.5
+ 30
+0
+ 11
+4.5
+ 21
+9
+ 31
+0
+  0
+LINE
+  5
+19E
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+2.5
+ 20
+8.5
+ 30
+0
+ 11
+2.5
+ 21
+9
+ 31
+0
+  0
+ATTDEF
+  5
+19F
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+1A0
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+1A1
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+1A2
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+sensors
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+1A3
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+pressure_switch
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+1A4
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+1A5
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+1A6
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+1A7
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Pressostato (segnale elettrico)
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+1A8
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Pressure switch (electrical output)
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+1A9
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+1AA
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+6
+ 30
+0
+ 40
+2.5
+  1
+1S1
+  7
+Standard
+ 72
+2
+ 11
+-3
+ 21
+6
+ 31
+0
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ATTDEF
+  5
+1AB
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+-4
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Impianto (=)
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTDEF
+  5
+1AC
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+-6.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Luogo (+)
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTDEF
+  5
+1AD
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+-9
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Descrizione
+  2
+TG_DESC
+ 70
+1
+  0
+ATTDEF
+  5
+1AE
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+-11.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Costruttore
+  2
+TG_MFR
+ 70
+1
+  0
+ATTDEF
+  5
+1AF
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3
+ 20
+-14
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Codice articolo
+  2
+TG_PARTNO
+ 70
+1
+  0
+ATTDEF
+  5
+1B0
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+8.5
+ 20
+6
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Contatto elettrico (-)
+  2
+TG_PART1
+ 70
+0
+  0
+ENDBLK
+  5
+1B1
+330
+2B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1B2
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_PN_GAUGE
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_PN_GAUGE
+  1
+
+  0
+CIRCLE
+  5
+1B3
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbCircle
+ 10
+0
+ 20
+5
+ 30
+0
+ 40
+2.5
+  0
+LINE
+  5
+1B4
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+-1.5
+ 20
+3.5
+ 30
+0
+ 11
+0.988604
+ 21
+5.988604
+ 31
+0
+  0
+LINE
+  5
+1B5
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.625
+ 20
+6.625
+ 30
+0
+ 11
+0.635051
+ 21
+6.342157
+ 31
+0
+  0
+LINE
+  5
+1B6
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0.635051
+ 20
+6.342157
+ 30
+0
+ 11
+1.342157
+ 21
+5.635051
+ 31
+0
+  0
+LINE
+  5
+1B7
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+1.342157
+ 20
+5.635051
+ 30
+0
+ 11
+1.625
+ 21
+6.625
+ 31
+0
+  0
+SOLID
+  5
+1B8
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbTrace
+ 10
+1.625
+ 20
+6.625
+ 30
+0
+ 11
+0.635051
+ 21
+6.342157
+ 31
+0
+ 12
+1.342157
+ 22
+5.635051
+ 32
+0
+ 13
+1.342157
+ 23
+5.635051
+ 33
+0
+  0
+LINE
+  5
+1B9
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbLine
+ 10
+0
+ 20
+2.5
+ 30
+0
+ 11
+0
+ 21
+0
+ 31
+0
+  0
+ATTDEF
+  5
+1BA
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+1BB
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+1BC
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+1BD
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+sensors
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+1BE
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+pressure_gauge
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+1BF
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+simple
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+1C0
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+air
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_MEDIUM
+  2
+TG_MEDIUM
+ 70
+3
+  0
+ATTDEF
+  5
+1C1
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+ISO 1219-1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ISO1219
+  2
+TG_ISO1219
+ 70
+3
+  0
+ATTDEF
+  5
+1C2
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Manometro
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+1C3
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Pressure gauge
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+1C4
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+1C5
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+-3.5
+ 20
+4
+ 30
+0
+ 40
+2.5
+  1
+1Z2
+  7
+Standard
+ 72
+2
+ 11
+-3.5
+ 21
+4
+ 31
+0
+100
+AcDbAttributeDefinition
+  3
+Designazione (-)
+  2
+TG_REF
+ 70
+0
+  0
+ENDBLK
+  5
+1C6
+330
+2C
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C7
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+TG_LABEL_WIRE
+ 70
+2
+ 10
+0
+ 20
+0
+ 30
+0
+  3
+TG_LABEL_WIRE
+  1
+
+  0
+ATTDEF
+  5
+1C8
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+S
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Pin 1
+  2
+TG_PIN1
+ 70
+3
+  0
+ATTDEF
+  5
+1C9
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_SPEC
+  2
+TG_SPEC
+ 70
+3
+  0
+ATTDEF
+  5
+1CA
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+IEC
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_STANDARD
+  2
+TG_STANDARD
+ 70
+3
+  0
+ATTDEF
+  5
+1CB
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+labels
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CATEGORY
+  2
+TG_CATEGORY
+ 70
+3
+  0
+ATTDEF
+  5
+1CC
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+wire_label
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_CLASS
+  2
+TG_CLASS
+ 70
+3
+  0
+ATTDEF
+  5
+1CD
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+label
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_ROLE
+  2
+TG_ROLE
+ 70
+3
+  0
+ATTDEF
+  5
+1CE
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NORM
+  2
+TG_NORM
+ 70
+3
+  0
+ATTDEF
+  5
+1CF
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Numero di filo o di tubo
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_IT
+  2
+TG_NAME_IT
+ 70
+3
+  0
+ATTDEF
+  5
+1D0
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+Wire or pipe number
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_NAME_EN
+  2
+TG_NAME_EN
+ 70
+3
+  0
+ATTDEF
+  5
+1D1
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0
+ 20
+0
+ 30
+0
+ 40
+1.8
+  1
+CC0-1.0
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+TG_LICENSE
+  2
+TG_LICENSE
+ 70
+3
+  0
+ATTDEF
+  5
+1D2
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+0.6
+ 20
+0.6
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttributeDefinition
+  3
+Numero del filo o del tubo
+  2
+TG_WIRE
+ 70
+0
+  0
+ENDBLK
+  5
+1D3
+330
+2D
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+INSERT
+  5
+1D4
+330
+22
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_SHEET_A3
+ 10
+0
+ 20
+0
+ 30
+0
+  0
+ATTRIB
+  5
+1D5
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+=A1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+0
+  0
+ATTRIB
+  5
+1D6
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
++M1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+0
+  0
+ATTRIB
+  5
+1D7
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+301
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+0
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_REV
+ 70
+0
+  0
+ATTRIB
+  5
+1D8
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+371
+ 20
+19
+ 30
+0
+ 40
+5
+  1
+3
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_SHEET
+ 70
+0
+  0
+ATTRIB
+  5
+1D9
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+395
+ 20
+13
+ 30
+0
+ 40
+2.5
+  1
+3
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_SHEETS
+ 70
+0
+  0
+ATTRIB
+  5
+1DA
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+193
+ 20
+23
+ 30
+0
+ 40
+3.5
+  1
+Spintore
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TITLE1
+ 70
+0
+  0
+ATTRIB
+  5
+1DB
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+193
+ 20
+16
+ 30
+0
+ 40
+3.5
+  1
+Schema pneumatico
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TITLE2
+ 70
+0
+  0
+ATTRIB
+  5
+1DC
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+Esempio pubblico
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_CUSTOMER
+ 70
+0
+  0
+ATTRIB
+  5
+1DD
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
+Nastro con spintore
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PROJECT
+ 70
+0
+  0
+ATTRIB
+  5
+1DE
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+91
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+TG-3.0-P
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DRAWING
+ 70
+0
+  0
+ATTRIB
+  5
+1DF
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+27.4
+ 30
+0
+ 40
+2.5
+  1
+2026-12-31
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DATE
+ 70
+0
+  0
+ATTRIB
+  5
+1E0
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+19.4
+ 30
+0
+ 40
+2.5
+  1
+Tecnigrafo
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DRAWN
+ 70
+0
+  0
+ATTRIB
+  5
+1E1
+330
+1D4
+100
+AcDbEntity
+  8
+0
+100
+AcDbText
+ 10
+21
+ 20
+11.4
+ 30
+0
+ 40
+2.5
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_CHECKED
+ 70
+0
+  0
+SEQEND
+  5
+1E2
+330
+1D4
+100
+AcDbEntity
+  8
+0
+  0
+INSERT
+  5
+1E3
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_CYLINDER_DOUBLE
+ 10
+240
+ 20
+230
+ 30
+0
+  0
+ATTRIB
+  5
+1E4
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+244
+ 30
+0
+ 40
+2.5
+  1
+1A1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+1E5
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+226.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+1E6
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+224
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+1E7
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+221.5
+ 30
+0
+ 40
+1.8
+  1
+Spintore
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+1E8
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+219
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+1E9
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+237.5
+ 20
+216.5
+ 30
+0
+ 40
+1.8
+  1
+ES-A-32-100
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+SEQEND
+  5
+1EA
+330
+1E3
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+1EB
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_FLOW_CONTROL
+ 10
+240
+ 20
+207.5
+ 30
+0
+ 50
+-90
+  0
+ATTRIB
+  5
+1EC
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+240.6
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+1
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTRIB
+  5
+1ED
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+240.6
+ 20
+199
+ 30
+0
+ 40
+1.8
+  1
+2
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTRIB
+  5
+1EE
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+246.8
+ 20
+202.5
+ 30
+0
+ 40
+2.5
+  1
+1V2
+ 50
+-90
+  7
+Standard
+ 72
+1
+ 11
+246.8
+ 21
+202.5
+ 31
+0
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+1EF
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+233
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+1F0
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+230.5
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+1F1
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+228
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+Regolatore di velocità, rientro
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+1F2
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+225.5
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+1F3
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+223
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+ES-V-R6
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+SEQEND
+  5
+1F4
+330
+1EB
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+1F5
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_FLOW_CONTROL
+ 10
+265
+ 20
+207.5
+ 30
+0
+ 50
+-90
+  0
+ATTRIB
+  5
+1F6
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+265.6
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+1
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTRIB
+  5
+1F7
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+265.6
+ 20
+199
+ 30
+0
+ 40
+1.8
+  1
+2
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTRIB
+  5
+1F8
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+271.8
+ 20
+202.5
+ 30
+0
+ 40
+2.5
+  1
+1V3
+ 50
+-90
+  7
+Standard
+ 72
+1
+ 11
+271.8
+ 21
+202.5
+ 31
+0
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+1F9
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+258
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+1FA
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+255.5
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+1FB
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+253
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+Regolatore di velocità, uscita
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+1FC
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+250.5
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+1FD
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+248
+ 20
+207.5
+ 30
+0
+ 40
+1.8
+  1
+ES-V-R6
+ 50
+-90
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+SEQEND
+  5
+1FE
+330
+1F5
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+1FF
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_VALVE_52_SOLENOID
+ 10
+250
+ 20
+140
+ 30
+0
+  0
+ATTRIB
+  5
+200
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+250.5
+ 20
+140.3
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTRIB
+  5
+201
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+253
+ 20
+152.9
+ 30
+0
+ 40
+1.8
+  1
+2
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTRIB
+  5
+202
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+253
+ 20
+140.3
+ 30
+0
+ 40
+1.8
+  1
+3
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM3
+ 70
+0
+  0
+ATTRIB
+  5
+203
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+248
+ 20
+152.9
+ 30
+0
+ 40
+1.8
+  1
+4
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM4
+ 70
+0
+  0
+ATTRIB
+  5
+204
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+248
+ 20
+140.3
+ 30
+0
+ 40
+1.8
+  1
+5
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM5
+ 70
+0
+  0
+ATTRIB
+  5
+205
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+233.75
+ 20
+151.1
+ 30
+0
+ 40
+1.8
+  1
+-Y1
+  7
+Standard
+ 72
+1
+ 11
+233.75
+ 21
+151.1
+ 31
+0
+100
+AcDbAttribute
+  2
+TG_SOL_A
+ 70
+0
+  0
+ATTRIB
+  5
+206
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+153.7
+ 30
+0
+ 40
+2.5
+  1
+1V1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+207
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+136.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+208
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+134
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+209
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+131.5
+ 30
+0
+ 40
+1.8
+  1
+Elettrovalvola 5/2, ritorno a molla
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+20A
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+129
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+20B
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+235.5
+ 20
+126.5
+ 30
+0
+ 40
+1.8
+  1
+ES-V52-24
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+SEQEND
+  5
+20C
+330
+1FF
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+20D
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_SILENCER
+ 10
+252.5
+ 20
+140
+ 30
+0
+  0
+SEQEND
+  5
+20E
+330
+20D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+20F
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_SILENCER
+ 10
+247.5
+ 20
+140
+ 30
+0
+  0
+SEQEND
+  5
+210
+330
+20F
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+211
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_SERVICE_UNIT
+ 10
+100
+ 20
+95
+ 30
+0
+  0
+ATTRIB
+  5
+212
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+100
+ 20
+95.6
+ 30
+0
+ 40
+1.8
+  1
+1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM1
+ 70
+0
+  0
+ATTRIB
+  5
+213
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+141
+ 20
+95.6
+ 30
+0
+ 40
+1.8
+  1
+2
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_TERM2
+ 70
+0
+  0
+ATTRIB
+  5
+214
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+109
+ 30
+0
+ 40
+2.5
+  1
+0Z1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+215
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+86
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+216
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+83.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+217
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+81
+ 30
+0
+ 40
+1.8
+  1
+Gruppo trattamento aria
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+218
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+78.5
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+219
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+102.5
+ 20
+76
+ 30
+0
+ 40
+1.8
+  1
+ES-Z-14
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+SEQEND
+  5
+21A
+330
+211
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+21B
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_SOURCE
+ 10
+70
+ 20
+82.5
+ 30
+0
+  0
+SEQEND
+  5
+21C
+330
+21B
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+21D
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_PRESSURE_SWITCH
+ 10
+205
+ 20
+110
+ 30
+0
+  0
+ATTRIB
+  5
+21E
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+116
+ 30
+0
+ 40
+2.5
+  1
+0S1
+  7
+Standard
+ 72
+2
+ 11
+202
+ 21
+116
+ 31
+0
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+ATTRIB
+  5
+21F
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+106
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PLANT
+ 70
+1
+  0
+ATTRIB
+  5
+220
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+103.5
+ 30
+0
+ 40
+1.8
+  1
+
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_LOCATION
+ 70
+1
+  0
+ATTRIB
+  5
+221
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+101
+ 30
+0
+ 40
+1.8
+  1
+Pressostato aria presente
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_DESC
+ 70
+1
+  0
+ATTRIB
+  5
+222
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+98.5
+ 30
+0
+ 40
+1.8
+  1
+Esempio
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_MFR
+ 70
+1
+  0
+ATTRIB
+  5
+223
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+202
+ 20
+96
+ 30
+0
+ 40
+1.8
+  1
+ES-S-10
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PARTNO
+ 70
+1
+  0
+ATTRIB
+  5
+224
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+213.5
+ 20
+116
+ 30
+0
+ 40
+1.8
+  1
+-B1
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_PART1
+ 70
+0
+  0
+SEQEND
+  5
+225
+330
+21D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+INSERT
+  5
+226
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_PN_GAUGE
+ 10
+172.5
+ 20
+110
+ 30
+0
+  0
+ATTRIB
+  5
+227
+330
+226
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+169
+ 20
+114
+ 30
+0
+ 40
+2.5
+  1
+0Z2
+  7
+Standard
+ 72
+2
+ 11
+169
+ 21
+114
+ 31
+0
+100
+AcDbAttribute
+  2
+TG_REF
+ 70
+0
+  0
+SEQEND
+  5
+228
+330
+226
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+229
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+70
+ 20
+82.5
+ 30
+0
+ 11
+70
+ 21
+95
+ 31
+0
+  0
+LINE
+  5
+22A
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+70
+ 20
+95
+ 30
+0
+ 11
+100
+ 21
+95
+ 31
+0
+  0
+INSERT
+  5
+22B
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+80
+ 20
+95
+ 30
+0
+  0
+ATTRIB
+  5
+22C
+330
+22B
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+80.6
+ 20
+95.6
+ 30
+0
+ 40
+1.8
+  1
+1-Ø10
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+22D
+330
+22B
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+22E
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+142.5
+ 20
+95
+ 30
+0
+ 11
+250
+ 21
+95
+ 31
+0
+  0
+LINE
+  5
+22F
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+250
+ 20
+95
+ 30
+0
+ 11
+250
+ 21
+140
+ 31
+0
+  0
+INSERT
+  5
+230
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+225
+ 20
+95
+ 30
+0
+  0
+ATTRIB
+  5
+231
+330
+230
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+225.6
+ 20
+95.6
+ 30
+0
+ 40
+1.8
+  1
+2-Ø8
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+232
+330
+230
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+233
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+205
+ 20
+110
+ 30
+0
+ 11
+205
+ 21
+95
+ 31
+0
+  0
+LINE
+  5
+234
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+172.5
+ 20
+110
+ 30
+0
+ 11
+172.5
+ 21
+94.7
+ 31
+0
+  0
+INSERT
+  5
+235
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+172.5
+ 20
+101.25
+ 30
+0
+  0
+ATTRIB
+  5
+236
+330
+235
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+173.1
+ 20
+101.85
+ 30
+0
+ 40
+1.8
+  1
+7-Ø4
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+237
+330
+235
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+238
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+240
+ 20
+230
+ 30
+0
+ 11
+240
+ 21
+207.5
+ 31
+0
+  0
+INSERT
+  5
+239
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+240
+ 20
+218.75
+ 30
+0
+  0
+ATTRIB
+  5
+23A
+330
+239
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+240.6
+ 20
+219.35
+ 30
+0
+ 40
+1.8
+  1
+3-Ø6
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+23B
+330
+239
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+23C
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+265
+ 20
+230
+ 30
+0
+ 11
+265
+ 21
+207.5
+ 31
+0
+  0
+INSERT
+  5
+23D
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+265
+ 20
+218.75
+ 30
+0
+  0
+ATTRIB
+  5
+23E
+330
+23D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+265.6
+ 20
+219.35
+ 30
+0
+ 40
+1.8
+  1
+4-Ø6
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+23F
+330
+23D
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+240
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+240
+ 20
+197.5
+ 30
+0
+ 11
+240
+ 21
+175
+ 31
+0
+  0
+LINE
+  5
+241
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+240
+ 20
+175
+ 30
+0
+ 11
+247.5
+ 21
+175
+ 31
+0
+  0
+LINE
+  5
+242
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+247.5
+ 20
+175
+ 30
+0
+ 11
+247.5
+ 21
+155
+ 31
+0
+  0
+INSERT
+  5
+243
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+240
+ 20
+185
+ 30
+0
+  0
+ATTRIB
+  5
+244
+330
+243
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+240.6
+ 20
+185.6
+ 30
+0
+ 40
+1.8
+  1
+5-Ø6
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+245
+330
+243
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+LINE
+  5
+246
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+265
+ 20
+197.5
+ 30
+0
+ 11
+265
+ 21
+175
+ 31
+0
+  0
+LINE
+  5
+247
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+265
+ 20
+175
+ 30
+0
+ 11
+252.5
+ 21
+175
+ 31
+0
+  0
+LINE
+  5
+248
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_LINES
+100
+AcDbLine
+ 10
+252.5
+ 20
+175
+ 30
+0
+ 11
+252.5
+ 21
+155
+ 31
+0
+  0
+INSERT
+  5
+249
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbBlockReference
+ 66
+1
+  2
+TG_LABEL_WIRE
+ 10
+265
+ 20
+185
+ 30
+0
+  0
+ATTRIB
+  5
+24A
+330
+249
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+100
+AcDbText
+ 10
+265.6
+ 20
+185.6
+ 30
+0
+ 40
+1.8
+  1
+6-Ø6
+  7
+Standard
+100
+AcDbAttribute
+  2
+TG_WIRE
+ 70
+0
+  0
+SEQEND
+  5
+24B
+330
+249
+100
+AcDbEntity
+  8
+TG_PN_SYMBOLS
+  0
+TEXT
+  5
+24C
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_NOTES
+100
+AcDbText
+ 10
+275
+ 20
+143
+ 30
+0
+ 40
+1.8
+  1
+-Y1 è comandata dallo schema elettrico, foglio 2
+  7
+Standard
+100
+AcDbText
+  0
+TEXT
+  5
+24D
+330
+22
+100
+AcDbEntity
+  8
+TG_PN_NOTES
+100
+AcDbText
+ 10
+225
+ 20
+90
+ 30
+0
+ 40
+1.8
+  1
+6 bar
+  7
+Standard
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+20
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_GROUP
+350
+21
+  0
+DICTIONARY
+  5
+21
+330
+20
+100
+AcDbDictionary
+281
+1
+  0
+ENDSEC
+  0
+EOF
