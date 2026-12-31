@@ -1,0 +1,59 @@
+Test file set: dwg-spline-modificate
+Built (UTC): 2026-12-31 10:45:04
+Base drawing: dwg-spline-2018.dwg (not published)
+Versions (DWG + DXF twin): 2010, 2013, 2018
+
+Build language: en-US
+AutoCAD core: R.47.0.0
+Plot device names replaced with none_device: 0
+ACAD_LAST_SAVED_VERSION_INFO (path of the last save) removed: 0
+AUDIT: 0 errors
+Login name cleared in 3 of 3 DWG (reopened, AUDIT 0 errors)
+Last saved by: cleared in 3 of 3 DXF
+DXF 2010: AC1024
+DXF 2013: AC1027
+DXF 2018: AC1032
+DWG 2010: AC1024
+DWG 2013: AC1027
+DWG 2018: AC1032
+Plot devices: 3 per DXF, checked for none_device
+DWG sections: all decompressed and searched, no personal name, local path or e-mail (dwgscan.py)
+Personal names: searched in recipe, DXF and DWG
+
+Handles in DXF 2018: 152
+Objects in DXF 2018: ACDBDETAILVIEWSTYLE x1, ACDBDICTIONARYWDFLT x1, ACDBPLACEHOLDER x1, ACDBSECTIONVIEWSTYLE x1, CELLSTYLEMAP x1, DICTIONARY x21, DICTIONARYVAR x7, LAYOUT x3, MATERIAL x3, MLEADERSTYLE x1, MLINESTYLE x1, SCALE x17, SORTENTSTABLE x1, TABLESTYLE x1, VISUALSTYLE x24, XRECORD x20
+TABLESTYLE in DXF 2010: Standard 65 (CELLSTYLEMAP 2AA: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2013: Standard 65 (CELLSTYLEMAP 33A: _TITLE, _HEADER, _DATA)
+TABLESTYLE in DXF 2018: Standard 65 (CELLSTYLEMAP 362: _TITLE, _HEADER, _DATA)
+Handles DXF 2010 vs 2018: 150 shared
+  only in 2010: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x30, OBJECTS XRECORD x33
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+Handles DXF 2013 vs 2018: 150 shared
+  only in 2013: OBJECTS CELLSTYLEMAP x1, OBJECTS DICTIONARY x5, OBJECTS XRECORD x8
+  only in 2018: OBJECTS CELLSTYLEMAP x1, OBJECTS XRECORD x1
+
+Round trip of dwg-spline-modificate-2018.dxf (DXF -> DWG -> DXF):
+  Tolerance: 1E-09
+  
+  AUDIT: 0 errors
+  DXF version: AC1032 -> AC1032
+  
+  Entity counts (original -> round-trip):
+    SPLINE           9 ->     9
+  
+  LWPOLYLINE detail: 0 polylines, 0 vertices compared
+  Handles preserved: True
+  No differences.
+  
+  RESULT: PASS
+
+SHA-256:
+  036e79d58471570df36c6ceb7937a228c3cdf87f92aa23778031bceb0804e0b1  dwg-spline-modificate.scr
+  128a6205824400dd2af488b894f00c8e8d26e1cd0bdad7138fa61bad2a03394b  dwg-spline-modificate-2010.dxf
+  6223751c7945796e0c641662ef33a787945e6ffb828c968802892bc8e275af10  dwg-spline-modificate-2010.dwg
+  b9993d6f6db60565b4762ca439cc24cbf30c17f0df6d304fb18e6cf30cf503d7  dwg-spline-modificate-2013.dxf
+  1ce9729489e89f8ef167fdc868a74795a5e20ceadffe900d8bd5ee60aa6405df  dwg-spline-modificate-2013.dwg
+  92c2e9f199485742cb14b2d42cb33879f78c31e4656cb19154c564b00ab89b48  dwg-spline-modificate-2018.dxf
+  5e799d6b82024632a9b030d5b679eb8e55da59c594dd0834dd12cd4fb37ea82c  dwg-spline-modificate-2018.dwg
+
+RESULT: PASS

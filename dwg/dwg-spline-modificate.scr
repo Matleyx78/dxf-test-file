@@ -1,0 +1,255 @@
+;Tecnigrafo test files for issue #1075 (DWG, 0.8.4) - dwg-spline-modificate
+;SPLINE entities whose control vertices were moved in AutoCAD, each next to the
+;same spline not modified. Scripts get the old command line SPLINE, which has
+;no Knots option, so the recipe runs on a copy of dwg-spline-2018.dwg of this
+;repository (base drawing, SHA-256
+;d84d48e78ee09dd0c5a0edb4f91c3e3ebc013692986c6caa718f1dc674fa7fac), keeps five
+;of its splines, found by handle, and erases everything else:
+;  A5 fit points, knots Chord         -> layer SM-CORDA
+;  8C fit points, knots Square root   -> layer SM-RADICE
+;  8D fit points, knots Uniform       -> layer SM-UNIFORME
+;  91 fit points, knots Chord, closed -> layer SM-CHIUSA
+;  90 control vertices, closed        -> layer SM-VERTICI-MOD
+;A5, 8C, 8D and 91 are copied, each by its own displacement; one control vertex
+;of every copy is moved with SPLINEDIT Refine Move, and the copy goes to the
+;layer with -MOD in its name. 90 is modified in place.
+;SPLINEDIT starts at the first vertex; Next goes to the following one, and in a
+;closed spline it counts the vertices that repeat at the closing point.
+;Displacement and new position of the moved vertex:
+;  A5: copy by 90.35,1.15, vertex to 117.23,47.61
+;  8C: copy by 180.45,2.25, vertex to 209.87,211.39
+;  8D: copy by 180.65,3.35, vertex to 293.12,214.76
+;  91: copy by 90.75,14.45, vertex to 198.34,262.58
+;  90: in place, vertex to 43.27,203.56
+CMDECHO
+1
+;--- layers, each with its own color
+_-LAYER
+_N
+SM-CORDA
+_C
+11
+SM-CORDA
+_N
+SM-CORDA-MOD
+_C
+13
+SM-CORDA-MOD
+_N
+SM-RADICE
+_C
+32
+SM-RADICE
+_N
+SM-RADICE-MOD
+_C
+34
+SM-RADICE-MOD
+_N
+SM-UNIFORME
+_C
+52
+SM-UNIFORME
+_N
+SM-UNIFORME-MOD
+_C
+54
+SM-UNIFORME-MOD
+_N
+SM-CHIUSA
+_C
+112
+SM-CHIUSA
+_N
+SM-CHIUSA-MOD
+_C
+114
+SM-CHIUSA-MOD
+_N
+SM-VERTICI-MOD
+_C
+154
+SM-VERTICI-MOD
+
+;--- keep the five splines, erase the rest
+_ERASE
+_ALL
+_R
+(handent "A5")
+(handent "8C")
+(handent "8D")
+(handent "91")
+(handent "90")
+
+;--- layer by CHPROP, which does not rebuild the spline
+_CHPROP
+(handent "A5")
+
+_LA
+SM-CORDA
+_C
+_BYLAYER
+
+_CHPROP
+(handent "8C")
+
+_LA
+SM-RADICE
+_C
+_BYLAYER
+
+_CHPROP
+(handent "8D")
+
+_LA
+SM-UNIFORME
+_C
+_BYLAYER
+
+_CHPROP
+(handent "91")
+
+_LA
+SM-CHIUSA
+_C
+_BYLAYER
+
+_CHPROP
+(handent "90")
+
+_LA
+SM-VERTICI-MOD
+_C
+_BYLAYER
+
+_ZOOM
+_E
+;=== A5: copy, one control vertex moved
+_COPY
+(handent "A5")
+
+_non
+0,0
+_non
+90.35,1.15
+_CHPROP
+_L
+
+_LA
+SM-CORDA-MOD
+
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_R
+_M
+_N
+_N
+_non
+117.23,47.61
+_X
+_X
+_X
+;=== 8C: copy, one control vertex moved
+_COPY
+(handent "8C")
+
+_non
+0,0
+_non
+180.45,2.25
+_CHPROP
+_L
+
+_LA
+SM-RADICE-MOD
+
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_R
+_M
+_N
+_N
+_non
+209.87,211.39
+_X
+_X
+_X
+;=== 8D: copy, one control vertex moved
+_COPY
+(handent "8D")
+
+_non
+0,0
+_non
+180.65,3.35
+_CHPROP
+_L
+
+_LA
+SM-UNIFORME-MOD
+
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_R
+_M
+_N
+_N
+_non
+293.12,214.76
+_X
+_X
+_X
+;=== 91: copy, one control vertex moved
+_COPY
+(handent "91")
+
+_non
+0,0
+_non
+90.75,14.45
+_CHPROP
+_L
+
+_LA
+SM-CHIUSA-MOD
+
+_ZOOM
+_E
+_SPLINEDIT
+_L
+_R
+_M
+_N
+_non
+198.34,262.58
+_X
+_X
+_X
+;=== 90: one control vertex moved
+_SPLINEDIT
+(handent "90")
+_R
+_M
+_N
+_non
+43.27,203.56
+_X
+_X
+_X
+;--- unused layers and linetypes of the base drawing
+_-PURGE
+_LA
+*
+_N
+_-PURGE
+_LT
+*
+_N
+_ZOOM
+_E
