@@ -1,0 +1,50 @@
+;Tecnigrafo 0.8.6 (PR #1353) - autocad-punto-normale
+;POINT with the normal 0,0,-1 (PT13), made in a rotated UCS by AutoCAD 2021
+;(accoreconsole). Millimetres. The origin of the UCS stays on 0,0,0.
+;A (UCS turned 180 degrees about X, then 30 about Z): POINT at 12.3,4.6 of the
+;  UCS; LINE from 25.4,4.6 to 33.1,7.8 of the UCS.
+;B (UCS turned 180 degrees about X only): POINT at 51.7,8.9 of the UCS; LINE
+;  from 64.2,8.9 to 72.6,13.5 of the UCS.
+;C (world UCS, for comparison): POINT at 91.8,6.3.
+;PDMODE and PDSIZE are left as in the template.
+CMDECHO
+1
+;=== A: 180 degrees about X, then 30 about Z
+_UCS
+_X
+180
+_UCS
+_Z
+30
+_POINT
+_non
+12.3,4.6
+_LINE
+_non
+25.4,4.6
+_non
+33.1,7.8
+
+;=== B: 180 degrees about X only
+_UCS
+_W
+_UCS
+_X
+180
+_POINT
+_non
+51.7,8.9
+_LINE
+_non
+64.2,8.9
+_non
+72.6,13.5
+
+;=== C: world UCS
+_UCS
+_W
+_POINT
+_non
+91.8,6.3
+_ZOOM
+_E

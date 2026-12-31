@@ -1,0 +1,47 @@
+Command: CMDECHO
+Enter new value for CMDECHO <1>: 1
+Command: _UCS
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _X
+Specify rotation angle about X axis <90>: 180
+Command: _UCS
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _Z
+Specify rotation angle about Z axis <90>: 30
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+12.3,4.6
+Command: _LINE
+Specify first point: _non
+25.4,4.6
+Specify next point or [Undo]: _non
+33.1,7.8
+Specify next point or [Undo]:
+Command: _UCS
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _W
+Command: _UCS
+Current ucs name:  *WORLD*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _X
+Specify rotation angle about X axis <90>: 180
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+51.7,8.9
+Command: _LINE
+Specify first point: _non
+64.2,8.9
+Specify next point or [Undo]: _non
+72.6,13.5
+Specify next point or [Undo]:
+Command: _UCS
+Current ucs name:  *NO NAME*
+Specify origin of UCS or [Face/NAmed/OBject/Previous/View/World/X/Y/Z/ZAxis] <World>: _W
+Command: _POINT
+Current point modes:  PDMODE=0  PDSIZE=0.0000
+Specify a point: _non
+91.8,6.3
+Command: _ZOOM
+Specify corner of window, enter a scale factor (nX or nXP), or
+[All/Center/Dynamic/Extents/Previous/Scale/Window/Object] <real time>: _E
